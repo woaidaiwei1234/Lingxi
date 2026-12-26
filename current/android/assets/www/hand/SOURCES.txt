@@ -1,0 +1,11 @@
+LINGXI-HAND-2026-11-02
+
+MediaPipe Tasks Vision 0.10.3 (Apache-2.0; chosen for Android WebView 83 syntax compatibility)
+- https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.3/vision_bundle.mjs
+- https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.3/wasm/
+- https://github.com/google-ai-edge/mediapipe
+
+Hand Landmarker float16 model
+- https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
+
+Camera frames are processed only inside the WebView; no upload, no recording.

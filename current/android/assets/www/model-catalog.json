@@ -1,0 +1,78 @@
+[
+  {
+    "id": "cyannyan",
+    "name": "Cyannyan · Q版猫娘",
+    "url": "/model/CyanSD.model3.json",
+    "credit": "Cyannyan / jupiterbjy · CC BY-SA 4.0",
+    "nativeExpressions": true,
+    "voicePreset": "girl",
+    "personaId": "cyannyan"
+  },
+  {
+    "id": "hiyori",
+    "name": "Hiyori · 二次元少女",
+    "url": "/models/Hiyori/Hiyori.model3.json",
+    "credit": "Hiyori · © Live2D Inc. · 官方示例",
+    "nativeExpressions": false,
+    "voicePreset": "soft",
+    "personaId": "hiyori"
+  },
+  {
+    "id": "haru",
+    "name": "Haru · 二次元少女",
+    "url": "/models/Haru/Haru.model3.json",
+    "credit": "Haru · © Live2D Inc. · 官方示例",
+    "nativeExpressions": false,
+    "voicePreset": "gentle",
+    "personaId": "haru"
+  },
+  {
+    "id": "tororo",
+    "name": "Tororo · 纯猫咪米团",
+    "url": "/models/Tororo/tororo.model3.json",
+    "credit": "Tororo · © Live2D Inc. · 官方猫咪示例",
+    "nativeExpressions": false,
+    "voicePreset": "meow",
+    "personaId": "tororo",
+    "kind": "cat",
+    "parameters": {
+      "breath": "PARAM_BREATH",
+      "mouth": "PARAM_MOUTH_OPEN_Y",
+      "tail": "PARAM_TAIL",
+      "tailAngry": "PARAM_TAIL_ANGRY",
+      "earLeft": "PARAM_EAR_L",
+      "earRight": "PARAM_EAR_R",
+      "angleZ": "PARAM_ANGLE_Z",
+      "eyeLeft": "PARAM_EYE_L_OPEN",
+      "eyeRight": "PARAM_EYE_R_OPEN"
+    }
+  },
+  {
+    "id": "deepseek-chan",
+    "name": "大肥鱼 · DeepSeek-chan",
+    "url": "/models/DeepSeekChanQ/c_0120.model3.json",
+    "credit": "Q肥鱼 · 氵六青 · CC BY-NC-SA 4.0",
+    "nativeExpressions": true,
+    "expressionMap": {
+      "Tsundere": "neutral",
+      "Angry": "生气",
+      "Blushed": "脸红",
+      "TsunShy": "情绪花花",
+      "StarryEye": "星星眼"
+    },
+    "tapMotion": "BubbleGum",
+    "voicePreset": "soft",
+    "personaId": "deepseek-chan",
+    "horizontalFollowScale": 0.45
+  },
+  {
+    "id": "oliya",
+    "name": "奥莉娅",
+    "url": "/models/Oliya/dragon-working.model3.json",
+    "credit": "GPT 龙娘工作模型 · ycwycw2020",
+    "nativeExpressions": false,
+    "voicePreset": "gentle",
+    "personaId": "oliya",
+    "kind": "dragon-desk"
+  }
+]

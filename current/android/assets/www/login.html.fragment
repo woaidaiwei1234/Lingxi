@@ -1,0 +1,18 @@
+<section id="welcome-screen" class="welcome-screen" aria-labelledby="welcome-title">
+  <div class="welcome-orb orb-one" aria-hidden="true"></div><div class="welcome-orb orb-two" aria-hidden="true"></div>
+  <div class="welcome-top"><a class="welcome-brand" href="/">✳ <span>灵犀 <small>LINGXI</small></span></a><span class="welcome-edition">一方小天地，一点小陪伴</span></div>
+  <div class="welcome-layout">
+    <div class="welcome-scene" aria-hidden="true">
+      <div class="welcome-orbit orbit-one"></div><div class="welcome-orbit orbit-two"></div>
+      <span class="welcome-star star-one">✦</span><span class="welcome-star star-two">✧</span><span class="welcome-star star-three">✳</span>
+      <div class="welcome-note">哼，给你留了个位置。</div>
+      <div class="welcome-cat"><div class="welcome-ear ear-one"></div><div class="welcome-ear ear-two"></div><div class="welcome-tail"></div><div class="welcome-cat-body"></div><div class="welcome-cat-head"><div class="welcome-hair"></div><i class="welcome-eye eye-one"></i><i class="welcome-eye eye-two"></i><i class="welcome-blush blush-one"></i><i class="welcome-blush blush-two"></i><div class="welcome-mouth">ω</div></div><div class="welcome-paw paw-one"></div><div class="welcome-paw paw-two"></div><span class="welcome-bell">✦</span></div>
+      <div class="welcome-shadow"></div><div class="welcome-scene-caption"><span></span>你的陪伴角色，正在等你上线</div>
+    </div>
+    <div class="welcome-card">
+      <div class="welcome-kicker">WELCOME TO LINGXI <span>✧</span></div><h1 id="welcome-title">今天，<br>也想听你说说话。</h1><p class="welcome-description">给自己起个昵称，<br>来这里，把日常慢慢说给她听。</p>
+      <form id="welcome-form" novalidate><label for="welcome-name">希望怎么称呼你？</label><div class="welcome-input-wrap"><span aria-hidden="true">✧</span><input id="welcome-name" name="nickname" autocomplete="nickname" maxlength="20" placeholder="输入你的昵称" aria-describedby="welcome-error welcome-privacy" required></div><p id="welcome-error" class="welcome-error" role="status"></p><label class="welcome-remember"><input id="welcome-remember" type="checkbox">下次帮我填好昵称</label><button id="welcome-enter" class="welcome-enter" type="submit" disabled><span>进入我的小天地</span><span aria-hidden="true">↗</span></button></form>
+      <div class="welcome-divider"><span></span>从一句「你好」开始<span></span></div><p id="welcome-privacy" class="welcome-privacy">昵称体验入口，无需注册，不验证身份。切换昵称会清空本页对话，已保存的偏好仍共用。进入后可切换角色、音色和表情。</p><noscript><p>请启用浏览器 JavaScript 后进入。</p></noscript>
+    </div>
+  </div><div class="welcome-footer"><span>AI 陪伴原型</span><span>让平凡的一天，多一点回应 ✧</span></div>
+</section>

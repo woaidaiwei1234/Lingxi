@@ -1,0 +1,20 @@
+{
+  "engine": "Kokoro int8 Chinese/English v1.1",
+  "sherpa": "1.12.21",
+  "upstream_files": {
+    "sherpa-onnx-1.12.21.aar": "aaf81ccfe4d019e493e0bcf4b579f01115af092aa61800b79a6d09a9fcd10dff",
+    "kokoro-int8-tts-engine.apk": "487c4843d33e76c69679399a62636944ac256a6bcc4056fc0839d46cbd452439"
+  },
+  "kotlin": {
+    "version": "1.9.0",
+    "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/1.9.0/kotlin-stdlib-1.9.0.jar",
+    "published_sha1": "8ee15ef0c67dc83d874f412d84378d7f0eb50b63"
+  },
+  "model_zip_sha256": "2189fe71ad525fc08fd8b2ae83e7d2353635c0235bcf8b5dfc757bc52262341e",
+  "model_update": {
+    "date": "2026-10-26",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-int8-multi-lang-v1_1.tar.bz2",
+    "published_sha256": "259c9c8bc906d6078e4e0570421885dabb68b539c2f970fcbb890a58eeaf3e9c",
+    "issue": "https://github.com/k2-fsa/sherpa-onnx/issues/4086"
+  }
+}

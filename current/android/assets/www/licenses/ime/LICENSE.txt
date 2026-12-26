@@ -1,0 +1,16 @@
+Lingxi Offline Pinyin Dictionary License Notice
+===============================================
+
+1. Source & Attribution:
+   The offline pinyin mapping (pinyin-dict.json) distributed with Lingxi IME
+   is derived from the Chinese pronunciation lexicon (lexicon-zh.txt) bundled
+   with Kokoro-82M v1.1 (Apache License 2.0), plus project-authored everyday
+   companion phrases.
+
+2. License:
+   Apache License, Version 2.0 (see ../tts/Kokoro-model-LICENSE.txt).
+
+3. Privacy:
+   The dictionary is strictly read-only and offline. Password input fields
+   bypass the pinyin engine completely; no keystrokes or passwords are ever
+   learned, stored, or logged.

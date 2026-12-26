@@ -1,0 +1,278 @@
+/* The same faces are mounted on the original buttons and in Settings.
+   Keep hit regions on the button. Decorations never capture input. */
+.lx-keyface{position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;
+ width:100%;height:100%;padding:0 12px;line-height:1;letter-spacing:.035em;font-family:"Noto Sans SC",sans-serif;font-size:16px;
+ font-weight:550;font-style:normal;white-space:nowrap;overflow:visible;pointer-events:none;--lx-spacing:8px;
+ color:white;--fg:white;--bg:#214964;transition:transform 110ms,opacity 120ms}
+.lx-keyface *{box-sizing:border-box;pointer-events:none}
+.lx-keyface.lx-glyph{padding:0}
+.lx-keyface .lx-ears{display:none}
+.lx-keyface .lx-klabel{display:inline;font:inherit;color:inherit;letter-spacing:inherit;line-height:1.1;white-space:nowrap}
+.lx-keyface .lx-keysvg{width:21px;height:21px;flex:none;stroke-width:1.9}
+.lx-keyface.lx-glyph .lx-keysvg{width:22px;height:22px}
+.lx-keyface .lx-keysvg+.lx-klabel{margin-left:var(--lx-spacing)}
+.lx-keyface:before,.lx-keyface:after{content:"";position:absolute;pointer-events:none;z-index:-1}
+[data-lx-skin]:active .lx-keyface{transform:scale(.96)}
+
+[data-lx-skin=line] .lx-keyface{font-weight:500;padding:0 11px;color:white;--ink:#9aebde;text-shadow:0 1px 5px #102c4e8c;--dec:rgba(205,242,248,.55)}
+[data-lx-skin=line] .lx-keyface:not(.lx-glyph){min-width:99px;letter-spacing:.1em}
+[data-lx-skin=line] .lx-keyface:before{top:auto;right:4px;bottom:2px;left:4px;height:1px;background:var(--dec)}
+[data-lx-skin=line] .lx-keyface:after{height:2px;left:4px;bottom:2px;width:calc(100% - 8px);background:var(--ink);transform:scaleX(.0);transform-origin:left}
+[data-lx-skin=line] .lx-keyface.lx-major:after{transform:scaleX(.42)}
+[data-lx-skin=line] .lx-keyface.lx-major>.lx-keysvg{color:var(--ink)}
+[data-lx-skin=line] .lx-keyface.lx-glyph{padding:0}
+[data-lx-skin=line] .lx-keyface.lx-glyph:before{display:none}
+[data-lx-skin=line] .lx-keyface.lx-glyph:after{height:2px;bottom:4px;left:12px;width:21px}
+[data-lx-skin=line] .lx-keyface.lx-glyph .lx-keysvg{filter:drop-shadow(0 1px 3px #04214066)}
+[data-lx-skin=line]:active .lx-keyface:after{animation:lx-edge .4s ease-out both}
+@keyframes lx-edge{0%{transform-origin:right;transform:scaleX(1)}43%{transform-origin:right;transform:scaleX(0)}44%{transform-origin:left;transform:scaleX(0)}100%{transform-origin:left;transform:scaleX(1)}}
+[data-lx-skin=line].lx-light-key .lx-keyface{--ink:#186458;--dec:#65899a;color:#193e52;text-shadow:none}
+[data-lx-skin=line].lx-light-key .lx-keyface .lx-keysvg{filter:none}
+[data-lx-skin=line] .lx-keyface.lx-end{background:#b72f48;color:white;border-radius:13px;--ink:white}
+[data-lx-skin=line] .lx-keyface.lx-end:before,[data-lx-skin=line] .lx-keyface.lx-end:after{display:none}
+[data-lx-skin=line] .lx-keyface.lx-down{color:#ffb8b0}
+[data-lx-skin=milk] .lx-keyface{--cap:#fffbec;--lip:#c1ad92;color:#634831;--cast:4px;font-weight:650;padding:0 21px}
+[data-lx-skin=milk] .lx-keyface:not(.lx-glyph){height:45px}
+[data-lx-skin=milk] .lx-keyface.lx-glyph{padding:0;--cast:3px}
+[data-lx-skin=milk] .lx-keyface:before{top:0;right:0;bottom:2px;left:0;border-radius:26px;background:var(--cap);box-shadow:inset 0 1.8px 0 #ffffff8c,0 var(--cast) 0 var(--lip),0 5px 9px #0b1c3830;transition:box-shadow .12s}
+[data-lx-skin=milk] .lx-keyface.lx-glyph:before{top:3px;right:2px;bottom:5px;left:2px;border-radius:16px}
+[data-lx-skin=milk] .lx-keyface .lx-keysvg{stroke-width:2.2}
+[data-lx-skin=milk] .lx-keyface.lx-major{--cap:#ffdf88;--lip:#bd8850;color:#603d20}
+[data-lx-skin=milk] .lx-keyface.lx-end,[data-lx-skin=milk] .lx-keyface.lx-down{--cap:#ffb7a8;--lip:#c96d63;color:#70282e}
+[data-lx-skin=milk]:active .lx-keyface{--cast:1px;transform:translateY(2.5px)}
+[data-lx-skin=cut] .lx-keyface{color:white;--panel:#142f4bf0;--ink:#ffdb58;letter-spacing:.09em;--lean:-10deg;font-weight:700}
+[data-lx-skin=cut] .lx-keyface.lx-major{--panel:#ffdc52;color:#172938;--ink:#192939}
+[data-lx-skin=cut] .lx-keyface.lx-end,[data-lx-skin=cut] .lx-keyface.lx-down{--panel:#ce3150;--ink:white;color:white}
+[data-lx-skin=cut] .lx-keyface:before{top:1px;right:0;bottom:1px;left:0;transform:skewX(var(--lean));background:linear-gradient(105deg,transparent 41%,#fff8 49%,transparent 58%) 135% center/280% 100% no-repeat,var(--panel);box-shadow:0 3px 0 #091d3485}
+[data-lx-skin=cut] .lx-keyface:not(.lx-glyph):after{width:3px;height:15px;right:5px;bottom:5px;background:var(--ink);transform:skewX(var(--lean));opacity:.84}
+[data-lx-skin=cut] .lx-keyface.lx-glyph:before{top:3px;right:2px;bottom:3px;left:2px}
+[data-lx-skin=cut] .lx-keyface.lx-glyph>.lx-keysvg{stroke-width:2;transform:scale(.93)}
+[data-lx-skin=cut]:active .lx-keyface:before{animation:lx-glint .42s linear both}
+@keyframes lx-glint{from{background-position:125% 0}to{background-position:-25% 0}}
+[data-lx-skin=draw] .lx-keyface{--cap:#fff7e7;--lip:#b9a3af;--ink:#362d43;color:var(--ink);font:700 19px/1 KaiTi,"Kaiti SC","Noto Sans SC","Microsoft YaHei",sans-serif;letter-spacing:.03em;--lx-spacing:8px}
+[data-lx-skin=draw] .lx-keyface.lx-major{--cap:#ffd2bb;--lip:#e68c78}
+[data-lx-skin=draw] .lx-keyface.lx-end,[data-lx-skin=draw] .lx-keyface.lx-down{--cap:#fd8794;--lip:#c55b62;--ink:#411426}
+[data-lx-skin=draw] .lx-keyface:before{border:2px solid var(--ink);top:2px;right:-1px;bottom:3px;left:1px;border-radius:43% 9% 32% 7% / 20% 71% 22% 76%;transform:rotate(-1.3deg);background:var(--cap);box-shadow:1px 2px 0 var(--lip)}
+[data-lx-skin=draw]:nth-child(even) .lx-keyface:before{transform:rotate(1.2deg);border-radius:8% 41% 7% 40% / 74% 20% 79% 13%}
+[data-lx-skin=draw] .lx-keyface.lx-glyph:before{top:3px;right:3px;bottom:3px;left:3px;border-radius:46% 55% 46% 40% / 47% 41% 55% 53%;transform:rotate(6deg)}
+[data-lx-skin=draw]:nth-child(even) .lx-keyface.lx-glyph:before{border-radius:34% 61% 55% 50% / 40% 37% 56% 62%;transform:rotate(-6deg)}
+[data-lx-skin=draw] .lx-keyface .lx-keysvg{stroke-width:2.1;transform:rotate(-5deg);width:21px;height:21px}
+[data-lx-skin=draw] .lx-keyface.lx-major:not(.lx-glyph) .lx-ears{display:block;fill:var(--cap);stroke:var(--ink);stroke-linejoin:round;stroke-width:2;position:absolute;top:-7px;right:10px;width:41px;height:15px;transform:rotate(-3deg)}
+[data-lx-skin=draw]:active .lx-keyface{transform:translateY(1px) rotate(-3deg) scale(.95)}
+[data-lx-skin=star] .lx-keyface{--c1:#32416b;--c2:#162547;--edge:#d2b17b;--trim:#ffe8ad;--edge2:#736349;--fg:#fff1d0;color:var(--fg);font:600 17px/1.05 SimSun,"Noto Serif SC",serif;letter-spacing:.1em;padding:0 18px;--lx-spacing:10px}
+[data-lx-skin=star] .lx-keyface.lx-major{--c1:#fff6d8;--c2:#e9d3a3;--edge:#fff0c4;--trim:#745830;--fg:#263456;--edge2:#b59460}
+[data-lx-skin=star] .lx-keyface.lx-end,[data-lx-skin=star] .lx-keyface.lx-down{--c1:#c34750;--c2:#923449;--edge:#ffd5b0;--fg:#fff6e5}
+[data-lx-skin=star] .lx-keyface:before,[data-lx-skin=star] .lx-keyface:after{top:2px;right:-2px;bottom:2px;left:-2px;clip-path:polygon(0 50%,9px 8px,18px 8px,21px 4px,calc(50% - 5px) 4px,50% 0,calc(50% + 5px) 4px,calc(100% - 22px) 4px,calc(100% - 18px) 8px,calc(100% - 9px) 8px,100% 50%,calc(100% - 9px) calc(100% - 8px),calc(100% - 18px) calc(100% - 8px),calc(100% - 22px) calc(100% - 4px),calc(50% + 5px) calc(100% - 4px),50% 100%,calc(50% - 5px) calc(100% - 4px),21px calc(100% - 4px),18px calc(100% - 8px),9px calc(100% - 8px));background:linear-gradient(94deg,var(--edge),#fffadb 18%,var(--edge2) 30%,#fff3b8 52%,var(--edge2) 70%,var(--edge))}
+[data-lx-skin=star] .lx-keyface:after{top:3.5px;right:0;bottom:3.5px;left:0;background:linear-gradient(168deg,var(--c1),var(--c2));z-index:-1}
+[data-lx-skin=star] .lx-keyface:not(.lx-glyph) .lx-keysvg{width:19px;height:19px;stroke-width:1.75}
+[data-lx-skin=star] .lx-keyface:not(.lx-glyph) .lx-klabel:before,[data-lx-skin=star] .lx-keyface:not(.lx-glyph) .lx-klabel:after{content:"";position:absolute;top:calc(50% - 2px);width:4px;height:4px;background:var(--trim);transform:rotate(45deg);opacity:.88}
+[data-lx-skin=star] .lx-keyface .lx-klabel:before{left:7px}
+[data-lx-skin=star] .lx-keyface .lx-klabel:after{right:7px}
+[data-lx-skin=star] .lx-keyface.lx-glyph{padding:0}
+[data-lx-skin=star] .lx-keyface.lx-glyph:before{top:2px;right:2px;bottom:2px;left:2px;clip-path:none;border-radius:50%;box-shadow:0 3px 5px #0a183e4f}
+[data-lx-skin=star] .lx-keyface.lx-glyph:after{top:3.4px;right:3.4px;bottom:3.4px;left:3.4px;clip-path:none;border-radius:50%;box-shadow:inset 0 0 0 2px var(--c2),inset 0 0 0 3px #ecd2945c}
+[data-lx-skin=star] .lx-keyface.lx-glyph .lx-keysvg{width:20px;height:20px;stroke-width:1.65}
+[data-lx-skin=star]:active .lx-keyface{transform:scale(.94);filter:brightness(1.23)}
+[data-lx-skin=tape] .lx-keyface{--top:#f0ebe3;--low:#d5d3ca;--cap:#b5b1a8;--stamp:#273947;--edge:#fffb;--rise:4px;--yy:0px;color:var(--stamp);padding:0 17px;font:650 15px/1 "Noto Sans SC","Microsoft YaHei",sans-serif;letter-spacing:.08em;--lx-spacing:8px;transform:translateY(var(--yy));transition:transform .075s}
+[data-lx-skin=tape] .lx-keyface.lx-major{--top:#ff995e;--low:#f47a39;--cap:#983c20;--edge:#ffcb98;--stamp:#202737}
+[data-lx-skin=tape] .lx-keyface.lx-end,[data-lx-skin=tape] .lx-keyface.lx-down{--top:#fa7066;--low:#e45151;--cap:#88242a;--edge:#ffaea3;--stamp:#47101d}
+[data-lx-skin=tape] .lx-keyface:before{top:1px;right:0;bottom:5px;left:0;border-radius:6px;background:linear-gradient(180deg,var(--top),var(--low));box-shadow:inset 0 1.4px 0 var(--edge),inset 1px 0 1px #fff4,inset -1px 0 1px #0002,0 var(--rise) 0 var(--cap),0 calc(var(--rise) + 1px) 1px #081828c4,0 4px 7px #0c142956;transition:box-shadow .075s}
+[data-lx-skin=tape] .lx-keyface:after{height:2px;bottom:8px;left:12%;right:12%;border-radius:1px;background:repeating-linear-gradient(to right,#28324030 0,#28324030 1px,#fff2 1px,#fff2 3px,transparent 3px,transparent 5px);box-shadow:0 1px #fff3;opacity:.7}
+[data-lx-skin=tape] .lx-keyface .lx-klabel,[data-lx-skin=tape] .lx-keyface .lx-keysvg{margin-top:-5px;text-shadow:0 1px 0 #ffffff9e}
+[data-lx-skin=tape] .lx-keyface.lx-glyph{padding:0}
+[data-lx-skin=tape] .lx-keyface.lx-glyph:before{top:2px;right:2px;bottom:6px;left:2px}
+[data-lx-skin=tape] .lx-keyface.lx-glyph:after{display:none}
+[data-lx-skin=tape] .lx-keyface .lx-keysvg{stroke-width:2.1;width:20px;height:20px}
+[data-lx-skin=tape]:active .lx-keyface{--rise:1px;--yy:3px;transform:translateY(3px);filter:brightness(.96)}
+[data-lx-skin=coast] .lx-keyface{--glass:#ecfcff30;--glow:#bde5ff25;--shine:#ffffffde;--fg:white;--rim:#c2edff94;color:var(--fg);font-weight:550;letter-spacing:.04em;--lx-spacing:9px;text-shadow:0 1px 3px #07193959}
+[data-lx-skin=coast] .lx-keyface:before{content:"";position:absolute;z-index:-1;top:0;right:0;bottom:0;left:0;border-radius:35px;background:linear-gradient(160deg,#ffffff29,#ffffff00 39%,#bddbff0e 69%,#e0ffff28),var(--glass);box-shadow:inset 0 1.4px 1px var(--shine),inset 0 -1px 1.5px var(--rim),inset 1px 0 1px #fff5,inset -1px 0 2px #fff6,inset 0 0 8px 1px var(--glow),0 4px 10px #0c20423b;backdrop-filter:saturate(135%) blur(14px);-webkit-backdrop-filter:saturate(135%) blur(14px)}
+[data-lx-skin=coast] .lx-keyface.lx-major{--glass:#b1f1e0eb;--fg:#0b3b42;--shine:white;--glow:#d0fff9;--rim:#75c9c5;text-shadow:none}
+[data-lx-skin=coast] .lx-keyface.lx-end,[data-lx-skin=coast] .lx-keyface.lx-down{--glass:#dc274df5;--fg:#fff;--shine:#ffadab;--glow:#ff797552;--rim:#ff9db6a8;color:white}
+[data-lx-skin=coast] .lx-keyface.lx-glyph{padding:0}
+[data-lx-skin=coast] .lx-keyface.lx-glyph:before{top:2px;right:2px;bottom:2px;left:2px}
+[data-lx-skin=coast].lx-light-key .lx-keyface:not(.lx-major):not(.lx-down){--glass:#a2bfd633;--rim:#b4cdd866;--glow:#fff5;--fg:#163c56;text-shadow:none}
+[data-lx-skin=coast]:active .lx-keyface{transform:scale(.935)}
+[data-lx-skin=pixel] .lx-keyface{--face:#fff5d1;--lip:#b4996c;--stamp:#152f36;--glint:#ffffffea;color:var(--stamp);font:700 16px/1.25 "Noto Sans SC","Noto Sans SC","Microsoft YaHei",sans-serif;letter-spacing:.09em;transition:transform .08s steps(1)}
+[data-lx-skin=pixel] .lx-keyface.lx-major{--face:#a1f2bc;--lip:#5db28f;--glint:#d4ffdc}
+[data-lx-skin=pixel] .lx-keyface.lx-end,[data-lx-skin=pixel] .lx-keyface.lx-down{--face:#ff8383;--lip:#bb4e57;--stamp:#4f132a;--glint:#ffc7bb}
+[data-lx-skin=pixel] .lx-keyface:before{top:4px;right:4px;bottom:4px;left:4px;border-radius:0;background:var(--face);box-shadow:inset 0 3px 0 var(--glint),inset 0 -4px 0 var(--lip),3px 0 0 #112636,-3px 0 0 #112636,0 -3px 0 #112636,0 3px 0 #112636,0 6px 0 #10212d,3px 3px 0 #10212d,-3px 3px 0 #10212d;transition:box-shadow .08s steps(1)}
+[data-lx-skin=pixel] .lx-keyface.lx-glyph{padding:0}
+[data-lx-skin=pixel] .lx-keyface .lx-klabel,[data-lx-skin=pixel] .lx-keyface .lx-keysvg{margin-top:-2px}
+[data-lx-skin=pixel] .lx-keyface .lx-keysvg{width:22px;height:22px;stroke-width:2.3;stroke-linejoin:miter;stroke-linecap:square}
+[data-lx-skin=pixel]:active .lx-keyface{transform:translateY(3px)}
+[data-lx-skin=pixel]:active .lx-keyface:before{box-shadow:inset 0 2px 0 var(--lip),3px 0 0 #112636,-3px 0 0 #112636,0 -3px 0 #112636,0 3px 0 #112636}
+
+/* Horizontal picker designed to fit the 786 x 393 CSS px display without scrolling. */
+#lx-set-buttons .lx-keysvg{width:20px;height:20px;flex:none}
+#lx-set-buttons>.lx-keysvg{width:16px;height:16px}
+#lx-set-buttons .lx-row-icon{background:#e1f1f0;color:#265b60}
+#lx-key-picker{
+ width:calc(100vw - 36px);max-width:736px;min-width:0;max-height:calc(100vh - 22px);height:auto;
+ position:fixed;margin:auto;padding:0 17px 8px;box-sizing:border-box;overflow-y:auto;overflow-x:hidden;
+ border:none;border-radius:16px;background:#f6f9fc;color:#163951;box-shadow:0 12px 48px #09193580}
+body.lx-clean #lx-key-picker[open]{height:fit-content!important;min-height:0!important}
+#lx-key-picker::backdrop{background:#06192898}
+#lx-key-picker .lx-key-heading,#lx-key-picker .lx-key-bottom{display:flex;align-items:center;padding:0 2px}
+#lx-key-picker .lx-key-heading{min-height:53px}
+#lx-key-picker .lx-key-heading strong{font-size:19px;color:#17384e;font-weight:650}
+#lx-key-now{font-size:13px;color:#346473;margin:3px auto 0 13px}
+#lx-key-picker button{-webkit-tap-highlight-color:transparent;touch-action:manipulation;box-sizing:border-box}
+#lx-key-picker #lx-key-done{font-size:15px;font-weight:600;padding:0 5px;min-width:54px;min-height:43px;color:#145e67;background:none;border:0;box-shadow:none}
+#lx-key-picker .lx-key-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-gap:7px}
+#lx-key-picker [data-lx-preset]{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;
+ justify-content:center;min-width:0;width:100%;min-height:0;height:clamp(76px,24.5vh,114px);padding:5px 1px 3px;
+ background:#192f44;color:#fff;border:0;border-radius:9px;box-shadow:none;overflow:visible}
+body.lx-clean #lx-key-picker [data-lx-preset][aria-pressed=true]{background:#224b5b!important;color:#fff!important;box-shadow:inset 0 0 0 2.5px #40b9a2}
+#lx-key-picker [data-lx-preset] .lx-keyface{width:86%;height:46px;max-width:135px;min-height:40px;flex:none;
+ font-size:15px;padding:0 8px;--lx-spacing:6px}
+#lx-key-picker [data-lx-preset] .lx-keysvg{margin:0;flex:none;width:19px;height:19px}
+#lx-key-picker [data-lx-preset=draw] .lx-keyface{font-size:17px}
+#lx-key-picker [data-lx-preset=star] .lx-keyface{font-size:16px;letter-spacing:.05em}
+#lx-key-picker .lx-variant-name{display:flex;align-items:center;margin-top:5px;height:21px;font-size:14px;line-height:1.2;font-weight:500;color:#eff7ff}
+#lx-key-picker .lx-variant-name .lx-keysvg{display:none}
+#lx-key-picker [aria-pressed=true] .lx-variant-name{font-weight:650;color:#affbea}
+#lx-key-picker [aria-pressed=true] .lx-variant-name .lx-keysvg{display:inline-block;width:16px;height:16px;margin-left:4px;stroke-width:2.4}
+#lx-key-picker button:focus-visible,#lx-key-quiet:focus-visible{outline:2px solid #138b8c;outline-offset:2px}
+#lx-key-picker .lx-key-bottom{min-height:46px;justify-content:space-between;flex-wrap:wrap;margin-top:4px}
+#lx-key-picker .lx-key-bottom label{display:flex;align-items:center;min-height:40px;cursor:pointer;color:#17394a;white-space:nowrap;font-size:14px;font-weight:500;margin:0}
+#lx-key-picker #lx-key-quiet{-webkit-appearance:checkbox;appearance:auto;accent-color:#187564;width:18px;height:18px;min-height:0;padding:0;border:0;margin:0 8px 0 0;box-shadow:none}
+body.lx-clean #lx-key-picker #lx-key-quiet:checked{background-color:#187564!important}
+#lx-key-hint{font-size:13px;color:#486575;line-height:1.4}
+@media(max-height:350px){
+ #lx-key-picker{max-height:calc(100vh - 12px);padding-bottom:4px}
+ #lx-key-picker .lx-key-heading{min-height:43px}
+ #lx-key-picker [data-lx-preset] .lx-keyface{height:41px}
+ #lx-key-picker .lx-key-bottom{margin-top:1px;min-height:38px}
+ #lx-key-picker .lx-variant-name{margin-top:2px;font-size:13px}
+}
+@media(max-width:660px){
+ #lx-key-picker{padding-left:9px;padding-right:9px;width:calc(100vw - 16px)}
+ #lx-key-picker .lx-key-grid{grid-gap:5px}
+ #lx-key-picker [data-lx-preset] .lx-keyface{width:90%;font-size:14px;--lx-spacing:5px;letter-spacing:.01em}
+ #lx-key-picker [data-lx-preset=star] .lx-keyface{font-size:14px}
+}
+@media(max-width:520px){#lx-key-picker .lx-key-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+/* Source IDs retain the original event handlers and native call/recording state. */
+body.lx-landscape #lingxi-app #companion-page button[data-lx-skin],
+body.lx-landscape #lingxi-app #call-page.lx-call-page button[data-lx-skin],
+body.lx-landscape #scene-options .scene-menu-title button[data-lx-skin]{
+  color:inherit!important;background:transparent!important;border:none!important;
+  margin:0;padding:0!important;box-shadow:none!important;border-radius:0!important;
+  font-size:0!important;text-indent:0!important;line-height:0!important;overflow:visible!important;
+  -webkit-tap-highlight-color:transparent;touch-action:manipulation}
+body.lx-landscape #lingxi-app #companion-page button[data-lx-skin]:before,
+body.lx-landscape #lingxi-app #companion-page button[data-lx-skin]:after,
+body.lx-landscape #lingxi-app #call-page.lx-call-page button[data-lx-skin]:before,
+body.lx-landscape #lingxi-app #call-page.lx-call-page button[data-lx-skin]:after,
+body.lx-landscape #lingxi-app #call-page #call-mute[aria-pressed=true]:after{display:none!important;content:none!important}
+body.lx-landscape #lingxi-app [data-lx-skin][hidden],#scene-options [data-lx-skin][hidden],
+body.lx-landscape #scene-tools [hidden],body.lx-landscape #lx-key-wake[hidden]{display:none!important}
+body.lx-landscape #lingxi-app #companion-page button[data-lx-skin]:not(.lx-label-key){
+  min-height:44px!important;min-width:44px!important;width:44px!important;height:44px!important}
+body.lx-landscape #lingxi-app #companion-page #mic[hidden],
+body.lx-landscape #lingxi-app #companion-page #mic-cancel[hidden]{display:none!important}
+body.lx-landscape #lingxi-app #companion-page #scene-tools{top:10px;left:11px;right:12px;align-items:flex-start}
+body.lx-landscape #lingxi-app #companion-page #scene-tools #scene-clock{margin-right:auto}
+body.lx-landscape #lingxi-app #companion-page #scene-tools button+button{margin-left:6px}
+body.lx-landscape.lx-desk-mode #lingxi-app #companion-page #scene-tools{top:3.6vh;left:auto;right:2.8vw}
+body.lx-landscape #lingxi-app #companion-page .lx-desk-actions{left:7%;bottom:9%;padding:0;transition:opacity .18s,transform .18s}
+body.lx-landscape #lingxi-app #companion-page .lx-desk-actions #lx-desk-call,
+body.lx-landscape #lingxi-app #companion-page .lx-desk-actions #lx-desk-chat{
+ width:clamp(122px,17.7vw,166px);height:clamp(46px,12.5vh,61px);min-width:0}
+body.lx-landscape #lingxi-app #companion-page .lx-desk-actions #lx-desk-chat{
+ margin-left:14px;width:clamp(94px,14vw,130px)}
+body.lx-landscape[data-lx-buttons=star] #lingxi-app #companion-page .lx-desk-actions #lx-desk-call{
+ width:clamp(138px,19.4vw,174px);height:clamp(52px,13.9vh,64px)}
+body.lx-landscape[data-lx-buttons=star] #lingxi-app #companion-page .lx-desk-actions #lx-desk-chat{
+ width:clamp(108px,15.3vw,136px);height:clamp(52px,13.9vh,64px)}
+body.lx-landscape #lingxi-app #companion-page .lx-desk-actions .lx-keyface{padding:0 6px}
+body.lx-landscape #lingxi-app #companion-page .lx-desk-actions .lx-keysvg{margin-right:0}
+body.lx-landscape #lingxi-app #companion-page .lx-desk-actions #scene-menu{display:inline-flex!important;min-width:50px!important;width:50px!important;height:46px!important}
+body.lx-landscape #lingxi-app #companion-page .lx-chat-actions{grid-template-columns:44px 44px;grid-column-gap:6px}
+body.lx-landscape #lingxi-app #companion-page #new-chat{margin-right:0!important}
+body.lx-landscape #lingxi-app #companion-page #chat-form{grid-template-columns:minmax(0,1fr) 44px auto 44px;align-items:center;padding:4px 5px}
+body.lx-landscape #lingxi-app #companion-page #send{margin-left:0!important}
+body.lx-landscape #lingxi-app #companion-page #lx-desk-time{letter-spacing:-.027em}
+body.lx-landscape #lingxi-app #call-page .call-top button[data-lx-skin]{min-height:44px;height:45px;margin-right:8px}
+body.lx-landscape #lingxi-app #call-page #call-back{width:99px}
+body.lx-landscape #lingxi-app #call-page #call-config{width:76px}
+body.lx-landscape #lingxi-app #call-page #call-frame{width:44px;margin-right:0}
+body.lx-landscape #lingxi-app #call-page #call-back .lx-keyface,body.lx-landscape #lingxi-app #call-page #call-config .lx-keyface{padding:0 6px;font-size:15px;--lx-spacing:5px}
+body.lx-landscape #lingxi-app #call-page #call-back .lx-keysvg{width:17px}
+body.lx-landscape #lingxi-app #call-page #call-start .lx-keyface{max-width:350px;max-height:62px;min-height:47px}
+body.lx-landscape #lingxi-app #call-page #call-start[hidden],
+body.lx-landscape #lingxi-app #call-page #call-hangup[hidden]{display:none!important}
+body.lx-landscape #lingxi-app #call-page .call-live-pill{padding:0 5px;background:transparent;border:0;color:white;text-shadow:0 1px 4px #0a223f}
+body.lx-landscape #lingxi-app #call-page #call-status,body.lx-landscape #lingxi-app #call-page #call-timer{text-shadow:0 1px 5px #0a203b}
+#scene-options .scene-menu-title strong{margin-right:auto;font-size:16px;white-space:nowrap}
+#scene-options .scene-menu-title #lx-key-shortcut{width:80px;height:40px;font-size:14px;font-weight:600;color:#176571;margin-left:4px}
+body.lx-landscape #scene-options .scene-menu-title button[data-lx-skin]{display:inline-flex;width:42px;height:42px;margin-left:2px}
+#scene-options .scene-menu-title .lx-keyface{font-size:14px}
+#scene-tools .lx-keyface svg,#call-frame .lx-keyface svg,#scene-tools .lx-keyface .lx-keysvg{margin:0}
+[data-lx-skin] .lx-keyface .lx-keysvg:not(:only-child){margin-right:0}
+body.lx-landscape .lx-simple-key .lx-keyface.lx-glyph:before,body.lx-landscape .lx-simple-key .lx-keyface.lx-glyph:after{display:none}
+body.lx-landscape .lx-simple-key .lx-keyface.lx-glyph{color:white;text-shadow:none;background:none;padding:0;transform:none}
+body.lx-landscape .lx-simple-key .lx-keyface.lx-glyph .lx-keysvg{width:22px;height:22px;margin:0;transform:none;stroke-width:1.85;filter:drop-shadow(0 1px 2px #092341a8)}
+body.lx-landscape .lx-simple-key.lx-light-key .lx-keyface.lx-glyph{color:#143d54}
+body.lx-landscape .lx-simple-key.lx-light-key .lx-keyface.lx-glyph .lx-keysvg{filter:none}
+body.lx-landscape .lx-simple-key .lx-keyface.lx-glyph.lx-down{color:#ffb7a5}
+body.lx-landscape .lx-simple-key.lx-light-key .lx-keyface.lx-glyph.lx-down{color:#ac2e46}
+body.lx-landscape .lx-simple-key:active .lx-keyface.lx-glyph .lx-keysvg{transform:scale(.86);opacity:.8}
+body.lx-landscape.lx-photo-background #scene-tools .lx-simple-key .lx-keyface{color:white}
+body.lx-landscape.lx-photo-background #scene-tools .lx-simple-key .lx-keyface .lx-keysvg{filter:drop-shadow(0 1px 2px #071427) drop-shadow(0 0 3px #071427)}
+
+
+/* Star orbit is a disclosure button, not a second copy of the three tools. */
+#scene-tools #lx-orbit-ink{position:absolute;top:0;right:-3px;width:181px;height:178px;overflow:visible;pointer-events:none;z-index:-1;filter:drop-shadow(0 1px 2px #152443)}
+#scene-tools.lx-arc-open:before{content:"";position:absolute;top:-25px;right:-25px;width:221px;height:245px;pointer-events:none;z-index:-2;background:radial-gradient(circle at 76% 18%,#0615315c 5%,#091b39c7 54%,transparent 71%)}
+#scene-tools #scene-orbit .lx-keyface{--c1:#314674;--c2:#142543;--fg:#ffedbb;--edge:#f2d193;transition:transform .23s}
+#scene-tools #scene-orbit .lx-keysvg{width:24px;height:24px;filter:drop-shadow(0 0 3px #ffdd882e)}
+#scene-orbit[aria-expanded=true] .lx-keyface{transform:rotate(36deg)}
+body.lx-landscape #lingxi-app #companion-page #scene-tools.lx-arc-open [data-lx-tip]{position:absolute;top:1px;margin:0;right:122px;animation:lx-key-orbit .2s ease-out both}
+body.lx-landscape #lingxi-app #companion-page #scene-tools.lx-arc-open #scene-frame{top:85px;right:80px;animation-delay:.025s}
+body.lx-landscape #lingxi-app #companion-page #scene-tools.lx-arc-open #scene-menu{top:121px;right:0;animation-delay:.05s}
+#scene-tools.lx-arc-open .lx-keyface.lx-orbit-key{color:#ffecbd}
+#scene-tools.lx-arc-open .lx-orbit-key .lx-keysvg{width:20px;height:20px}
+#scene-tools [data-lx-tip] .lx-arc-label{display:none}
+#scene-tools.lx-arc-open [data-lx-tip] .lx-arc-label{display:block;position:absolute;left:-2px;right:-2px;top:100%;text-align:center;font:600 12px/1.35 sans-serif;white-space:nowrap;color:#fff3d3;text-shadow:0 1px 3px #06152d,0 0 6px #06152d}
+@keyframes lx-key-orbit{from{opacity:.1;transform:translate(8px,-6px) scale(.83)}to{opacity:1;transform:none}}
+body.lx-landscape[data-lx-buttons=tape] #lingxi-app #companion-page .lx-desk-actions{
+ padding:6px;bottom:8%;border-radius:8px;background:#202831;
+ box-shadow:inset 0 0 0 1px #fffffff0,0 0 0 2.4px #afb5b9,0 0 0 3px #edf3fc88,0 7px 13px #09192c70}
+body.lx-landscape[data-lx-buttons=tape] #lingxi-app #companion-page .lx-desk-actions #lx-desk-chat,
+body.lx-landscape[data-lx-buttons=tape] #lingxi-app #companion-page .lx-desk-actions #scene-menu{margin-left:3px}
+body.lx-landscape[data-lx-buttons=tape] #lingxi-app #companion-page .lx-desk-actions button[data-lx-skin]{height:47px!important}
+body.lx-landscape[data-lx-buttons=tape] .lx-desk-actions .lx-keyface:before{border-radius:3px;box-shadow:inset 0 1.5px 0 var(--edge),inset 1px 0 #ffffff75,inset -1px 0 1px #1b31481c,0 var(--rise) 0 var(--cap)}
+body.lx-landscape[data-lx-buttons=tape] .lx-desk-actions #scene-menu .lx-keyface{--top:#525d69;--low:#354150;--cap:#27333a;--edge:#9cabb7;color:#fff}
+body.lx-landscape[data-lx-buttons=tape] .lx-desk-actions #scene-menu .lx-keyface:before{top:1px;right:0;bottom:5px;left:0}
+body.lx-landscape[data-lx-buttons=tape] .lx-desk-actions .lx-major:after{left:auto;top:6px;right:6px;bottom:auto;width:5px;height:5px;border-radius:50%;background:#592718;box-shadow:0 1px 1px #fed099}
+body.lx-landscape[data-lx-buttons=coast] #lingxi-app #companion-page .lx-desk-actions{
+ isolation:isolate;border-radius:35px;bottom:7.5%;padding:6px;
+ background:linear-gradient(160deg,#fff2,transparent 39%,#bddbff0e 69%,#e0ffff28),#7d9cc952;
+ box-shadow:inset 0 1.4px 1px #f8fbffeb,inset 0 -1px 2px #d5ffff8a,inset 1px 0 1px #fff5,inset -1px 0 2px #fff6,inset 0 0 8px 1px #d0fff841,0 4px 10px #0c20423b;
+ -webkit-backdrop-filter:blur(13px);backdrop-filter:blur(13px)}
+body.lx-landscape[data-lx-buttons=coast] #lingxi-app #companion-page .lx-desk-actions #lx-desk-chat{margin-left:0}
+body.lx-landscape[data-lx-buttons=coast] .lx-desk-actions #lx-desk-chat .lx-keyface:before,
+body.lx-landscape[data-lx-buttons=coast] .lx-desk-actions #scene-menu .lx-keyface:before{display:none}
+body.lx-landscape[data-lx-buttons=coast] .lx-desk-actions #lx-desk-chat .lx-keyface:after{right:0;width:1px;height:19px;top:30%;background:#e8faf885}
+body.lx-landscape[data-lx-buttons=coast] .lx-desk-actions #scene-menu .lx-keyface{color:white}
+body.lx-bar-asleep #lingxi-app #companion-page .lx-desk-actions{visibility:hidden;opacity:0;pointer-events:none;transform:translateY(15px)}
+body.lx-bar-asleep #lingxi-app #companion-page .lx-desk-actions button{pointer-events:none!important}
+body.lx-landscape #lx-key-wake{position:absolute;display:flex;align-items:flex-end;justify-content:center;bottom:0;left:calc(50% - 70px);width:140px;height:45px;border:none;background:none;box-shadow:none;padding:0;pointer-events:auto}
+#lx-key-wake:before{content:"";display:block;margin:0 0 9px;width:84px;height:4px;border-radius:8px;background:#d5ffffaf}
+body.lx-landscape[data-lx-buttons=line] .lx-desk-actions:before{content:"";position:absolute;top:-12px;right:-26px;bottom:-10px;left:-26px;pointer-events:none;background:radial-gradient(ellipse,#112b47dc 10%,#122e47be 50%,transparent 74%)}
+body.lx-landscape[data-lx-buttons=pixel] #lingxi-app #companion-page #scene-menu .lx-keyface{--face:#fff5d1;--lip:#b4996c;--stamp:#173443}
+body.lx-landscape[data-lx-buttons=pixel] #lingxi-app #companion-page #messages .bubble{border-radius:2px;box-shadow:2px 2px 0 #19354042}
+@media(max-width:650px){
+ body.lx-landscape #lingxi-app #companion-page #scene-tools{left:5px;right:5px;top:6px}
+ body.lx-landscape #lingxi-app #companion-page #scene-tools button+button{margin-left:3px}
+ body.lx-landscape #lingxi-app #companion-page .lx-desk-actions .lx-keyface{font-size:15px;--lx-spacing:6px}
+ body.lx-landscape #lingxi-app #call-page #call-back{width:82px}
+ body.lx-landscape #lingxi-app #call-page #call-config{width:68px}
+ body.lx-landscape #lingxi-app #call-page .call-live-pill{max-width:49vw}
+}
+@media(prefers-reduced-motion:reduce){
+ [data-lx-skin] .lx-keyface,[data-lx-skin] .lx-keyface:before,[data-lx-skin] .lx-keyface:after,#scene-tools.lx-arc-open [data-lx-tip],.lx-desk-actions{transition:none!important;animation:none!important}
+}

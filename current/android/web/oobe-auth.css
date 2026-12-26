@@ -1,0 +1,851 @@
+/* Lingxi OOBE & Daily Login styles (Graphite + Lavender + Warm White, WebView 83 safe) */
+body.login-pending {
+  overflow: hidden;
+  background: #f5f2f9;
+}
+
+body.login-pending #lingxi-app {
+  visibility: hidden;
+  pointer-events: none;
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+#welcome-screen.welcome-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 500;
+  background: radial-gradient(ellipse at 25% 20%, #ece4f5 0%, #f5f2f9 72%);
+  color: #30283f;
+  overflow: hidden;
+  display: block;
+  min-height: 0;
+  font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+}
+
+.lx-oobe-shell,
+.lx-login-shell {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 10px 18px 12px;
+  box-sizing: border-box;
+}
+
+.lx-oobe-top,
+.lx-login-top {
+  flex: none;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.lx-oobe-brand {
+  display: flex;
+  align-items: center;
+}
+
+.lx-brand-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #8662e4, #6342b8);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 8px;
+  box-shadow: 0 3px 8px rgba(103, 70, 192, 0.25);
+}
+
+.lx-oobe-brand strong {
+  font-size: 15px;
+  font-weight: 600;
+  color: #30283f;
+  letter-spacing: 1px;
+}
+
+.lx-oobe-brand small {
+  margin-left: 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(185, 157, 242, 0.14);
+  color: #694b94;
+  font-size: 11px;
+}
+
+.lx-stepper {
+  display: flex;
+  align-items: center;
+}
+
+.lx-step-item {
+  display: inline-flex;
+  align-items: center;
+  font-size: 11px;
+  color: #685c79;
+}
+
+.lx-step-item i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  margin-right: 4px;
+  border-radius: 50%;
+  font-style: normal;
+  font-size: 10px;
+  background: #ffffff;
+  color: #5d526f;
+}
+
+.lx-step-item.is-now {
+  color: #30283f;
+  font-weight: 600;
+}
+
+.lx-step-item.is-now i {
+  background: #6e4cc2;
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: 0 2px 6px rgba(110, 76, 194, 0.32);
+}
+
+.lx-step-item.is-done {
+  color: #286a49;
+}
+
+.lx-step-item.is-done i {
+  background: rgba(123, 216, 168, 0.22);
+  color: #276b4a;
+}
+
+.lx-step-line {
+  display: inline-block;
+  width: 14px;
+  height: 1px;
+  margin: 0 6px;
+  background: rgba(78, 59, 103, 0.14);
+}
+
+.lx-oobe-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+}
+
+.lx-oobe-hero {
+  width: 44%;
+  flex: none;
+  padding-right: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.lx-oobe-side {
+  width: 36%;
+  flex: none;
+  padding-right: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.lx-hero-visual {
+  position: relative;
+  width: 100%;
+  margin-bottom: 10px;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(110, 76, 194, 0.16);
+  box-shadow: 0 10px 26px rgba(96, 68, 166, 0.12);
+}
+
+.lx-hero-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 146px;
+}
+
+.lx-hero-tags {
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 8px;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.lx-hero-tags span {
+  padding: 2px 8px;
+  margin: 0 3px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.84);
+  border: 1px solid rgba(110, 76, 194, 0.18);
+  color: #55379e;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.lx-step-icon,
+.lx-oobe-orb {
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #efe7fb, #e2d4f8);
+  border: 1px solid rgba(110, 76, 194, 0.24);
+  color: #6745bc;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  box-shadow: 0 4px 12px rgba(103, 69, 188, 0.12);
+}
+
+.lx-oobe-hero h1,
+.lx-oobe-side h1,
+.lx-login-intro h1 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #271f36;
+  line-height: 1.28;
+}
+
+.lx-oobe-hero p,
+.lx-oobe-side p,
+.lx-login-intro p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.6;
+  color: #615475;
+}
+
+.lx-oobe-card,
+.lx-login-card {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: #ffffff;
+  border: 1px solid rgba(78, 59, 103, 0.1);
+  box-shadow: 0 8px 24px rgba(84, 58, 132, 0.07);
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  overflow: auto;
+}
+
+.lx-card-head-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.lx-card-head-meta h2 {
+  margin: 0;
+}
+
+.lx-card-head-meta span {
+  font-size: 11px;
+  color: #7c6f91;
+  background: #f4effa;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.lx-oobe-card h2 {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #5c3e9e;
+}
+
+.lx-oobe-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.lx-oobe-list li {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+  margin-top: 8px;
+  border-radius: 13px;
+  background: #f5f0fb;
+  border: 1px solid rgba(110, 76, 194, 0.08);
+}
+
+.lx-oobe-list li:first-child {
+  margin-top: 0;
+}
+
+.lx-oobe-list li > span.lx-list-ico,
+.lx-oobe-list li > span {
+  width: 34px;
+  height: 34px;
+  flex: none;
+  margin-right: 12px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid rgba(110, 76, 194, 0.16);
+  color: #6b49c0;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(107, 73, 192, 0.08);
+}
+
+.lx-list-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.lx-list-step {
+  flex: none;
+  margin-left: 8px;
+  font-style: normal;
+  font-size: 11px;
+  font-weight: 700;
+  color: #9b89be;
+}
+
+.lx-oobe-list strong {
+  display: block;
+  font-size: 13px;
+  color: #30283f;
+}
+
+.lx-oobe-list small {
+  display: block;
+  font-size: 11px;
+  color: #625574;
+  margin-top: 2px;
+}
+
+.lx-label {
+  display: block;
+  font-size: 11px;
+  color: #625574;
+  margin-bottom: 6px;
+}
+
+.lx-region-box {
+  margin-top: 14px;
+}
+
+.lx-chip-wrap {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.lx-chip {
+  padding: 6px 11px;
+  margin: 0 6px 6px 0;
+  border-radius: 10px;
+  border: 1px solid rgba(78, 59, 103, 0.1);
+  background: #ffffff;
+  color: #54476a;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.lx-chip.is-selected {
+  background: rgba(110, 76, 194, 0.14);
+  border-color: #6e4cc2;
+  color: #462b8a;
+  font-weight: 600;
+}
+
+.lx-choice-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  margin-top: 8px;
+  border-radius: 12px;
+  border: 1px solid rgba(78, 59, 103, 0.08);
+  background: #f2edf7;
+  color: #30283f;
+  text-align: left;
+  cursor: pointer;
+}
+
+.lx-choice-row:first-child {
+  margin-top: 0;
+}
+
+.lx-choice-row small {
+  color: #625574;
+  font-size: 11px;
+}
+
+.lx-choice-row.is-selected {
+  background: rgba(110, 76, 194, 0.11);
+  border-color: #6e4cc2;
+}
+
+.lx-oobe-foot {
+  flex: none;
+  height: 44px;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.lx-foot-note {
+  display: inline-flex;
+  align-items: center;
+  font-size: 11px;
+  color: #655974;
+}
+
+.lx-foot-note svg {
+  margin-right: 6px;
+  color: #6e4cc2;
+}
+
+.lx-foot-right {
+  display: flex;
+  align-items: center;
+}
+
+.lx-foot-right .lx-btn + .lx-btn {
+  margin-left: 8px;
+}
+
+.lx-btn {
+  min-height: 36px;
+  padding: 0 16px;
+  border-radius: 11px;
+  border: 1px solid transparent;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.lx-btn-sm {
+  min-height: 30px;
+  padding: 0 12px;
+  font-size: 12px;
+}
+
+.lx-btn-primary {
+  background: linear-gradient(135deg, #7c58d4, #6342b8);
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 5px 14px rgba(102, 69, 189, 0.26);
+}
+
+.lx-btn-primary:active {
+  background: #5838aa;
+}
+
+.lx-btn-secondary {
+  background: #ebe2f4;
+  border-color: rgba(185, 157, 242, 0.35);
+  color: #30283f;
+}
+
+.lx-btn-ghost {
+  background: transparent;
+  border-color: rgba(78, 59, 103, 0.12);
+  color: #514562;
+}
+
+/* Wi-Fi list */
+.lx-wifi-status-box {
+  margin-top: 14px;
+}
+
+.lx-status-pill {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #f2edf7;
+  color: #5d526f;
+  font-size: 11px;
+}
+
+.lx-status-pill.is-ok {
+  background: rgba(123, 216, 168, 0.16);
+  color: #276b4a;
+}
+
+.lx-card-head {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.lx-card-head strong {
+  font-size: 13px;
+  color: #30283f;
+}
+
+.lx-wifi-list {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+
+.lx-wifi-item {
+  border-radius: 12px;
+  background: #f2edf7;
+  border: 1px solid rgba(78, 59, 103, 0.06);
+  margin-top: 7px;
+  overflow: hidden;
+}
+
+.lx-wifi-item:first-child {
+  margin-top: 0;
+}
+
+.lx-wifi-item.is-connected {
+  border-color: rgba(123, 216, 168, 0.4);
+  background: rgba(123, 216, 168, 0.08);
+}
+
+.lx-wifi-item.is-open {
+  border-color: rgba(185, 157, 242, 0.5);
+}
+
+.lx-wifi-row {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+.lx-wifi-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #b8acc8;
+  margin-right: 10px;
+  flex: none;
+}
+
+.lx-wifi-dot.on {
+  background: #276b4a;
+}
+
+.lx-wifi-dot.busy {
+  background: #775114;
+}
+
+.lx-wifi-meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.lx-wifi-meta strong {
+  display: block;
+  font-size: 13px;
+  color: #30283f;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lx-wifi-meta small {
+  display: block;
+  font-size: 11px;
+  color: #625574;
+}
+
+.lx-wifi-lock {
+  font-size: 11px;
+  color: #625574;
+  margin-left: 8px;
+}
+
+.lx-wifi-pass {
+  padding: 0 12px 10px;
+}
+
+.lx-wifi-empty {
+  padding: 20px 10px;
+  text-align: center;
+  color: #625574;
+  font-size: 12px;
+}
+
+/* Forms */
+.lx-field {
+  margin-top: 8px;
+}
+
+.lx-field:first-child {
+  margin-top: 0;
+}
+
+.lx-field label {
+  display: block;
+  font-size: 11px;
+  color: #5f5472;
+  margin-bottom: 4px;
+}
+
+.lx-field input {
+  width: 100%;
+  height: 36px;
+  padding: 0 11px;
+  border-radius: 10px;
+  border: 1px solid rgba(78, 59, 103, 0.12);
+  background: #f6f1fa;
+  color: #30283f;
+  font-size: 13px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.lx-field input:focus {
+  border-color: #6e4cc2;
+  box-shadow: 0 0 0 2px rgba(110, 76, 194, 0.22);
+}
+
+.lx-field-pair {
+  display: flex;
+  margin-top: 8px;
+}
+
+.lx-field-pair .lx-field {
+  flex: 1;
+  margin-top: 0;
+}
+
+.lx-field-pair .lx-field + .lx-field {
+  margin-left: 10px;
+}
+
+.lx-input-row {
+  display: flex;
+  align-items: center;
+}
+
+.lx-input-row input {
+  flex: 1;
+  min-width: 0;
+}
+
+.lx-eye-toggle {
+  width: 34px;
+  height: 34px;
+  margin-left: 6px;
+  border-radius: 9px;
+  border: 1px solid rgba(78, 59, 103, 0.1);
+  background: #f2edf7;
+  color: #514562;
+  font-size: 14px;
+  cursor: pointer;
+  flex: none;
+}
+
+.lx-input-row .lx-btn {
+  margin-left: 6px;
+}
+
+.lx-form-err {
+  margin: 6px 0 0;
+  min-height: 16px;
+  font-size: 11px;
+  color: #a8324a;
+}
+
+.lx-upgrade-tip {
+  margin-top: 12px !important;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: rgba(185, 157, 242, 0.14);
+  color: #63488b !important;
+  font-size: 11px !important;
+}
+
+/* Daily Login */
+.lx-login-meta {
+  display: flex;
+  align-items: center;
+}
+
+.lx-meta-chip {
+  padding: 4px 10px;
+  margin-left: 6px;
+  border-radius: 999px;
+  border: 1px solid rgba(78, 59, 103, 0.1);
+  background: #f0eaf6;
+  color: #56466b;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.lx-login-main {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+}
+
+.lx-login-intro {
+  width: 38%;
+  padding-right: 20px;
+  box-sizing: border-box;
+}
+
+.lx-login-badge {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #efe7fb, #e2d4f8);
+  border: 1px solid rgba(110, 76, 194, 0.26);
+  color: #6745bc;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  box-shadow: 0 4px 12px rgba(103, 69, 188, 0.12);
+}
+
+.lx-login-card {
+  flex: 1;
+  max-width: 430px;
+  padding: 16px 18px;
+}
+
+.lx-login-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.lx-login-actions .lx-form-err {
+  margin: 0 10px 0 0;
+  flex: 1;
+}
+
+/* Compact login layout when IME is open (top 205px keeps user, pwd, error, button visible!) */
+body.lx-ime-open .lx-login-shell {
+  padding: 6px 14px 6px;
+}
+
+body.lx-ime-open .lx-login-top {
+  height: 26px;
+  margin-bottom: 4px;
+}
+
+body.lx-ime-open .lx-login-badge,
+body.lx-ime-open .lx-step-icon {
+  display: none;
+}
+
+body.lx-ime-open .lx-login-intro {
+  width: 32%;
+  padding-right: 12px;
+}
+
+body.lx-ime-open .lx-login-intro h1 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+body.lx-ime-open .lx-login-card {
+  padding: 10px 14px;
+}
+
+body.lx-ime-open .lx-field {
+  margin-top: 5px;
+}
+
+body.lx-ime-open .lx-field input {
+  height: 32px;
+}
+
+body.lx-ime-open .lx-eye-toggle {
+  height: 32px;
+  width: 32px;
+}
+
+body.lx-ime-open .lx-login-actions {
+  margin-top: 6px;
+}
+
+body.lx-ime-open .lx-oobe-top {
+  height: 24px;
+  margin-bottom: 4px;
+}
+
+body.lx-ime-open .lx-oobe-side {
+  justify-content: flex-start;
+  overflow: hidden;
+  padding-top: 2px;
+}
+
+body.lx-ime-open .lx-oobe-side h1 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+body.lx-ime-open .lx-oobe-side p {
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+body.lx-ime-open .lx-upgrade-tip {
+  display: none;
+}
+
+body.lx-ime-open .lx-oobe-foot {
+  height: 34px;
+  margin-top: 4px;
+}
+
+.lx-login-wifi-overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 600;
+  background: rgba(50, 36, 64, .28);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.lx-wifi-modal {
+  width: 100%;
+  max-width: 520px;
+  max-height: 100%;
+}

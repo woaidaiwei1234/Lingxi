@@ -1,0 +1,49 @@
+{
+  "source_version": "1.0.28/code64 candidate frontend source",
+  "method": "Orca isolated browser preview with demo bridge and fictional data",
+  "boundary": "Not an installed APK, not a WebView83 device capture, not cloud streaming or real-call acceptance evidence.",
+  "privacy": "Five original PNGs inspected: no real account, private chat, key, network identifier or pairing code; demo is fictional.",
+  "attribution": "DeepSeekChanQ: 上善无形 / ZipZipPipe / 氵六青, CC BY-NC-SA 4.0; see ../DEPENDENCIES.md and model LICENSE/SOURCE.",
+  "images": [
+    {
+      "file": "01-companion-home.png",
+      "caption": "陪伴主界面",
+      "bytes": 144820,
+      "width": 786,
+      "height": 393,
+      "sha256": "25ACC45830D908071392620083CB30FA76AF12C917B48EB0A47897C8989F9530"
+    },
+    {
+      "file": "02-streaming-bubble-actions.png",
+      "caption": "完成回复的气泡长按菜单与朗读条（演示）",
+      "bytes": 154761,
+      "width": 786,
+      "height": 393,
+      "sha256": "9A6916724844B8BAFC540D1384AC79C3C53D2FCDFC6E0E82D1C688735B458171"
+    },
+    {
+      "file": "03-role-selector.png",
+      "caption": "角色切换与试听入口",
+      "bytes": 72271,
+      "width": 786,
+      "height": 393,
+      "sha256": "F82C74273D0D8615F691ED473FC60164F0AA70FB7A9BF638679D992FE9715954"
+    },
+    {
+      "file": "04-voice-call-immersive.png",
+      "caption": "模拟通话界面",
+      "bytes": 157181,
+      "width": 786,
+      "height": 393,
+      "sha256": "36329FD4879C1697A37E894D673DAD6AD719D7058B7820224FBDBBAE3B65CDE4"
+    },
+    {
+      "file": "05-settings-overview.png",
+      "caption": "分组设置页（demo占位账号）",
+      "bytes": 36401,
+      "width": 786,
+      "height": 393,
+      "sha256": "13DFEE83215973556AED6E10506DEFBFE6964DCDB75F1074BF91EF34AB150C64"
+    }
+  ]
+}

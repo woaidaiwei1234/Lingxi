@@ -1,0 +1,14 @@
+YOLOX-S ONNX Model License Notice
+=================================
+
+Model: yolox_s.onnx (input 1x3x640x640, COCO 80 classes, 40.5% AP)
+Source: Megvii-BaseDetection/YOLOX (Release 0.1.1rc0)
+URL: https://github.com/Megvii-BaseDetection/YOLOX/releases/download/0.1.1rc0/yolox_s.onnx
+SHA256: c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063
+
+License: Apache License, Version 2.0
+http://www.apache.org/licenses/LICENSE-2.0
+
+Runtime: Executed offline on-device via bundled ONNX Runtime (MIT License).
+Privacy: Live camera frames stay strictly on-device unless the user explicitly sends
+a summary or triggers future Plan C cloud vision.

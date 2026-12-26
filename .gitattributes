@@ -1,0 +1,14 @@
+# Check text out as LF, including on Git for Windows (core.autocrlf=true).
+* text=auto eol=lf
+
+*.png binary
+*.mp3 binary
+*.wav binary
+*.zip binary
+*.wasm binary
+*.pcm binary
+*.moc3 binary
+*.task binary
+
+# Frozen release sources retain the exact reviewed bytes recorded in the manifest.
+current/** -text

@@ -1,0 +1,4269 @@
+{
+  "schema": 1,
+  "upstream_main": "8dcc67052c9c0a390b272235d1db827d38f53b38",
+  "source_ids": {
+    "B": "Android canonical project (current Android, build entry and assets)",
+    "A": "PC canonical project (server, voice, deploy only; A/android prohibited)",
+    "C": "Changes in the 1.0.29 working branch",
+    "D": "1.0.30 local desk activities",
+    "E": "1.0.32 phone-native online calls and streaming speech",
+    "F": "1.0.33 mobile continuity, separate Android identity, packaging, tests and documentation",
+    "G": "1.0.34 MIX 2S three-scene framing, reversible session administration, tests and documentation",
+    "H": "1.0.35 MIX 2S eight button styles, Star Orbit default, local preference and UI tests",
+    "I": "1.0.36 MIX 2S keyboard layout listener teardown and regression tests"
+  },
+  "release": {
+    "version": "1.0.36",
+    "version_code": 72,
+    "base_commit": "55a50beda5ba4f91098ab315652bad7b1b107693",
+    "application_id": "cn.lingxi.companion.next",
+    "status": "Signed update tested on MIX 2S with fixture data, no real voice, account or cloud verification.",
+    "candidate_apk_sha256": "8B55125C7CB3597A4D0B9842997CBF081CF0E788B7868967627BE0D4F6D143DC",
+    "certificate_sha256": "5575F0DE7F7EAC9348589184924DC46BBC5B071C945D7C83787AD575068B7425"
+  },
+  "frozen_inventory": {
+    "file": "publish-source-inventory.json",
+    "sha256": "271D92C2ACC90880461C3FE01DC96865760CCABFF856F8EE6C642A33D4BB227B",
+    "count": 204
+  },
+  "note": "1.0.36. All tracked current/ files except this inventory are covered. The frozen_inventory field is the 1.0.28 base only. The 36 Android dependencies remain in the separate local archive. This history-free source copy omits device defaults and local path remapping. Inventory digests reflect the redacted copy. APK and certificate digests describe the original release only.",
+  "files": [
+    {
+      "path": "current/Build-Call.ps1",
+      "source_id": "G",
+      "source_relative": "Build-Call.ps1",
+      "bytes": 8106,
+      "sha256": "1F7EB574454D478B66C6817A8668448D4819C447B017C1DF79C1DE95CAA2F820",
+      "kind": "1.0.34 change from F"
+    },
+    {
+      "path": "current/Get-AppVersion.ps1",
+      "source_id": "B",
+      "source_relative": "Get-AppVersion.ps1",
+      "bytes": 607,
+      "sha256": "EAFC42F3FCAD9BC9DFCCE2D402E491B42462BBFE9D3672204942275594571CE1",
+      "kind": "Android B build entry"
+    },
+    {
+      "path": "current/Prepare-Call.ps1",
+      "source_id": "H",
+      "source_relative": "Prepare-Call.ps1",
+      "bytes": 2127,
+      "sha256": "0FD70164BFFB587A255D41D6CAB3C66D73C1643B5070612BE5C4ECC7B0B04E27",
+      "kind": "1.0.35 change from G"
+    },
+    {
+      "path": "current/README.md",
+      "source_id": "I",
+      "source_relative": "README.md",
+      "bytes": 7346,
+      "sha256": "33C74125EDBA47315800217A44BB225465FF1E85CEA2953FEE707AE698B2C217",
+      "kind": "1.0.36 change from H"
+    },
+    {
+      "path": "current/SOURCE-MAP.md",
+      "source_id": "I",
+      "source_relative": "SOURCE-MAP.md",
+      "bytes": 3343,
+      "sha256": "B605CCAF0EB640A9D411E23EEE7E642B5C595CA9AC9F10532687F683D468A928",
+      "kind": "1.0.36 change from H"
+    },
+    {
+      "path": "current/android/AndroidManifest.xml",
+      "source_id": "I",
+      "source_relative": "android/AndroidManifest.xml",
+      "bytes": 6313,
+      "sha256": "101423E192A2C2A4975315193E30F2D0610FC6248997B5BE80B31DD781AEBB40",
+      "kind": "1.0.36 change from H"
+    },
+    {
+      "path": "current/android/assets/private/asr-provenance.json",
+      "source_id": "B",
+      "source_relative": "android/assets/private/asr-provenance.json",
+      "bytes": 1578,
+      "sha256": "13039C42B7D0ABC31471EF433414078DF58E8C58A0920638C080D68847998CE4",
+      "kind": "Reviewed program asset or dependency/attribution metadata; no user state"
+    },
+    {
+      "path": "current/android/assets/private/character-runtime.json",
+      "source_id": "C",
+      "source_relative": "android/assets/private/character-runtime.json",
+      "bytes": 15238,
+      "sha256": "5001E392EB070AF716659AB44C762E25350A4295F62A3F75C5874EE7A7B8F018",
+      "kind": "1.0.29 update"
+    },
+    {
+      "path": "current/android/assets/private/online-tts-provenance.json",
+      "source_id": "B",
+      "source_relative": "android/assets/private/online-tts-provenance.json",
+      "bytes": 639,
+      "sha256": "2000369699E4BAC3824AF28737D5CFF3D6FCFCDC52024357449D1D0B0C952A45",
+      "kind": "Reviewed program asset or dependency/attribution metadata; no user state"
+    },
+    {
+      "path": "current/android/assets/private/pinyin/dict_pinyin.dat",
+      "source_id": "B",
+      "source_relative": "android/assets/private/pinyin/dict_pinyin.dat",
+      "bytes": 1068442,
+      "sha256": "6BF0BBDE4E3134CCE38D08524A9F4DC1AF40435243C8E36B38EB68D1E14462B2",
+      "kind": "Reviewed program asset or dependency/attribution metadata; no user state"
+    },
+    {
+      "path": "current/android/assets/private/tts-provenance.json",
+      "source_id": "B",
+      "source_relative": "android/assets/private/tts-provenance.json",
+      "bytes": 958,
+      "sha256": "3F0F93F3C0986B05F22A372CF86E15801431A74D352015453024A5899AD59C0D",
+      "kind": "Reviewed program asset or dependency/attribution metadata; no user state"
+    },
+    {
+      "path": "current/android/assets/www/app.js",
+      "source_id": "F",
+      "source_relative": "android/assets/www/app.js",
+      "bytes": 58292,
+      "sha256": "27814467CB036B59253E3437A249942EA4EF43B14F49C0366CE194D022108899",
+      "kind": "1.0.33 change from E"
+    },
+    {
+      "path": "current/android/assets/www/appearance.css",
+      "source_id": "B",
+      "source_relative": "android/assets/www/appearance.css",
+      "bytes": 4288,
+      "sha256": "5BFA061212B804D8B1A82FADE6DCCE83CF43C6C0314821E316EB3B083865732A",
+      "kind": "Android B packaged source; mapped generated mirrors intentionally retained"
+    },
+    {
+      "path": "current/android/assets/www/appearance.js",
+      "source_id": "B",
+      "source_relative": "android/assets/www/appearance.js",
+      "bytes": 10053,
+      "sha256": "32537702DE4956CEDE4A1EE43B10DD2E19B931B6B26CEA7ADE1C2C40B23B519C",
+      "kind": "Android B packaged source; mapped generated mirrors intentionally retained"
+    },
+    {
+      "path": "current/android/assets/www/avatar.js",
+      "source_id": "G",
+      "source_relative": "android/assets/www/avatar.js",
+      "bytes": 35692,
+      "sha256": "39FBC77D00B2F3A96FF41A83C5F17EC5928C097DF159258001791AE6FBFD2B85",
+      "kind": "1.0.34 change from D"
+    },
+    {
+      "path": "current/android/assets/www/button-themes.css",
+      "source_id": "H",
+      "source_relative": "android/assets/www/button-themes.css",
+      "bytes": 29702,
+      "sha256": "1663383134B8C1D67C9F564BA6A91449568BAAB6DDB0542A85266D7E85CD4450",
+      "kind": "1.0.35 change from new file"
+    },
+    {
+      "path": "current/android/assets/www/button-themes.js",
+      "source_id": "H",
+      "source_relative": "android/assets/www/button-themes.js",
+      "bytes": 14209,
+      "sha256": "50642D7D8A3C79624FB020217A247738957684D70B332D7F3AD56752F35B6D25",
+      "kind": "1.0.35 change from new file"
+    },
+    {
+      "path": "current/android/assets/www/call-ui.css",
+      "source_id": "F",
+      "source_relative": "android/assets/www/call-ui.css",
+      "bytes": 10072,
+      "sha256": "0F2D8AA18D0125E3E492F737E653FE6AE7F5C018F230A63BA2E046203F391C15",
+      "kind": "1.0.33 change from E"
+    },
+    {
+      "path": "current/android/assets/www/call-ui.js",
+      "source_id": "G",
+      "source_relative": "android/assets/www/call-ui.js",
+      "bytes": 13945,
+      "sha256": "9E5556B3F84465A6FFAF4ABC87A86A69FDF491D37C7F75D9F1A9430D6DC65BF8",
+      "kind": "1.0.34 change from F"
+    },
+    {
+      "path": "current/android/assets/www/characters.js",
+      "source_id": "B",
+      "source_relative": "android/assets/www/characters.js",
+      "bytes": 9545,
+      "sha256": "84726B01D1A9369568288ECE541E794768254EB0A56E62C98408CC2A17CCD219",
+      "kind": "Android B packaged source; mapped generated mirrors intentionally retained"
+    },
+    {
+      "path": "current/android/assets/www/companion.js",
+      "source_id": "F",
+      "source_relative": "android/assets/www/companion.js",
+      "bytes": 6934,
+      "sha256": "22A8B3DE72D73CEFD34843B3BAA759E5D35287391ACC0C1032C3464F19E653B3",
+      "kind": "1.0.33 change from C"
+    },
+    {
+      "path": "current/android/assets/www/credits.html",
+      "source_id": "B",
+      "source_relative": "android/assets/www/credits.html",
+      "bytes": 6035,
+      "sha256": "E0FE1C20D587DD864F6999396FC93D257634BBD64EE0FB306C0D45FC06E1CEB8",
+      "kind": "Android B packaged source; mapped generated mirrors intentionally retained"
+    },
+    {
+      "path": "current/android/assets/www/experience.css",
+      "source_id": "B",
+      "source_relative": "android/assets/www/experience.css",
+      "bytes": 38191,
+      "sha256": "58749C93CFE39AA7C9F20EEA6A4D901E8534923E23032A5EE7F5F2AFC1E58D66",
+      "kind": "Android B packaged source; mapped generated mirrors intentionally retained"
+    },
+    {
+      "path": "current/android/assets/www/experience.js",
+      "source_id": "G",
+      "source_relative": "android/assets/www/experience.js",
+      "bytes": 48573,
+      "sha256": "EEBBD7F1C620A7A38A6AD142D33DB0DC39073823743F12DC19FD0B48938135C3",
+      "kind": "1.0.34 change from B"
+    },
+    {
+      "path": "current/android/assets/www/hand-tracker.js",
+      "source_id": "B",
+      "source_relative": "android/assets/www/hand-tracker.js",
+      "bytes": 6748,
+      "sha256": "31CA2CFF52A4015546C44864DB3EEBB42AE07D6CE70A270668CACCA3C03098CB",
+      "kind": "Android B packaged source; mapped generated mirrors intentionally retained"
+    },
+    {
+      "path": "current/android/assets/www/hand/SOURCES.txt",
+      "source_id": "B",
+      "source_relative": "android/assets/www/hand/SOURCES.txt",
+      "bytes": 536,
+      "sha256": "2310D1F0D57B7F216497F9DF10A2BA539EB096BEF72A1853830A3573D80E3715",
+      "kind": "Reviewed program asset or dependency/attribution metadata; no user state"
+    },
+    {
+      "path": "current/android/assets/www/index.html",
+      "source_id": "H",
+      "source_relative": "android/assets/www/index.html",
+      "bytes": 20063,
+      "sha256": "A7DCC1BE64E1EC1BB68FF0CF636C0BADA5F3B0F47A8641EDFCED5A77FA683E32",
+      "kind": "1.0.35 change from G"
+    },
+    {
+      "path": "current/android/assets/www/interaction-engine.css",
+      "source_id": "D",
+      "source_relative": "android/assets/www/interaction-engine.css",
+      "bytes": 22549,
+      "sha256": "17DD6471BE23856CB17B4E846F628B7DE262280B5E568F7E45C3EAA92C31D049",
+      "kind": "1.0.30 update"
+    },
+    {
+      "path": "current/android/assets/www/interaction-engine.js",
+      "source_id": "G",
+      "source_relative": "android/assets/www/interaction-engine.js",
+      "bytes": 40672,
+      "sha256": "8EFD2BA48275BAFD3432DCEC38AEC114F90E248B2A13DAA3E156314FE47571CB",
+      "kind": "1.0.34 change from D"
+    },
+    {
+      "path": "current/android/assets/www/iot-panel.css",
+      "source_id": "B",
+      "source_relative": "android/assets/www/iot-panel.css",
+      "bytes": 1783,
+      "sha256": "4582218DFEBD5BF082AC3D22CEA11A424B18AE3091438B824D49CD5AB8742497",
+      "kind": "Android B packaged source; mapped generated mirrors intentionally retained"
+    },
+    {
+      "path": "current/android/assets/www/iot-panel.js",
+      "source_id": "B",
+      "source_relative": "android/assets/www/iot-panel.js",
+      "bytes": 9817,
+      "sha256": "1D8CEAADA9080FE7CA66E5431FBA3DB32E8707B769FACBD7EF34A1B6CBD4ABF1",
+      "kind": "Android B packaged source; mapped generated mirrors intentionally retained"
+    },
+    {
+      "path": "current/android/assets/www/landscape.css",
+      "source_id": "G",
+      "source_relative": "android/assets/www/landscape.css",
+      "bytes": 15751,
+      "sha256": "EA55EF7AFD15117A5CC00FBE1C54F5346F8AEEA86C7BA35BFBEA40CCA9D71087",
+      "kind": "1.0.34 change from new file"
+    },
+    {
+      "path": "current/android/assets/www/landscape.js",
+      "source_id": "H",
+      "source_relative": "android/assets/www/landscape.js",
+      "bytes": 15335,
+      "sha256": "8F8622575E99FF99A19517335974FD5DFF532046572F285740D08D5F87231990",
+      "kind": "1.0.35 change from G"
+    },
+    {
+      "path": "current/android/assets/www/licenses/asr/JNA-Apache-2.0.txt",
+      "source_id": "B",
+      "source_relative": "android/assets/www/licenses/asr/JNA-Apache-2.0.txt",
+      "bytes": 10174,
+      "sha256": "0D542E0C8804E39AA7F37EB00DA5A762149DC682D7829451287E11B938E94594",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/licenses/asr/JNA-LICENSE.txt",
+      "source_id": "B",
+      "source_relative": "android/assets/www/licenses/asr/JNA-LICENSE.txt",
+      "bytes": 797,
+      "sha256": "07C938B23950AB7D47A24EF35F9F5DA3A05AE164278DC959AD6994135ED59FF1",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/licenses/asr/Vosk-Apache-2.0.txt",
+      "source_id": "B",
+      "source_relative": "android/assets/www/licenses/asr/Vosk-Apache-2.0.txt",
+      "bytes": 10173,
+      "sha256": "BB618AF833C817AB01C1564BD3EC75BA4B4F9CF30910A4A2168E30A674EE8CC6",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/licenses/ime/AOSP-PinyinIME-NOTICE.txt",
+      "source_id": "B",
+      "source_relative": "android/assets/www/licenses/ime/AOSP-PinyinIME-NOTICE.txt",
+      "bytes": 10880,
+      "sha256": "8C7788899F273F209560850D202D04B5515E2C4FAE0BDA6004761081C1C9D409",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/licenses/ime/LICENSE.txt",
+      "source_id": "B",
+      "source_relative": "android/assets/www/licenses/ime/LICENSE.txt",
+      "bytes": 670,
+      "sha256": "D76B230A7459D23E9380EE67B419DAD9B7403A4BA46294E820019F842CF82D89",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/licenses/online/Edge-TTS-LICENSE.txt",
+      "source_id": "B",
+      "source_relative": "android/assets/www/licenses/online/Edge-TTS-LICENSE.txt",
+      "bytes": 9041,
+      "sha256": "3613045A46A5BCE847F80EADBBF013E4260EF19D728FFD061D61E792689EC3A8",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/licenses/online/EdgeToken.java",
+      "source_id": "B",
+      "source_relative": "android/assets/www/licenses/online/EdgeToken.java",
+      "bytes": 6136,
+      "sha256": "3D87E950C20A20832B8B179BC46BA636BA79F5ACD5E5B9DB29DDDC6193DF2B92",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/licenses/online/OkHttp-LICENSE.txt",
+      "source_id": "B",
+      "source_relative": "android/assets/www/licenses/online/OkHttp-LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/licenses/online/Okio-LICENSE.txt",
+      "source_id": "B",
+      "source_relative": "android/assets/www/licenses/online/Okio-LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/licenses/tts/Kokoro-model-LICENSE.txt",
+      "source_id": "B",
+      "source_relative": "android/assets/www/licenses/tts/Kokoro-model-LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/licenses/tts/Kotlin-Apache-2.0.txt",
+      "source_id": "B",
+      "source_relative": "android/assets/www/licenses/tts/Kotlin-Apache-2.0.txt",
+      "bytes": 11359,
+      "sha256": "8C6DB340475136DF3C1201D458FA5755698EACE76E510471ECC9D857D6083DAC",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/licenses/tts/Sherpa-Apache-2.0.txt",
+      "source_id": "B",
+      "source_relative": "android/assets/www/licenses/tts/Sherpa-Apache-2.0.txt",
+      "bytes": 11358,
+      "sha256": "CFC7749B96F63BD31C3C42B5C471BF756814053E847C10F3EB003417BC523D30",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/licenses/vision/YOLOX-Apache-2.0.txt",
+      "source_id": "B",
+      "source_relative": "android/assets/www/licenses/vision/YOLOX-Apache-2.0.txt",
+      "bytes": 647,
+      "sha256": "8D29B97980174B592970315BAE6FFFF838979871D3D9C32436CB1CBBFEDBAD4A",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/lingxi-ime.css",
+      "source_id": "B",
+      "source_relative": "android/assets/www/lingxi-ime.css",
+      "bytes": 3382,
+      "sha256": "997FEC048B27E80184A721B1698993828BD2AB24B76546B36F2D186BF6533840",
+      "kind": "Android B packaged source; mapped generated mirrors intentionally retained"
+    },
+    {
+      "path": "current/android/assets/www/lingxi-ime.js",
+      "source_id": "E",
+      "source_relative": "android/assets/www/lingxi-ime.js",
+      "bytes": 25616,
+      "sha256": "B64590075DBFFB52E760817F22928604956AF32B648277885A31E0D7034D4509",
+      "kind": "1.0.32 update"
+    },
+    {
+      "path": "current/android/assets/www/login.css",
+      "source_id": "B",
+      "source_relative": "android/assets/www/login.css",
+      "bytes": 10216,
+      "sha256": "D61F0881A1D0098A6F9113948DE7669961F7518441AB8171902A86F77A28ABAA",
+      "kind": "Android B packaged source; mapped generated mirrors intentionally retained"
+    },
+    {
+      "path": "current/android/assets/www/login.html.fragment",
+      "source_id": "B",
+      "source_relative": "android/assets/www/login.html.fragment",
+      "bytes": 2953,
+      "sha256": "0E07590A963AAE9778967A7E9EC14DE0764324F35483E7CCA0833CBE8C4E97FC",
+      "kind": "Android B packaged source; mapped generated mirrors intentionally retained"
+    },
+    {
+      "path": "current/android/assets/www/login.js",
+      "source_id": "B",
+      "source_relative": "android/assets/www/login.js",
+      "bytes": 4067,
+      "sha256": "3C1422736C5FF080F8EF10BECA0055C8D31F5BB0C158281E86297DBBB31282EA",
+      "kind": "Android B packaged source; mapped generated mirrors intentionally retained"
+    },
+    {
+      "path": "current/android/assets/www/mic.js",
+      "source_id": "B",
+      "source_relative": "android/assets/www/mic.js",
+      "bytes": 4248,
+      "sha256": "865FDA063F5C578E22125F15DC88EA1E15CAC225C1C056118C6C2BFCEB6204E1",
+      "kind": "Android B packaged source; mapped generated mirrors intentionally retained"
+    },
+    {
+      "path": "current/android/assets/www/model-catalog.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model-catalog.json",
+      "bytes": 2182,
+      "sha256": "90A87C9B10716F786A27FC4DFF7E558D03DA49D837F4005C08DD2288A3607A00",
+      "kind": "Android B packaged source; mapped generated mirrors intentionally retained"
+    },
+    {
+      "path": "current/android/assets/www/model/CHANGES.md",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/CHANGES.md",
+      "bytes": 660,
+      "sha256": "8170D4D04406666564A73D4134EEAE45DF54B5532479C392520E3F02C0E301FC",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/CyanSD.2048/texture_00.png",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/CyanSD.2048/texture_00.png",
+      "bytes": 1297902,
+      "sha256": "D1C376D2932169468F691727F8BDDBCB9DE8B7A5F3028B5F089A7796A360F3A1",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/CyanSD.cdi3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/CyanSD.cdi3.json",
+      "bytes": 6912,
+      "sha256": "98F8533E1E0A56907345C0851AD4D93FEAC0DD46636BB6E195E7C184015EBECE",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/CyanSD.moc3",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/CyanSD.moc3",
+      "bytes": 398144,
+      "sha256": "D851658F4B42D4315923197ED116A50482BC921CD1C7C97B47453AFC1327EFB0",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/CyanSD.model3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/CyanSD.model3.json",
+      "bytes": 2285,
+      "sha256": "1A16AA515874999B87AC17DA12C3594845382C8337BA4556E319F962F53F33B0",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/CyanSD.physics3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/CyanSD.physics3.json",
+      "bytes": 21349,
+      "sha256": "FCE26406AC6A6C7827E6C3643AD812692C1C076640DDBEF8285ED5D14CA4C8EF",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/LICENSE.md",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/LICENSE.md",
+      "bytes": 20139,
+      "sha256": "87A816969906840BF7AF8D4D01CDFAD4741B18946365E1F286007935509F2EDB",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/UPSTREAM-README.md",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/UPSTREAM-README.md",
+      "bytes": 1467,
+      "sha256": "296698B03FF1A196239853D32C96B2664F410B2AC184F2ADCA85476E94EB99C0",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/expressions/Angry.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/expressions/Angry.exp3.json",
+      "bytes": 659,
+      "sha256": "1A6E7E310A589E360666CD45806A35726D75E5BB022C498FA6019CB5F734C408",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/expressions/Blushed.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/expressions/Blushed.exp3.json",
+      "bytes": 163,
+      "sha256": "055437CC5B20F761C3844F79995D2F2BF40C7C1C835584E922D4258CB7948AE9",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/expressions/Fish.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/expressions/Fish.exp3.json",
+      "bytes": 157,
+      "sha256": "BA406D5F39E612021929090534977326DA255F9DE5F2714F3B4716B56DCB291F",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/expressions/Happy.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/expressions/Happy.exp3.json",
+      "bytes": 582,
+      "sha256": "5BF99737F39A5164FE6D199C302DAFA4BF42E03F29BF931927B813DAF5D03865",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/expressions/Heart Eye.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/expressions/Heart Eye.exp3.json",
+      "bytes": 440,
+      "sha256": "8089AE317418B51B73EB548F550A017E2727336196FAFF5216D77FE250CA5157",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/expressions/Heart.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/expressions/Heart.exp3.json",
+      "bytes": 232,
+      "sha256": "3AB2E3170B38685F966AC08AE9A6706D2476BEF2C53E8DAF6436D574E3288EB1",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/expressions/Kazoo.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/expressions/Kazoo.exp3.json",
+      "bytes": 158,
+      "sha256": "821C3801721CABA2C7486A76164DF72C8DAEB73A6CED8A4009B001EDBC53A016",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/expressions/Mad.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/expressions/Mad.exp3.json",
+      "bytes": 887,
+      "sha256": "CA0FE01ABD313610EF1F7826B703489AE2D8FF5808CB21AB4FABF46832B9696A",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/expressions/Puzzled.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/expressions/Puzzled.exp3.json",
+      "bytes": 590,
+      "sha256": "06F973092B33B2BFEAD85E2FF5D5ED26B9BFAA12A660DC4CC2F5789636F55CD6",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/expressions/Sad.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/expressions/Sad.exp3.json",
+      "bytes": 655,
+      "sha256": "FCC51E0476B1A56767CC8E2628803887696076E454C89B2B7F27B40C0B8E13C4",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/expressions/Starry Eye.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/expressions/Starry Eye.exp3.json",
+      "bytes": 162,
+      "sha256": "627F209E7067556DD3A25AFA012054CFA2C3FB6E60412DB41125B0766C0A10DD",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/expressions/Surprised.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/expressions/Surprised.exp3.json",
+      "bytes": 156,
+      "sha256": "8377480282F0EE7CE803EC9A6039ABA0E6499DDC6788E3C55FF1ABB50502B471",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/expressions/Troubled.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/expressions/Troubled.exp3.json",
+      "bytes": 797,
+      "sha256": "2FA79BCB0ACB79F7A1C71E1584A162FBF21B40D8A30F1C27CC3290CD65591428",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/expressions/TsunShy.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/expressions/TsunShy.exp3.json",
+      "bytes": 377,
+      "sha256": "5BD54803F28857A3B9C18C159C5621CACEB9514B65F4574AFF60838DD69BEEEC",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/expressions/Tsundere.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/expressions/Tsundere.exp3.json",
+      "bytes": 494,
+      "sha256": "3E2CC1F101C8025F3E9C3D90F18951F4362A4E14D2C47E479C7DFF4E46847261",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/expressions/V Eyes.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/expressions/V Eyes.exp3.json",
+      "bytes": 157,
+      "sha256": "840B7724B7E74DA174A098082F4201A395F58C543537FDD3460E5188A85EE095",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/expressions/Wink.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/expressions/Wink.exp3.json",
+      "bytes": 234,
+      "sha256": "35A892DA849B8F2C359E9A2C1C050276613843D40DF51E4EDEFCF859FA58A06C",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/model/preview.png",
+      "source_id": "B",
+      "source_relative": "android/assets/www/model/preview.png",
+      "bytes": 295364,
+      "sha256": "0071099130806213C127ED88269CF345602F3FBF9E9C008232E1E3ECE85D42F2",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/LICENSE",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/LICENSE",
+      "bytes": 1687,
+      "sha256": "0BE262510D45C68A4BED89C22744973D2C61492148FEF942F0E416E522FA76AC",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/SOURCE.md",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/SOURCE.md",
+      "bytes": 851,
+      "sha256": "AA60CC76C2579EE72B38BAD3F08B0E816A5BF0AE2EB59B8F748C9B53D9FD6CE2",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/c_0120.model3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/c_0120.model3.json",
+      "bytes": 5850,
+      "sha256": "85E3375FB8657F41BFC0D6554E39BB58A25DF0A3A38F2626840C846158D27023",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/angry.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/angry.exp3.json",
+      "bytes": 1254,
+      "sha256": "9B82429F63A133A610E1595B4F4047B5AA64C29FD6E38EA15BF60AEEAB77693C",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/blank-eyes.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/blank-eyes.exp3.json",
+      "bytes": 178,
+      "sha256": "E7AAC0F61951F1EEDAB146198DCF24B4450188D5C82A9AAD16B3978F3EAF4589",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/cat-paws.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/cat-paws.exp3.json",
+      "bytes": 399,
+      "sha256": "E6F9B4128C89ECD6F202E7B45E1C0D1214B7B2DADD5669FA47810B4710AC72AF",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/claw-recolor.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/claw-recolor.exp3.json",
+      "bytes": 173,
+      "sha256": "04CBFC2A4A957414D988C8D520CE758687907631AB3F99386EF8570F161E8905",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/claw.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/claw.exp3.json",
+      "bytes": 172,
+      "sha256": "217F0F4630FD899BF3CA0AA247006C0F16BB22714EC5013BEA006C09A17B8B1F",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/cry.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/cry.exp3.json",
+      "bytes": 1352,
+      "sha256": "EB4E037603DBCE830C57A539E0B549AC55FD2B24E399032DBE887307FBDEADD7",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/dark-tablecloth.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/dark-tablecloth.exp3.json",
+      "bytes": 215,
+      "sha256": "5B7A5B4ADE725BEE5387CB089D96DD6F348CA019ACF18C6C088152231141AC1A",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/dizzy.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/dizzy.exp3.json",
+      "bytes": 862,
+      "sha256": "74E4A52A1737AAB864F9B9D409F6ABD67A361EB18F8061B32513ECAD3704DF95",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/draw-brush.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/draw-brush.exp3.json",
+      "bytes": 168,
+      "sha256": "A1F51980674FD9C20408051903883812E76CF2E9AC6520D31033944C6CBD86B2",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/draw-eraser.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/draw-eraser.exp3.json",
+      "bytes": 168,
+      "sha256": "BCBF122CBA58D8111940A2ED815D3C65F1DC95111DC4A23FE410D342CFC3F347",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/draw-undo.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/draw-undo.exp3.json",
+      "bytes": 172,
+      "sha256": "07F9599D74F296766DC5ED7C84FC56D08196AD5C490E2E73198F7A658B2760DF",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/drool.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/drool.exp3.json",
+      "bytes": 178,
+      "sha256": "3339BBCF58B7EE045745A71F52F3B10152991319DB95DDC9BFACBB480F18C787",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/excited.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/excited.exp3.json",
+      "bytes": 1497,
+      "sha256": "1372D5D1C2EA793F6A507D96E7DC03FBD0A0CF6502E893DFB5CE1055F20A6103",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/exclaim.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/exclaim.exp3.json",
+      "bytes": 178,
+      "sha256": "CB30B501021D060C6A37DE41A25FDF46732B596B6A8BEFB384BB40F143B1E7A8",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/facial-red.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/facial-red.exp3.json",
+      "bytes": 174,
+      "sha256": "36EC92FAAE4AEB4E448D08142B32987A7A2B99E5E28918FDCD49914E4AA9CF20",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/glasses-oval.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/glasses-oval.exp3.json",
+      "bytes": 178,
+      "sha256": "3CD2AFF8DADC8E921E2D7F670B38693868360F4DFBA4EA6C9A15F88E71957F4B",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/glasses-round.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/glasses-round.exp3.json",
+      "bytes": 178,
+      "sha256": "B681DAD9D4C8DA57EA98B971959C6942F7FEC815961FABBEF02D23798A5318A8",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/glasses-square.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/glasses-square.exp3.json",
+      "bytes": 178,
+      "sha256": "5810E6F1D2C8C35B858651087C11CADC3D1F8C375CA3AB94D3F6101963A5E9D2",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/gloomy.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/gloomy.exp3.json",
+      "bytes": 174,
+      "sha256": "220231FEDD8AAB6F5AA964FC55A69E78667753B19F3E813F31FA7A99FBE575BB",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/hands-peace.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/hands-peace.exp3.json",
+      "bytes": 172,
+      "sha256": "769A3793D43E4AC4AA749D0254B45D538D1095B08C4B40D493ECBA721EAC531E",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/headband.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/headband.exp3.json",
+      "bytes": 224,
+      "sha256": "9F871DDC1AE9759E13756A4D9F6F634D4B4AF5744EB1CAF28B2FBE4941AB0D7A",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/heart-pop.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/heart-pop.exp3.json",
+      "bytes": 170,
+      "sha256": "B094784A8FCFCBE193ACE3AC7899E790BF14D15489C4B01CEB39D14CB4FCA9FE",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/heartbeat.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/heartbeat.exp3.json",
+      "bytes": 178,
+      "sha256": "C4E5F1BAE47156CE79A9015A8422FBB250BF825ACEC384F78152209DCFF6005F",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/ketchup-squeeze.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/ketchup-squeeze.exp3.json",
+      "bytes": 168,
+      "sha256": "BFBB860FF20D0673CBBF17B6A035B692039AC505F08CDE965C394F8DFF788212",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/love-eyes.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/love-eyes.exp3.json",
+      "bytes": 1378,
+      "sha256": "8FC77BBAB6335D3FFDC85D0B12B73782DF491A07471A5E9710519C5285B6D151",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/menu-press.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/menu-press.exp3.json",
+      "bytes": 172,
+      "sha256": "56E620E49EA49D0D4C83A19689EFDED4ECE94D4D9D12266062C2A02FE93DBA9E",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/naughty.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/naughty.exp3.json",
+      "bytes": 408,
+      "sha256": "74F88FD9E82631E6FD9289273A69F82945CE989BA391FBEA921F4239ED6FB146",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/omurice.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/omurice.exp3.json",
+      "bytes": 328,
+      "sha256": "FA2B66AD0DA9D1086AF8A6C01DBB5A3DB694C4B1CC9B8DDD1942C3205B1FD1CD",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/parfait.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/parfait.exp3.json",
+      "bytes": 173,
+      "sha256": "C4C4DDCB7D996CF6352F1BCC46A7D51D812FCD0B12C9989FED5771AC0A73E0EB",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/phone-recolor.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/phone-recolor.exp3.json",
+      "bytes": 172,
+      "sha256": "84D6D89FE8B94CBF29029D832111D711917EF8F9CDDA9C2E38A57238C33CD430",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/ponytail.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/ponytail.exp3.json",
+      "bytes": 215,
+      "sha256": "966C1F147A9A0289FF18D9876A5210C6FD267FA18DCF48647C0C5237FC465344",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/question.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/question.exp3.json",
+      "bytes": 178,
+      "sha256": "A9BEB6F0B6D92BB3F43DB0300BDB3F5F94DE2DBB78681606E1602E344C1346E9",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/sad.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/sad.exp3.json",
+      "bytes": 788,
+      "sha256": "048C9334680E85ACA7D8A557C31D4A56AA6D15B3484BF9CAA139F915FC739FEA",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/soul-out.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/soul-out.exp3.json",
+      "bytes": 178,
+      "sha256": "0DEECD858DD62721033673D8968FE0D5751AE9134D1801EA695037CD3FAC3CF4",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/sparkle.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/sparkle.exp3.json",
+      "bytes": 180,
+      "sha256": "EABA9D84BE5B8E24E3A6119B2210F6B0C6D3E0DD27805B3F3C17BA4550A861DC",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/star-eyes.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/star-eyes.exp3.json",
+      "bytes": 178,
+      "sha256": "05472DB613BBF119059EEA45B03141EF9CA9463F236F5A8CCFA9EC2534361FBC",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/sticker-bow.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/sticker-bow.exp3.json",
+      "bytes": 178,
+      "sha256": "DC0310E2D0699F7260BC21A9998626453C59BC34C8BFF89AB665FB070DAC8F06",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/sticker-cat.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/sticker-cat.exp3.json",
+      "bytes": 178,
+      "sha256": "783F362FD88DFA6AC4A5410FDF321B792C2DE441B0ABDCAF9A3CB529EC085103",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/sticker-rabbit.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/sticker-rabbit.exp3.json",
+      "bytes": 178,
+      "sha256": "000320B2C027DE0BCDB6D57B2332ABDE89E00132D737A5A03CB1A455A77C260B",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/sunglasses.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/sunglasses.exp3.json",
+      "bytes": 408,
+      "sha256": "E24BE1F7AC247D1155B6C61126AD579FE05367A79FE1C5873F91C1BD29E4CD41",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/sweat.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/sweat.exp3.json",
+      "bytes": 178,
+      "sha256": "1E4075AAA5E7D36CBE0A157AEFF1F25E8EBB0A5918247AC79AD88C4EFF70EF00",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/tongue-out.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/tongue-out.exp3.json",
+      "bytes": 601,
+      "sha256": "D4637A17348F53AE086DA1319D4BF29869C1C395A18049A8BE7045B2EF167235",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/whale-on-desk.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/whale-on-desk.exp3.json",
+      "bytes": 225,
+      "sha256": "C45C80FCAF468DC051397761D098EC22524F7E9349CCFCC362EB130119E2F049",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/expressions/whale.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/expressions/whale.exp3.json",
+      "bytes": 218,
+      "sha256": "180D3DBFA8640EE8543E77BE6056C9A441A3670EEB716A3DFB3F32BE5ABCCCD5",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/model/c_0120.cdi3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/model/c_0120.cdi3.json",
+      "bytes": 30165,
+      "sha256": "242AC0F8E51BBF098857E4BBAECD74AAB4203D2B76C092AF4C0893F7C9495127",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/model/c_0120.moc3",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/model/c_0120.moc3",
+      "bytes": 2119552,
+      "sha256": "37D62CC7EBE2FE93350C934A2C023AAC44E306833F63D83A130C005E2945CE1C",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/model/c_0120.physics3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/model/c_0120.physics3.json",
+      "bytes": 41170,
+      "sha256": "172D26CC829AEED2F72332D75DD41B9EADB66CED424D84997FB3F2018DF18C1D",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/motions/bubble-gum.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/motions/bubble-gum.motion3.json",
+      "bytes": 3838,
+      "sha256": "424270573E61641F501983647739BA00FDECB07D6DE249E47F8D246B43323131",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/motions/hammer.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/motions/hammer.motion3.json",
+      "bytes": 11990,
+      "sha256": "F086A75F053709696630F00E4E6E1E207A2CBDB47C2F0AFC477991678ECFF78D",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/motions/idle.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/motions/idle.motion3.json",
+      "bytes": 49973,
+      "sha256": "6AAE54395E7E6A0D7FA16C3C8CA9C6D309ABD151F64E6AA2D9DA73197664D552",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/motions/ketchup.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/motions/ketchup.motion3.json",
+      "bytes": 8049,
+      "sha256": "E5D55F715C7857CA941AA9900763E7B96AD5E4126901368AA0604B33006D7315",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/motions/open-case.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/motions/open-case.motion3.json",
+      "bytes": 1296,
+      "sha256": "A3D8012DB9727FB68631D16198945BB322B5829033A382FF6621E2D1FD868A15",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/motions/selfie-quick.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/motions/selfie-quick.motion3.json",
+      "bytes": 596,
+      "sha256": "CE027B8D6CDF197A80CCA7AFB5FD7D6BFFE65F6226EC46616D6B03777D4C6D55",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/motions/selfie.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/motions/selfie.motion3.json",
+      "bytes": 7250,
+      "sha256": "B1234D8CA281C249AEE5031757E02DE7DF6A4A2D0CF6A372E5BD4E2C85E1310E",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/motions/spray-water.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/motions/spray-water.motion3.json",
+      "bytes": 434,
+      "sha256": "1C04656527FB788A8C2DF421E9657D5B28A84DFA0E5554279E2B32BDB51D8CB5",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/textures/texture_00.png",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/textures/texture_00.png",
+      "bytes": 1768051,
+      "sha256": "D74A8B7ED11F17F086AFD22935D27D869B7D6FC19E94486B21445DE19483FC0A",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/DeepSeekChanQ/textures/texture_01.png",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/DeepSeekChanQ/textures/texture_01.png",
+      "bytes": 90177,
+      "sha256": "39A6DA7736CBAE495494BE1DDE515874A2E4FE72C21F399C47DA33924B3D43B9",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/Haru.2048/texture_00.png",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/Haru.2048/texture_00.png",
+      "bytes": 1526786,
+      "sha256": "30FCE81E6B2D69FB99E8D1B5F391A6E0240F671095E491E9BBE24DDD7C7F434D",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/Haru.2048/texture_01.png",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/Haru.2048/texture_01.png",
+      "bytes": 1188664,
+      "sha256": "E1E977447EE7E6E347F1B96B9103AE269E6F4E4A8CF38068D161537415CC51C8",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/Haru.cdi3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/Haru.cdi3.json",
+      "bytes": 5536,
+      "sha256": "F0B7B68E8404FB2A327F77515388F9F2418D038E3EB98A7ECFF89818C3DD4E97",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/Haru.moc3",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/Haru.moc3",
+      "bytes": 384704,
+      "sha256": "AA59F7A3DC3B30B23B5F10AFD9192ED755E4D01DC9A12442D99B972A418E2543",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/Haru.model3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/Haru.model3.json",
+      "bytes": 6360,
+      "sha256": "39FFF431889ECB880DCE53C6827DFAA56DDBD86E63A5D0232D0D1E99B129D203",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/Haru.physics3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/Haru.physics3.json",
+      "bytes": 5914,
+      "sha256": "B09A654759A0A0A49998A263757B10F310377ADAB4B8A281AE5C70902A8A7D1F",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/Haru.pose3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/Haru.pose3.json",
+      "bytes": 274,
+      "sha256": "CD1C1E2C0FAAC3BF0C42FDF1A4D5A064EBD5E1F2DC4116A9A7C723B948818EF6",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/Haru.userdata3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/Haru.userdata3.json",
+      "bytes": 313,
+      "sha256": "6D001365965CDABD9FB36CFFA9583C9E3EFF20331D791C00064C4F9246CA2893",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/LICENSE.md",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/LICENSE.md",
+      "bytes": 3042,
+      "sha256": "787A7D1454240865420B96EA9A20AB5E1A5EC3C1ABCED2E308288C2DE8AAC991",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/SHA256.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/SHA256.json",
+      "bytes": 2151,
+      "sha256": "3329200265110E97D519C2FDDD013C7915A4375E63734D5FC81CE6F499E23D31",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/UPSTREAM.md",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/UPSTREAM.md",
+      "bytes": 592,
+      "sha256": "2BBF7FAF79F203BB023E1139100E9032290C5BE8EB379149BBB2BEE015BC8CE2",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/expressions/F01.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/expressions/F01.exp3.json",
+      "bytes": 124,
+      "sha256": "B143D37D24AF8FA5D619E333E791FACD87D6396AB75E09FA9051E760F8FF96E7",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/expressions/F02.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/expressions/F02.exp3.json",
+      "bytes": 464,
+      "sha256": "C0BD4F923B12F40F8AD778766CF48A260054FF346156AAEE062DCAD788053063",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/expressions/F03.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/expressions/F03.exp3.json",
+      "bytes": 739,
+      "sha256": "CDEA71773205E6299155820C12AFE20C15DCF53F0E73DA7A30C364FE5D16D38C",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/expressions/F04.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/expressions/F04.exp3.json",
+      "bytes": 841,
+      "sha256": "354C58609B64A74DAF8D7E37B4D28A365548AA5BA1BF941EC4D8DB4BD3BB43BD",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/expressions/F05.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/expressions/F05.exp3.json",
+      "bytes": 474,
+      "sha256": "4F43AF57229467492FAB13A88F600B741F42887493E993B6EC9F558688D2DCEA",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/expressions/F06.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/expressions/F06.exp3.json",
+      "bytes": 475,
+      "sha256": "1BF9AD6A640B8009D429D883718B2BF2D0091B380C63CA1C65326BDBC17105AA",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/expressions/F07.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/expressions/F07.exp3.json",
+      "bytes": 907,
+      "sha256": "77E3B941E2525AFF0308ED82998E6B4356C896E97D9411C528F98FD4A753D685",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/expressions/F08.exp3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/expressions/F08.exp3.json",
+      "bytes": 421,
+      "sha256": "BE652831B79458FD3F9D55B28C15B0E93D551DD730C5E1053E23D238FE879A21",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/motions/haru_g_idle.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/motions/haru_g_idle.motion3.json",
+      "bytes": 21183,
+      "sha256": "8A4FAC459ABF35DFB049188E4330D485A9FCE54AE6111625F4FFAE4D9B03ABFB",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/motions/haru_g_m06.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/motions/haru_g_m06.motion3.json",
+      "bytes": 15118,
+      "sha256": "311C544C67282CBC40AC1E0287751B20A7F49A46F4EEA989B7071EFC3188053C",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/motions/haru_g_m09.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/motions/haru_g_m09.motion3.json",
+      "bytes": 25066,
+      "sha256": "D6C8ABB01DCFEE8246CCCBE7A437F025CB31884F8408F3207E1A6E4139888E45",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/motions/haru_g_m15.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/motions/haru_g_m15.motion3.json",
+      "bytes": 13540,
+      "sha256": "4383147BD61A7BD2D990591512BFE29EEA743F93868E8679FFED16E588628088",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/motions/haru_g_m20.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/motions/haru_g_m20.motion3.json",
+      "bytes": 23651,
+      "sha256": "536E467D6533C0883B2AD6C8915BC632B4D4188FC3D3ABB19CC6B4F5FD12DDB9",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Haru/motions/haru_g_m26.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Haru/motions/haru_g_m26.motion3.json",
+      "bytes": 23275,
+      "sha256": "2B20FBBF31439A5792C808085ECD4C9DC5ADDEB6195C6D113A25E77F7ACC0F4F",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Hiyori/Hiyori.2048/texture_00.png",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Hiyori/Hiyori.2048/texture_00.png",
+      "bytes": 1814312,
+      "sha256": "560AEA0D910DC04950D669640B2EF17C0D817969E9909F477F166BB5CBD8FFBE",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Hiyori/Hiyori.2048/texture_01.png",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Hiyori/Hiyori.2048/texture_01.png",
+      "bytes": 2504416,
+      "sha256": "87FE9AB7DB81AB3025E0407229E449233581E00FA92C8E911923BC6C7D98CE84",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Hiyori/Hiyori.cdi3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Hiyori/Hiyori.cdi3.json",
+      "bytes": 9660,
+      "sha256": "0FC3FC76B7A68136056C8832C930C8AF9F93899F359EDED7349B481EA2342D03",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Hiyori/Hiyori.moc3",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Hiyori/Hiyori.moc3",
+      "bytes": 443648,
+      "sha256": "0323F5F377B9AFEF54318BE09E9B4EEA2A8CB266190FF9D2F843F95ECB77716C",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Hiyori/Hiyori.model3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Hiyori/Hiyori.model3.json",
+      "bytes": 5580,
+      "sha256": "C482EE6CE3A8DBD9E48D4269D078D3A4A4801E3198932DAE525F573FE4342D3D",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Hiyori/Hiyori.physics3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Hiyori/Hiyori.physics3.json",
+      "bytes": 26160,
+      "sha256": "C7A6D641893519C0BBC615545887F03F6C5B8031B4096873740B618370452FC1",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Hiyori/Hiyori.pose3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Hiyori/Hiyori.pose3.json",
+      "bytes": 166,
+      "sha256": "FF1CC242790F196C87A7379DC1340B608723DB60AF1B2825E00DA8F351FFC1BF",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Hiyori/Hiyori.userdata3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Hiyori/Hiyori.userdata3.json",
+      "bytes": 623,
+      "sha256": "75FE50A89EA695B46C98DCE8991C2F3D67E3D7A479786E6310460289B552D29B",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Hiyori/LICENSE.md",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Hiyori/LICENSE.md",
+      "bytes": 3042,
+      "sha256": "787A7D1454240865420B96EA9A20AB5E1A5EC3C1ABCED2E308288C2DE8AAC991",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Hiyori/SHA256.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Hiyori/SHA256.json",
+      "bytes": 1776,
+      "sha256": "3F6E2B86D849181598ED71910A853820C54619B9DF25CB00881EC0AE07FB2D6C",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Hiyori/UPSTREAM.md",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Hiyori/UPSTREAM.md",
+      "bytes": 596,
+      "sha256": "103BC3A9584A0CF7242CB5FE9C3C32E428F5E3A4A0E243E60BEA7D273762587B",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Hiyori/motions/Hiyori_m01.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Hiyori/motions/Hiyori_m01.motion3.json",
+      "bytes": 10622,
+      "sha256": "C4F0D982C685B81C1AF0CED96C8F6BD5118B8A3FA972C3A12A46652B8D78461D",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Hiyori/motions/Hiyori_m02.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Hiyori/motions/Hiyori_m02.motion3.json",
+      "bytes": 14248,
+      "sha256": "858C582874A0C4BADFEC38D4CAF19E232FEA5BA714F5A2AC6A282C617910C154",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Hiyori/motions/Hiyori_m03.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Hiyori/motions/Hiyori_m03.motion3.json",
+      "bytes": 12732,
+      "sha256": "DE33A8CE78226A5FF80CFA941FB5A4C50B6C1C4B346031ED44B384F772B62CF9",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Hiyori/motions/Hiyori_m04.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Hiyori/motions/Hiyori_m04.motion3.json",
+      "bytes": 8772,
+      "sha256": "54DDB94D0494772E10355429C547BB7E29601F38D663087804B0C793B29CC51F",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Hiyori/motions/Hiyori_m05.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Hiyori/motions/Hiyori_m05.motion3.json",
+      "bytes": 16061,
+      "sha256": "7F71061C9207AC1DA6E06098EDE9318307A7E75715A3EF97C82646ACD9EE8620",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Hiyori/motions/Hiyori_m06.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Hiyori/motions/Hiyori_m06.motion3.json",
+      "bytes": 19492,
+      "sha256": "55C007646FEBE4CB76D20CBB0623086986DBB55C7EF82212693A5E26636A32EF",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Hiyori/motions/Hiyori_m07.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Hiyori/motions/Hiyori_m07.motion3.json",
+      "bytes": 9636,
+      "sha256": "3F06CB70F5654EED3389978885E4DFF151B6CF9E8D59248680ADDCD267FF793A",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Hiyori/motions/Hiyori_m08.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Hiyori/motions/Hiyori_m08.motion3.json",
+      "bytes": 10551,
+      "sha256": "66022FFF5CFF3C30B7FC1295BF92E4975E3AB9980D5CB296B5E24A2A8ACC6DAF",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Hiyori/motions/Hiyori_m09.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Hiyori/motions/Hiyori_m09.motion3.json",
+      "bytes": 11479,
+      "sha256": "9EDBD6A88E977221FA90625B5F94C9FD27212E1183288105584BE8272543ADE7",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Hiyori/motions/Hiyori_m10.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Hiyori/motions/Hiyori_m10.motion3.json",
+      "bytes": 9604,
+      "sha256": "BA0BA6764A80459432FFD48D6BD5BA261FD25F196208ADE3016BE74EFB9D3DFC",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Oliya/SOURCE.md",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Oliya/SOURCE.md",
+      "bytes": 773,
+      "sha256": "22C0AF88A10810A83BEF56EC534277F862794DD36EE342613A503D6108C23F2E",
+      "kind": "Reviewed program asset or dependency/attribution metadata; no user state"
+    },
+    {
+      "path": "current/android/assets/www/models/Tororo/LICENSE.md",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Tororo/LICENSE.md",
+      "bytes": 678,
+      "sha256": "25DABD3FE7C1FE757812F3DA3724E1E7E0B3AB159E9A53950D92FCD0A982981D",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Tororo/ReadMe.txt",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Tororo/ReadMe.txt",
+      "bytes": 2360,
+      "sha256": "BF38E8AA58C0E01833E9A6C2BE904E4383187488A6A0D047B1EB2EACEC38EC56",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Tororo/SHA256.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Tororo/SHA256.json",
+      "bytes": 126,
+      "sha256": "EB71CCADBD90C35B7E2D2FE770BCC19F25B3B9E299B0E9238F9FFD7745E785FA",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Tororo/UPSTREAM.md",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Tororo/UPSTREAM.md",
+      "bytes": 717,
+      "sha256": "02D67E47D872D810C96AA17341D3F35B28B2A6026AA134946D583EC133EE6BB5",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Tororo/motion/00_idle.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Tororo/motion/00_idle.motion3.json",
+      "bytes": 10214,
+      "sha256": "02B36A394353859A41156AE8175945FFA50B43B9DDA19523BC743460650FFDE6",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Tororo/motion/01.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Tororo/motion/01.motion3.json",
+      "bytes": 22954,
+      "sha256": "0AB827E837693B0C1C7304E37EF1E186D4D06105BC70776588A610FBB7794995",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Tororo/motion/02.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Tororo/motion/02.motion3.json",
+      "bytes": 9784,
+      "sha256": "383CE51EEC938380DA6C69D01FB7ECD5EB929CFBD4F6B3641E3603C0076CE887",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Tororo/motion/03.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Tororo/motion/03.motion3.json",
+      "bytes": 11749,
+      "sha256": "86D0640652C9BEA4B2952C0E93012DA160F3C68B278E485B204841C0E4134F3D",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Tororo/motion/04.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Tororo/motion/04.motion3.json",
+      "bytes": 10355,
+      "sha256": "0C6889E8F85D6436389961C0CB3806933306248FA29D8DB3D31A112D299E76B8",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Tororo/motion/05.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Tororo/motion/05.motion3.json",
+      "bytes": 10194,
+      "sha256": "E82328CA4D12479ABE64DDB16D7959CA583769C56CFDC9F6F956E560EB90475D",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Tororo/motion/06.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Tororo/motion/06.motion3.json",
+      "bytes": 16419,
+      "sha256": "87A80CD7441834E7BACB4F7C3BF90CBBEFD69E4EBA62974C4F75B1FB52DE583C",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Tororo/motion/07.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Tororo/motion/07.motion3.json",
+      "bytes": 10009,
+      "sha256": "809735F93BF265202901CDD4C9F9EED19E9A5C3A14595FA2190B3502ECF69DE9",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Tororo/motion/08.motion3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Tororo/motion/08.motion3.json",
+      "bytes": 9332,
+      "sha256": "E676B4262CB971F5C2B614F61FC209C7DBD41D159D836E2AFBDE64E94FA97BA2",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Tororo/tororo.2048/texture_00.png",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Tororo/tororo.2048/texture_00.png",
+      "bytes": 1029781,
+      "sha256": "5757BABF94C478B0C8DD33B3CD2765CD04C22BA4A21A1CD1ECFF57620B5FEB66",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Tororo/tororo.cdi3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Tororo/tororo.cdi3.json",
+      "bytes": 3603,
+      "sha256": "D30749BA4D520A5E139239FFE2C7F1DB892B5201835AC97C983466A00AE232FB",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Tororo/tororo.moc3",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Tororo/tororo.moc3",
+      "bytes": 206144,
+      "sha256": "2B028F9769DB5D5D1ABAD0034ECEFB1AA8CC0BB16AE699D92392FEDACC476AF4",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Tororo/tororo.model3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Tororo/tororo.model3.json",
+      "bytes": 1058,
+      "sha256": "93037935B550F66446B11E904C262FC081E6D551281FAC2FE5CDCB8DB976D747",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Tororo/tororo.physics3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Tororo/tororo.physics3.json",
+      "bytes": 1826,
+      "sha256": "2CB1B16872EB310D5BB0A92E3CDC52B8735B9794C4205B00510D89D6C637F5B3",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/models/Tororo/tororo.pose3.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Tororo/tororo.pose3.json",
+      "bytes": 280,
+      "sha256": "E016DC5F12E24D68B00AFA679CAD00FB11E8C433EFA356CE317F71DF57C65279",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/assets/www/native-ime.js",
+      "source_id": "F",
+      "source_relative": "android/assets/www/native-ime.js",
+      "bytes": 2210,
+      "sha256": "A2C9F1241B8B8F31794AF9DAC8C0A4CC5B1365B090FF52D343BC9719125EF0F4",
+      "kind": "1.0.33 change from B"
+    },
+    {
+      "path": "current/android/assets/www/oobe-auth.css",
+      "source_id": "B",
+      "source_relative": "android/assets/www/oobe-auth.css",
+      "bytes": 13971,
+      "sha256": "C94F16EB28FE76D7B1333F4C76F1D048A304AD38384252A321BD8BF7EFCE9F14",
+      "kind": "Android B packaged source; mapped generated mirrors intentionally retained"
+    },
+    {
+      "path": "current/android/assets/www/oobe-auth.js",
+      "source_id": "E",
+      "source_relative": "android/assets/www/oobe-auth.js",
+      "bytes": 26864,
+      "sha256": "67C1FEA821EB0DC89E048C2A5B77D0D3DFAD57787AF6DA10FED8D5A46BDD9CFF",
+      "kind": "1.0.32 update"
+    },
+    {
+      "path": "current/android/assets/www/phone-bootstrap.js",
+      "source_id": "F",
+      "source_relative": "android/assets/www/phone-bootstrap.js",
+      "bytes": 10287,
+      "sha256": "6EDC8A9C9E21BDD2385602C80AD39B60F9BF7944271019212DE52B2E813DEE45",
+      "kind": "1.0.33 change from B"
+    },
+    {
+      "path": "current/android/assets/www/phone.css",
+      "source_id": "B",
+      "source_relative": "android/assets/www/phone.css",
+      "bytes": 13096,
+      "sha256": "6940616734C20FA5C2D58BE0A95429E0AFC48717CC4F9262E3FA17E064679E51",
+      "kind": "Android B packaged source; mapped generated mirrors intentionally retained"
+    },
+    {
+      "path": "current/android/assets/www/pinyin-dict.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/pinyin-dict.json",
+      "bytes": 203620,
+      "sha256": "C57A4EF951059B6587C0D2AA84DE236EE0C8C4A093871827872BDF779472B365",
+      "kind": "Reviewed program asset or dependency/attribution metadata; no user state"
+    },
+    {
+      "path": "current/android/assets/www/preview.css",
+      "source_id": "B",
+      "source_relative": "android/assets/www/preview.css",
+      "bytes": 6420,
+      "sha256": "FB46DD3670F3712037DC3D489E2165DCDA259A0D64FC06D5A0B287C625E2389F",
+      "kind": "Android B packaged source; mapped generated mirrors intentionally retained"
+    },
+    {
+      "path": "current/android/assets/www/room.js",
+      "source_id": "D",
+      "source_relative": "android/assets/www/room.js",
+      "bytes": 13368,
+      "sha256": "4FCAFB9A4F97C832E8F796B600730A6612BED207CDE4E91E396A4596DEB871E4",
+      "kind": "1.0.30 feature and tests"
+    },
+    {
+      "path": "current/android/assets/www/spoken.js",
+      "source_id": "E",
+      "source_relative": "android/assets/www/spoken.js",
+      "bytes": 2182,
+      "sha256": "F5C784666E3564DB20BF5E4D105BDDF1953A4CE42CE653EC29F8124A2EEA0E86",
+      "kind": "1.0.32 feature and tests"
+    },
+    {
+      "path": "current/android/assets/www/style.css",
+      "source_id": "B",
+      "source_relative": "android/assets/www/style.css",
+      "bytes": 7387,
+      "sha256": "F04435A984E28DA029DBC7FD5BEAF326E27F5A0E26784FEAF4F4DE11C01FBF23",
+      "kind": "Android B packaged source; mapped generated mirrors intentionally retained"
+    },
+    {
+      "path": "current/android/assets/www/ui-shell.js",
+      "source_id": "G",
+      "source_relative": "android/assets/www/ui-shell.js",
+      "bytes": 10032,
+      "sha256": "8AF59276918A2CB9CA1677D4E797AFB408619800DDD40DBA01E8613FF8762A95",
+      "kind": "1.0.34 change from F"
+    },
+    {
+      "path": "current/android/assets/www/ui-v062.css",
+      "source_id": "B",
+      "source_relative": "android/assets/www/ui-v062.css",
+      "bytes": 20674,
+      "sha256": "23B029103A4ECB4297847EBB8A10458D54F8F8AB1785AADC88246A58BE137370",
+      "kind": "Android B packaged source; mapped generated mirrors intentionally retained"
+    },
+    {
+      "path": "current/android/assets/www/vendor/CUBISM-CORE-LICENSE.md",
+      "source_id": "B",
+      "source_relative": "android/assets/www/vendor/CUBISM-CORE-LICENSE.md",
+      "bytes": 520,
+      "sha256": "B81E37048010EF1D336106151201A0323C3309CAE44AECDEDF57831FE88FA991",
+      "kind": "Reviewed program asset or dependency/attribution metadata; no user state"
+    },
+    {
+      "path": "current/android/assets/www/vendor/CUBISM-CORE-PROVENANCE.json",
+      "source_id": "B",
+      "source_relative": "android/assets/www/vendor/CUBISM-CORE-PROVENANCE.json",
+      "bytes": 406,
+      "sha256": "9723B2500D6C9BA17B369147CD660F0F509D1A3E39F206700B2DDE4215FCA834",
+      "kind": "Reviewed program asset or dependency/attribution metadata; no user state"
+    },
+    {
+      "path": "current/android/assets/www/vendor/DISPLAY-LICENSE.txt",
+      "source_id": "B",
+      "source_relative": "android/assets/www/vendor/DISPLAY-LICENSE.txt",
+      "bytes": 1061,
+      "sha256": "8CCACE668A041E78ED525D091B0B5DAF8B623FF447F912616DE535415E4F302F",
+      "kind": "Reviewed program asset or dependency/attribution metadata; no user state"
+    },
+    {
+      "path": "current/android/assets/www/vendor/PIXI-LICENSE.txt",
+      "source_id": "B",
+      "source_relative": "android/assets/www/vendor/PIXI-LICENSE.txt",
+      "bytes": 1092,
+      "sha256": "536A16E090F0B6C1454A7C0B47EE8414A39A2F1724A154F10CA1EDC750A2DCFD",
+      "kind": "Reviewed program asset or dependency/attribution metadata; no user state"
+    },
+    {
+      "path": "current/android/assets/www/vendor/cubism4.min.js",
+      "source_id": "B",
+      "source_relative": "android/assets/www/vendor/cubism4.min.js",
+      "bytes": 119922,
+      "sha256": "AF1267E6D52759B245766C578D905BFA025B532D5C3CC727C370957C4409E21B",
+      "kind": "Reviewed program asset or dependency/attribution metadata; no user state"
+    },
+    {
+      "path": "current/android/assets/www/vendor/pixi.min.js",
+      "source_id": "B",
+      "source_relative": "android/assets/www/vendor/pixi.min.js",
+      "bytes": 460333,
+      "sha256": "403F2F2EE8145FA17F60C5C89403056EFE2680E5096EC2762036486914ED19C5",
+      "kind": "Reviewed program asset or dependency/attribution metadata; no user state"
+    },
+    {
+      "path": "current/android/assets/www/voice.js",
+      "source_id": "E",
+      "source_relative": "android/assets/www/voice.js",
+      "bytes": 10579,
+      "sha256": "1889B9D808C0CA837F5D97516A78AAD27DB48851D3416DF47B4955F1399733D4",
+      "kind": "1.0.32 update"
+    },
+    {
+      "path": "current/android/native/pinyin/CMakeLists.txt",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/CMakeLists.txt",
+      "bytes": 602,
+      "sha256": "C49E809D11103949D3DE63E7AF0AE8FDB6E5BAC7B935645C3DEFEFC69335DAE5",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/UPSTREAM.md",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/UPSTREAM.md",
+      "bytes": 1122,
+      "sha256": "1DECCAB2F47D3DF252595A52232FCB6F2E485613046D68BBA3E2A42B9FE9A9F6",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/include/atomdictbase.h",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/include/atomdictbase.h",
+      "bytes": 10898,
+      "sha256": "EEF59E132F39C42A0AB4A3BD85130AB4490CEC22A0F81A6F0C26849AD8943480",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/include/dictbuilder.h",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/include/dictbuilder.h",
+      "bytes": 5767,
+      "sha256": "BF82CACA99180E6D6F7C2A12345164CDD9EDE0868D249856C907452C9CEC70DC",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/include/dictdef.h",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/include/dictdef.h",
+      "bytes": 5162,
+      "sha256": "AEFF0EE2AE397A850B840E35B976EAFC0686E3859AB7D03304586DCA05AB5B9A",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/include/dictlist.h",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/include/dictlist.h",
+      "bytes": 4152,
+      "sha256": "E4AE804315BE12F37B95CD83AB8230F0689437E161272287F750EEFC2581A7AB",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/include/dicttrie.h",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/include/dicttrie.h",
+      "bytes": 9147,
+      "sha256": "D0506D3AAA5A0C1BD903EE99DE883160C114F753B992251DDA9B9A278BE784A2",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/include/lpicache.h",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/include/lpicache.h",
+      "bytes": 2113,
+      "sha256": "866A41830738B044FF037F572C410B709ECB18FE4F4E1A09172BFC0AE2629CD4",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/include/matrixsearch.h",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/include/matrixsearch.h",
+      "bytes": 18894,
+      "sha256": "F504C2F07A4261996E743866C7EA81354FAD8A127981C6C8825D4EF74E673D6D",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/include/mystdlib.h",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/include/mystdlib.h",
+      "bytes": 1074,
+      "sha256": "E6FF2146B37F90D1D8743E3B139C2983CD8447A469534D427B94543A62FED857",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/include/ngram.h",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/include/ngram.h",
+      "bytes": 2980,
+      "sha256": "37E9AEB7F6B99BCC1D4281157FDAF1CC83667193F00E01217B71A6D53AAF036C",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/include/pinyinime.h",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/include/pinyinime.h",
+      "bytes": 7479,
+      "sha256": "403A34CDD50DC146941693C87D1EFE54F6587C679DE2CDCC483BC2771C7DFB29",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/include/searchutility.h",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/include/searchutility.h",
+      "bytes": 5532,
+      "sha256": "1ED4DD8C8C5F2CA9F078EDEF0F52997ABC3AF3856F62E428C7335FE708091D26",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/include/spellingtable.h",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/include/spellingtable.h",
+      "bytes": 3956,
+      "sha256": "38CB65CFA3A44A82C7B2195588DD9C63AC42048D6B4B128D6B3BA29269B1B941",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/include/spellingtrie.h",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/include/spellingtrie.h",
+      "bytes": 9097,
+      "sha256": "47F7DA2B69A1BC1BB3A79D0E20A6CCDDB1B61B17AD17B3261548E69C74D33011",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/include/splparser.h",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/include/splparser.h",
+      "bytes": 4416,
+      "sha256": "E9F7772E47AA9F06C5F2E9BA8CF8EC51449854BC39134E4325A8C2992BD32AF7",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/include/sync.h",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/include/sync.h",
+      "bytes": 2229,
+      "sha256": "7E8F70FD962BB013AD1ACB9FE31F636E5292E7B7C529768E65F6755769845AB7",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/include/userdict.h",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/include/userdict.h",
+      "bytes": 13243,
+      "sha256": "076F6469140A535FE80D4893E6190AFDF59140B7D39136CA6036465CBE928CD8",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/include/utf16char.h",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/include/utf16char.h",
+      "bytes": 1703,
+      "sha256": "38F3F4AD7A3B0A3768BE27FB16F2CA01ADC207C257FE072E447847180EA9EB73",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/include/utf16reader.h",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/include/utf16reader.h",
+      "bytes": 1394,
+      "sha256": "65D6791AFF6781FF3C6750F06544661986284FA7C7065DE3A8180DC35D2FA521",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/lingxi_pinyin.cpp",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/lingxi_pinyin.cpp",
+      "bytes": 3816,
+      "sha256": "472F8A33A0BFF5730315C6BF6DE713AAC9CC4D91D1F9E4DF77F7D44AECE8AD93",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/share/dictbuilder.cpp",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/share/dictbuilder.cpp",
+      "bytes": 32447,
+      "sha256": "0EDB4DD128993936CAE25FA5455CD296343DB5FD035468B991BDAE7035CC33D7",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/share/dictlist.cpp",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/share/dictlist.cpp",
+      "bytes": 12657,
+      "sha256": "33B67C1F76F97E3FD179F1DD99965B427B2563F2A76011E57A10CD748BA8E387",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/share/dicttrie.cpp",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/share/dicttrie.cpp",
+      "bytes": 31558,
+      "sha256": "8EDC34CB6930CBDC8457D302F8D54FD19B6B9B9EACA3D86A98F3AFACCF0B6DE3",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/share/lpicache.cpp",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/share/lpicache.cpp",
+      "bytes": 2337,
+      "sha256": "B6F55BF405EBE3E970F8C64384B8B00690DF105E513AC23244A0AFA6AB745E19",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/share/matrixsearch.cpp",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/share/matrixsearch.cpp",
+      "bytes": 62996,
+      "sha256": "F7550DEBC92212C1F33F738EE9E932C643A1393265E51F2C3F5F441D65833DD4",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/share/mystdlib.cpp",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/share/mystdlib.cpp",
+      "bytes": 1191,
+      "sha256": "6B87168A660341751AD0B66912E81CC215D1E12206526F0485AF6DB29F6CBD24",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/share/ngram.cpp",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/share/ngram.cpp",
+      "bytes": 9278,
+      "sha256": "06671794D94EAC7F7E5218A8FFCCF900EAB7588E9576741272602C1AC1A44AB2",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/share/pinyinime.cpp",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/share/pinyinime.cpp",
+      "bytes": 4866,
+      "sha256": "1C700D12DA3E61750D0DD81278D4A2A41EFBABC1CA9C62093BC5FA71B0C7A183",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/share/searchutility.cpp",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/share/searchutility.cpp",
+      "bytes": 6422,
+      "sha256": "032B9D3FA86819B2A8D14967CA3728248EEE8A136F48AC7485A58120099CA9AD",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/share/spellingtable.cpp",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/share/spellingtable.cpp",
+      "bytes": 8717,
+      "sha256": "D937EB3CA4E5E1DB1C3A519C756F6E139A3FAEC8EFB48A1466AE526BC90777E6",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/share/spellingtrie.cpp",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/share/spellingtrie.cpp",
+      "bytes": 23866,
+      "sha256": "4276A7AD35EFC30DC4A425093E5D40E2783F8C92A101C3D543285578EC28F56F",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/share/splparser.cpp",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/share/splparser.cpp",
+      "bytes": 9976,
+      "sha256": "7A48A71C3D1CD41B1FB2B9F2520A5FCE2EEB6FB7233C27DAE4742B7F6A6DB8B6",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/share/sync.cpp",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/share/sync.cpp",
+      "bytes": 2481,
+      "sha256": "8ED2FFEFE80B11A851232E8961EC8010A35D74757419A42BCE704F03E3855A40",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/share/userdict.cpp",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/share/userdict.cpp",
+      "bytes": 61388,
+      "sha256": "9E68650981BFFEC9C960CC267D225E85AAF900DC6943EF3B76616DE65B8A7700",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/share/utf16char.cpp",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/share/utf16char.cpp",
+      "bytes": 4410,
+      "sha256": "3B031494E1A71CAEC952F12E7B612116F7D74269407F1C8AAEAD0AD1577D3BFE",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/native/pinyin/share/utf16reader.cpp",
+      "source_id": "B",
+      "source_relative": "android/native/pinyin/share/utf16reader.cpp",
+      "bytes": 3272,
+      "sha256": "FC33B77A2942584152E2D3ECB938DD487372FCE1362E86066F14C54C2FAA50AC",
+      "kind": "Existing licensed asset or native source; original notices retained"
+    },
+    {
+      "path": "current/android/res/drawable/ic_lingxi.xml",
+      "source_id": "B",
+      "source_relative": "android/res/drawable/ic_lingxi.xml",
+      "bytes": 513,
+      "sha256": "B5D84562824F1FEF56077DE7154C05AB31BDE3A3862CCF4322620D0FC17F4470",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/res/values/strings.xml",
+      "source_id": "B",
+      "source_relative": "android/res/values/strings.xml",
+      "bytes": 249,
+      "sha256": "8FD120D38421ABD83E50E023F17661090666D82D0B90511C4AA2888B8763936A",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/res/xml/kiosk_guard.xml",
+      "source_id": "B",
+      "source_relative": "android/res/xml/kiosk_guard.xml",
+      "bytes": 322,
+      "sha256": "D862DCE38F4CB5A17718E0E30753AF90531BC713F26C8DE64C8067A0FFED1F89",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/res/xml/lingxi_ime_method.xml",
+      "source_id": "B",
+      "source_relative": "android/res/xml/lingxi_ime_method.xml",
+      "bytes": 403,
+      "sha256": "A99081824CAC9E0E4256E47F6588FF83D52B8489B02A2023D2B457FBB7C4E93E",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/res/xml/network_security_config.xml",
+      "source_id": "B",
+      "source_relative": "android/res/xml/network_security_config.xml",
+      "bytes": 276,
+      "sha256": "705D834A1B27FF63906A926A048076C62A89F146A5D7F628593D21458C43324A",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/res/xml/usb_device_filter.xml",
+      "source_id": "B",
+      "source_relative": "android/res/xml/usb_device_filter.xml",
+      "bytes": 709,
+      "sha256": "8ECE84270CDEE9233B18218EEE6F6FC1A2B2C35D1BE645A3F3AFA0D2B7EE1165",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/AdminEntry.java",
+      "source_id": "G",
+      "source_relative": "android/src/cn/lingxi/companion/AdminEntry.java",
+      "bytes": 11746,
+      "sha256": "2BED4540448BB3CA9A87EACA11758EF800AC867655D02A94EFD3C48A4CEB0FEC",
+      "kind": "1.0.34 change from new file"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/ApiEngine.java",
+      "source_id": "F",
+      "source_relative": "android/src/cn/lingxi/companion/ApiEngine.java",
+      "bytes": 45187,
+      "sha256": "4D1827E7BE2D4A84172E841C044214033EFFD241E1D5C124CC29D782975DB83B",
+      "kind": "1.0.33 change from E"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/AppVersion.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/AppVersion.java",
+      "bytes": 767,
+      "sha256": "F155B7DCC623C31224EB22168B5D9A941C0FCB5311FBB0664DA6D70BCDC5292D",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/AppearancePhoto.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/AppearancePhoto.java",
+      "bytes": 4749,
+      "sha256": "0D80CE0C267D5912CF1062666DFDB613AA0E49A554FCECCB64E737CAA9CF6AF4",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/AsrSmokeTest.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/AsrSmokeTest.java",
+      "bytes": 1246,
+      "sha256": "4F9EBD7509BCE17E536F932F855357767C38D730AA4883F6BF8F4EAD600DCB1B",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/AuthStore.java",
+      "source_id": "E",
+      "source_relative": "android/src/cn/lingxi/companion/AuthStore.java",
+      "bytes": 11464,
+      "sha256": "48408616973CFDEF393223A123774FB03183CD898F87D08F6FD14D0CDED13377",
+      "kind": "1.0.32 update"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/CallConfigurationSmokeTest.java",
+      "source_id": "G",
+      "source_relative": "android/src/cn/lingxi/companion/CallConfigurationSmokeTest.java",
+      "bytes": 4058,
+      "sha256": "66161CEC84D93E400B03F7FF5892FA1886F95A0E1DB092484AE192DDF55B1E96",
+      "kind": "1.0.34 change from E"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/CallConnection.java",
+      "source_id": "E",
+      "source_relative": "android/src/cn/lingxi/companion/CallConnection.java",
+      "bytes": 417,
+      "sha256": "15991B291241D98997044F709CD33A940AE9C78ED6B2CD0C8717FD88A57B3AE9",
+      "kind": "1.0.32 update"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/CallSpeechGate.java",
+      "source_id": "F",
+      "source_relative": "android/src/cn/lingxi/companion/CallSpeechGate.java",
+      "bytes": 1377,
+      "sha256": "5AA07D7D3D4D99D910AF03857572E9AAB7D6E796D6C5949F343AD1F0D03866C4",
+      "kind": "1.0.33 change from E"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/ChatSseParser.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/ChatSseParser.java",
+      "bytes": 2723,
+      "sha256": "8BEA7E033C9DB6761DFF9A997F5C4AD9BFFE00B47BD4B8516E8D557944CCD4D0",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/CloudFirstAsr.java",
+      "source_id": "E",
+      "source_relative": "android/src/cn/lingxi/companion/CloudFirstAsr.java",
+      "bytes": 9045,
+      "sha256": "047653208ABF5DFD1667E3005CEDBDE0D111181281D1547D192FE30A74B879EB",
+      "kind": "1.0.32 update"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/ConversationSmokeTest.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/ConversationSmokeTest.java",
+      "bytes": 2270,
+      "sha256": "1B1C2E063A1DFF5D5AAE9C2450808F67E1525ADE7524D1B647255212FF42C7FA",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/CredentialSmokeTest.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/CredentialSmokeTest.java",
+      "bytes": 1006,
+      "sha256": "32105FBE8131D8E6C9D51ABECA0AFF867408AFF7887790BA422EBABA0D207FF9",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/CredentialStore.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/CredentialStore.java",
+      "bytes": 4606,
+      "sha256": "70D0EAC517B858A0F90429DDBDBD0E01FA337F28D459D08ABBE07B4231167F47",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/DedicatedSession.java",
+      "source_id": "G",
+      "source_relative": "android/src/cn/lingxi/companion/DedicatedSession.java",
+      "bytes": 8252,
+      "sha256": "DE34CDB393F986E694815D164728C9CBA9B3A58FA6DA39A7D044BB72AEC45391",
+      "kind": "1.0.34 change from new file"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/DeviceMotionController.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/DeviceMotionController.java",
+      "bytes": 4332,
+      "sha256": "744E122B212821CCA9CD67283CAB24B47E42723DC59E8E04AAA9647C50DCCE13",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/DeviceSettingsActivity.java",
+      "source_id": "G",
+      "source_relative": "android/src/cn/lingxi/companion/DeviceSettingsActivity.java",
+      "bytes": 10186,
+      "sha256": "F40337341D08B0E37F3DCF956A21E7EA239D41574E58048F27738D4D30C26D73",
+      "kind": "1.0.34 change from B"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/DiagLogger.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/DiagLogger.java",
+      "bytes": 7940,
+      "sha256": "4A0BDC5A4DD2F3BC57E9EF347560196030ECCCF2887B13898AFD199114EE044B",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/DigestRestartSmokeTest.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/DigestRestartSmokeTest.java",
+      "bytes": 2089,
+      "sha256": "8A32C9FFF07A72FD0C7C5A2D01BD88945F8EB5EB37C7824D248E1C5C87E6E24C",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/DisplaySettings.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/DisplaySettings.java",
+      "bytes": 1262,
+      "sha256": "CD3A43025C316B46B6826DE09DEF73EAD08F77D3BC99EC3AFE5E134A96321FD4",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/EarlySpeechPlayer.java",
+      "source_id": "E",
+      "source_relative": "android/src/cn/lingxi/companion/EarlySpeechPlayer.java",
+      "bytes": 6068,
+      "sha256": "ED6829E3B801A5B54F24AAC6C5BDD214D5E61BA39BEB5A9E4630EDDC2EF801A9",
+      "kind": "1.0.32 feature and tests"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/EdgeToken.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/EdgeToken.java",
+      "bytes": 6136,
+      "sha256": "3D87E950C20A20832B8B179BC46BA636BA79F5ACD5E5B9DB29DDDC6193DF2B92",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/FaceTrackController.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/FaceTrackController.java",
+      "bytes": 19669,
+      "sha256": "987F293CD83B949432CA906CF734B64C01DC2CF571C07AB735070488EC6A0424",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/HomeAssistantClient.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/HomeAssistantClient.java",
+      "bytes": 11835,
+      "sha256": "7A26514FBEABF4F0A2C86415C592EAF3D8658B78BE96A3D544124B12D5B17301",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/InstallVariant.java",
+      "source_id": "F",
+      "source_relative": "android/src/cn/lingxi/companion/InstallVariant.java",
+      "bytes": 593,
+      "sha256": "9BD59EFF09C0500A65E1526FDC825D1FDCA46C41591A22E213321999B2B89521",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/IotClient.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/IotClient.java",
+      "bytes": 7157,
+      "sha256": "D99D1AE2E1E37B905055CA0EEF9D456F5E3ED1809820EA7FB689AFBFB05146E9",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/K230UsbController.java",
+      "source_id": "F",
+      "source_relative": "android/src/cn/lingxi/companion/K230UsbController.java",
+      "bytes": 39479,
+      "sha256": "C82B6DDC936750A09AF69B80B30397DC1D91C2F6949EB7B5C3B07A3B79BCE438",
+      "kind": "1.0.33 change from B"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/KioskBootReceiver.java",
+      "source_id": "G",
+      "source_relative": "android/src/cn/lingxi/companion/KioskBootReceiver.java",
+      "bytes": 799,
+      "sha256": "06DBA9B78381546EAA88322772B088033BC4D8172862028D6A237F40F89C8EA8",
+      "kind": "1.0.34 change from F"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/KioskController.java",
+      "source_id": "G",
+      "source_relative": "android/src/cn/lingxi/companion/KioskController.java",
+      "bytes": 10226,
+      "sha256": "9A3AF7A6E1CD9F41D9165770AC8B0F29002538B984F224B8B842BCB19CC6E385",
+      "kind": "1.0.34 change from F"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/KioskGuardService.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/KioskGuardService.java",
+      "bytes": 4834,
+      "sha256": "F5C783BBCA23B4794840D777DBFC1ED5952CA8AFE6620472FB6F7D4DA3EDECD8",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/KioskMaintenanceReceiver.java",
+      "source_id": "G",
+      "source_relative": "android/src/cn/lingxi/companion/KioskMaintenanceReceiver.java",
+      "bytes": 902,
+      "sha256": "E0FDB914FAB952F70A32E6F854C082A12605F562D85BACC5D9561749AA21C347",
+      "kind": "1.0.34 change from F"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/KioskSmokeTest.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/KioskSmokeTest.java",
+      "bytes": 2263,
+      "sha256": "F1C2C1BF069812DA1B39BD90DAD8D97FEB0B2CD34FF2D8323FDFDF32DDDC7EE1",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/LingxiImeService.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/LingxiImeService.java",
+      "bytes": 21249,
+      "sha256": "10E03849415EB3ED81AEF4DAEAD4DF578905681C0B24B1123A90F5415BF43FA3",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/LingxiPinyinEngine.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/LingxiPinyinEngine.java",
+      "bytes": 7835,
+      "sha256": "6BAD29891F7051E82D590FE30CAF5A98DF96D6BAD15C4EDA29464F0C16253D86",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/LocalAiSmokeTest.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/LocalAiSmokeTest.java",
+      "bytes": 2240,
+      "sha256": "038EC67FDE9F64C0DEB1F05C9000FDE0703FD84B1936763985B9578950E71792",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/LocalPromptSmokeTest.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/LocalPromptSmokeTest.java",
+      "bytes": 2770,
+      "sha256": "8BD12C7C12094B1758FE898A3F89D121D6D86CE44BF2958B5A0DE0093002805E",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/MainActivity.java",
+      "source_id": "I",
+      "source_relative": "android/src/cn/lingxi/companion/MainActivity.java",
+      "bytes": 63700,
+      "sha256": "54C3180CC24B6649A126817FE0B0FB47F58F5D1CA7287BF5290F32C7D3052FE9",
+      "kind": "1.0.36 change from G"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/MemorySmokeTest.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/MemorySmokeTest.java",
+      "bytes": 2850,
+      "sha256": "901072F4B32081766CB77C2C2895893FD7FBE39B605C8BF196CE76C04F25906C",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/MemoryStore.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/MemoryStore.java",
+      "bytes": 1271,
+      "sha256": "1783B5D148CC35D7C48E1BE757492727E95DC458D23561CE2172838162E9B771",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/MobileCall.java",
+      "source_id": "F",
+      "source_relative": "android/src/cn/lingxi/companion/MobileCall.java",
+      "bytes": 16068,
+      "sha256": "185AD06232E9F0369BB7AF5EBF790C2E24B732465278D757C25AEF0E8D551C27",
+      "kind": "1.0.33 change from E"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/MobileCallSmokeTest.java",
+      "source_id": "E",
+      "source_relative": "android/src/cn/lingxi/companion/MobileCallSmokeTest.java",
+      "bytes": 5219,
+      "sha256": "B8D2238F3FC845FD2DA225F02CD426B5F8DFE152A4C477D79B9C30F3CB68190D",
+      "kind": "1.0.32 feature and tests"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/NativeTts.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/NativeTts.java",
+      "bytes": 11651,
+      "sha256": "E91DC61A1429CA65E460CB3B5DFAB0F8E34C0BCFC744BEF79336755DDAADC67C",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/OfflineAsr.java",
+      "source_id": "F",
+      "source_relative": "android/src/cn/lingxi/companion/OfflineAsr.java",
+      "bytes": 11612,
+      "sha256": "4F70346EA139FA575DBAA10EB557212638BFFAE7F963501702D4EA5B33C76CB8",
+      "kind": "1.0.33 change from E"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/OnlineTts.java",
+      "source_id": "E",
+      "source_relative": "android/src/cn/lingxi/companion/OnlineTts.java",
+      "bytes": 12657,
+      "sha256": "E4007D05590497F0FFA47AD2B37FA59015D8F28E945C199A3B4F89562CE3565E",
+      "kind": "1.0.32 update"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/OnlineTtsSmokeTest.java",
+      "source_id": "E",
+      "source_relative": "android/src/cn/lingxi/companion/OnlineTtsSmokeTest.java",
+      "bytes": 1898,
+      "sha256": "38494CF714E10E5D4FAFE46C3367217F79235299A971412F7CE0B0298B38DA48",
+      "kind": "1.0.32 update"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/PcmCallAudio.java",
+      "source_id": "F",
+      "source_relative": "android/src/cn/lingxi/companion/PcmCallAudio.java",
+      "bytes": 8493,
+      "sha256": "8DCD3B8896FB860E8B8A61B8DEBACA390408EA35A3A3B37691E659FE06127F38",
+      "kind": "1.0.33 change from B"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/PcmWriter.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/PcmWriter.java",
+      "bytes": 1081,
+      "sha256": "0EC416EDC955626183CEC9ACE6943361F091182EA751E99C9872E7D23648C779",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/PhoneActionExecutor.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/PhoneActionExecutor.java",
+      "bytes": 8946,
+      "sha256": "3F8D8CDE0823BBE080FE178D67F739695C62A1C4D204A3DDCB054D0EE504647A",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/ReviewRegressionTest.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/ReviewRegressionTest.java",
+      "bytes": 7540,
+      "sha256": "4A43C80FBBAEF1567E75AE41D24F263A917011C9B2B5DC1136D2A31F44FB34FA",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/SessionGate.java",
+      "source_id": "G",
+      "source_relative": "android/src/cn/lingxi/companion/SessionGate.java",
+      "bytes": 1891,
+      "sha256": "80A14345D239750F5FC03C900D855255E7C4488AAF0A2170A12F0F522B8BAA67",
+      "kind": "1.0.34 change from new file"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/SpeechOutput.java",
+      "source_id": "E",
+      "source_relative": "android/src/cn/lingxi/companion/SpeechOutput.java",
+      "bytes": 3875,
+      "sha256": "572E31A24D665E3046051DAB031125FBB444865A9173063E0EC4DF0980FE6B87",
+      "kind": "1.0.32 update"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/SpeechQueue.java",
+      "source_id": "E",
+      "source_relative": "android/src/cn/lingxi/companion/SpeechQueue.java",
+      "bytes": 1512,
+      "sha256": "8F72A6D478696EB673DDA6DB61CB426980451EF9203665CF762D7E01A28E08B2",
+      "kind": "1.0.32 feature and tests"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/SpeechSettings.java",
+      "source_id": "E",
+      "source_relative": "android/src/cn/lingxi/companion/SpeechSettings.java",
+      "bytes": 4425,
+      "sha256": "49A4E87C71DA4FB28B84D126FAD4E4DE0D5CBA658AABEB38F0743C05748BBE7B",
+      "kind": "1.0.32 update"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/StreamingAudio.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/StreamingAudio.java",
+      "bytes": 1716,
+      "sha256": "85C153CC1A901F73675840BE242C5474652B6D1E071D9E686C3301215FE4D1E2",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/TopBarShield.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/TopBarShield.java",
+      "bytes": 1991,
+      "sha256": "79A308E6A42A728F5ADB5DD20B400725EAD2CA2DBCBA31EBC20C0508340A1B14",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/TtsSmokeTest.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/TtsSmokeTest.java",
+      "bytes": 1724,
+      "sha256": "F99E4FD5EBEC5B93E9F638B1FEDEFB3D14FD1B05DF92C3B2E1C4D36E790B1C0C",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/UiBoundarySmokeTest.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/UiBoundarySmokeTest.java",
+      "bytes": 4655,
+      "sha256": "9BB31A2BC20437E997E495D56D009C428257BFD460D68D0E69AA3CF18CE19CC5",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/VisionCameraController.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/VisionCameraController.java",
+      "bytes": 43999,
+      "sha256": "7F9A0AB508C216DBEED0A45038737CFE0E305E88ADE891856FEA05D82382453C",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/VisionOverlayView.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/VisionOverlayView.java",
+      "bytes": 4248,
+      "sha256": "4FC84D220E7E3D9C9262E92D058EB92F2C0E98C596F23EA7682D179457F343B5",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/VoiceGate.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/VoiceGate.java",
+      "bytes": 2366,
+      "sha256": "A4680395443532E13CBCF1DA2CDCCF4CF3227FFF3C1A0CD6F6D9CA78F7EB4DBF",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/VoiceSerialSmokeTest.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/VoiceSerialSmokeTest.java",
+      "bytes": 1336,
+      "sha256": "7DC0E0F95DF44FE104D25B5CB3FCD127B1C80E3E29DA8F60C20E5504580B4769",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/WarmSpeechSocket.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/WarmSpeechSocket.java",
+      "bytes": 1984,
+      "sha256": "FA16FE3E7B0A401691F2FE8D61825C00B3F97BEE99602040CBD6A693EEF1D399",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/WifiController.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/WifiController.java",
+      "bytes": 3536,
+      "sha256": "E090D4EEBC4771245E12092DA7D543A8161D43D1EC935D89FBC083713360512F",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/src/cn/lingxi/companion/YoloDetector.java",
+      "source_id": "B",
+      "source_relative": "android/src/cn/lingxi/companion/YoloDetector.java",
+      "bytes": 33620,
+      "sha256": "562F0F5641FBEA9864DD3A6E2DB100C27E0A00586D9E28E36D6BF56AF52DE276",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/test/cn/lingxi/companion/AsrCancellationRegressionTest.java",
+      "source_id": "B",
+      "source_relative": "android/test/cn/lingxi/companion/AsrCancellationRegressionTest.java",
+      "bytes": 1942,
+      "sha256": "772478F23521845C2670E6D4EFFB897AF9AF81405FCC7E23BED593461FCB31FB",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/test/cn/lingxi/companion/CallLifecycleRegressionTest.java",
+      "source_id": "B",
+      "source_relative": "android/test/cn/lingxi/companion/CallLifecycleRegressionTest.java",
+      "bytes": 952,
+      "sha256": "FB7AC26726BCE50B47656E484448A0C26BD91D3BBD34846D725B94920E60A6E5",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/test/cn/lingxi/companion/CallSpeechGateTest.java",
+      "source_id": "F",
+      "source_relative": "android/test/cn/lingxi/companion/CallSpeechGateTest.java",
+      "bytes": 2383,
+      "sha256": "CDE204AED0A0941612CD182908A3D777E0C8407875FD6717EFDDF223B1977703",
+      "kind": "1.0.33 change from E"
+    },
+    {
+      "path": "current/android/test/cn/lingxi/companion/ChatSseParserTest.java",
+      "source_id": "B",
+      "source_relative": "android/test/cn/lingxi/companion/ChatSseParserTest.java",
+      "bytes": 3615,
+      "sha256": "D31B4A2D74FB5B3EEBF60C031E710C63CCA3163CC6E38A29F99D7030488EE62B",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/test/cn/lingxi/companion/InstallVariantTest.java",
+      "source_id": "F",
+      "source_relative": "android/test/cn/lingxi/companion/InstallVariantTest.java",
+      "bytes": 788,
+      "sha256": "E5C1D7556CA638FDEAB55CEDC4A5B44498AEC9180593976D970823D3426ABC21",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/android/test/cn/lingxi/companion/SessionGateTest.java",
+      "source_id": "G",
+      "source_relative": "android/test/cn/lingxi/companion/SessionGateTest.java",
+      "bytes": 3236,
+      "sha256": "F79A4DAC7C9EE1204D14FEB1C27A2556C74E765922964B4F2F8A53DF2B28D2DF",
+      "kind": "1.0.34 change from new file"
+    },
+    {
+      "path": "current/android/test/cn/lingxi/companion/SpeechLifecycleRegressionTest.java",
+      "source_id": "B",
+      "source_relative": "android/test/cn/lingxi/companion/SpeechLifecycleRegressionTest.java",
+      "bytes": 1095,
+      "sha256": "39A16FEC59578492F48EB3833487E1911E276B9FE3905D1561FF5B73DC8BF429",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/test/cn/lingxi/companion/SpeechQueueTest.java",
+      "source_id": "E",
+      "source_relative": "android/test/cn/lingxi/companion/SpeechQueueTest.java",
+      "bytes": 1447,
+      "sha256": "B03504DC632AD1238920B3910C627D3E93A83EF9D2F50394305B59C8319C2437",
+      "kind": "1.0.32 feature and tests"
+    },
+    {
+      "path": "current/android/test/cn/lingxi/companion/WebDiagnosticsTest.java",
+      "source_id": "B",
+      "source_relative": "android/test/cn/lingxi/companion/WebDiagnosticsTest.java",
+      "bytes": 1390,
+      "sha256": "132ED967A2D161DF516DCA4E8B56568EBFD632A7B8A82739C0BE3A5B20A71F4B",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/web/appearance.css",
+      "source_id": "B",
+      "source_relative": "android/web/appearance.css",
+      "bytes": 4288,
+      "sha256": "5BFA061212B804D8B1A82FADE6DCCE83CF43C6C0314821E316EB3B083865732A",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/web/appearance.js",
+      "source_id": "B",
+      "source_relative": "android/web/appearance.js",
+      "bytes": 10053,
+      "sha256": "32537702DE4956CEDE4A1EE43B10DD2E19B931B6B26CEA7ADE1C2C40B23B519C",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/web/button-themes.css",
+      "source_id": "H",
+      "source_relative": "android/web/button-themes.css",
+      "bytes": 29702,
+      "sha256": "1663383134B8C1D67C9F564BA6A91449568BAAB6DDB0542A85266D7E85CD4450",
+      "kind": "1.0.35 change from new file"
+    },
+    {
+      "path": "current/android/web/button-themes.js",
+      "source_id": "H",
+      "source_relative": "android/web/button-themes.js",
+      "bytes": 14209,
+      "sha256": "50642D7D8A3C79624FB020217A247738957684D70B332D7F3AD56752F35B6D25",
+      "kind": "1.0.35 change from new file"
+    },
+    {
+      "path": "current/android/web/call-ui.css",
+      "source_id": "F",
+      "source_relative": "android/web/call-ui.css",
+      "bytes": 10072,
+      "sha256": "0F2D8AA18D0125E3E492F737E653FE6AE7F5C018F230A63BA2E046203F391C15",
+      "kind": "1.0.33 change from E"
+    },
+    {
+      "path": "current/android/web/call-ui.js",
+      "source_id": "G",
+      "source_relative": "android/web/call-ui.js",
+      "bytes": 13945,
+      "sha256": "9E5556B3F84465A6FFAF4ABC87A86A69FDF491D37C7F75D9F1A9430D6DC65BF8",
+      "kind": "1.0.34 change from F"
+    },
+    {
+      "path": "current/android/web/experience.css",
+      "source_id": "B",
+      "source_relative": "android/web/experience.css",
+      "bytes": 38191,
+      "sha256": "58749C93CFE39AA7C9F20EEA6A4D901E8534923E23032A5EE7F5F2AFC1E58D66",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/web/experience.js",
+      "source_id": "G",
+      "source_relative": "android/web/experience.js",
+      "bytes": 48573,
+      "sha256": "EEBBD7F1C620A7A38A6AD142D33DB0DC39073823743F12DC19FD0B48938135C3",
+      "kind": "1.0.34 change from B"
+    },
+    {
+      "path": "current/android/web/hand-tracker.js",
+      "source_id": "B",
+      "source_relative": "android/web/hand-tracker.js",
+      "bytes": 6748,
+      "sha256": "31CA2CFF52A4015546C44864DB3EEBB42AE07D6CE70A270668CACCA3C03098CB",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/web/interaction-engine.css",
+      "source_id": "D",
+      "source_relative": "android/web/interaction-engine.css",
+      "bytes": 22549,
+      "sha256": "17DD6471BE23856CB17B4E846F628B7DE262280B5E568F7E45C3EAA92C31D049",
+      "kind": "1.0.30 update"
+    },
+    {
+      "path": "current/android/web/interaction-engine.js",
+      "source_id": "G",
+      "source_relative": "android/web/interaction-engine.js",
+      "bytes": 40672,
+      "sha256": "8EFD2BA48275BAFD3432DCEC38AEC114F90E248B2A13DAA3E156314FE47571CB",
+      "kind": "1.0.34 change from D"
+    },
+    {
+      "path": "current/android/web/iot-panel.css",
+      "source_id": "B",
+      "source_relative": "android/web/iot-panel.css",
+      "bytes": 1783,
+      "sha256": "4582218DFEBD5BF082AC3D22CEA11A424B18AE3091438B824D49CD5AB8742497",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/web/iot-panel.js",
+      "source_id": "B",
+      "source_relative": "android/web/iot-panel.js",
+      "bytes": 9817,
+      "sha256": "1D8CEAADA9080FE7CA66E5431FBA3DB32E8707B769FACBD7EF34A1B6CBD4ABF1",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/web/landscape.css",
+      "source_id": "G",
+      "source_relative": "android/web/landscape.css",
+      "bytes": 15751,
+      "sha256": "EA55EF7AFD15117A5CC00FBE1C54F5346F8AEEA86C7BA35BFBEA40CCA9D71087",
+      "kind": "1.0.34 change from new file"
+    },
+    {
+      "path": "current/android/web/landscape.js",
+      "source_id": "H",
+      "source_relative": "android/web/landscape.js",
+      "bytes": 15335,
+      "sha256": "8F8622575E99FF99A19517335974FD5DFF532046572F285740D08D5F87231990",
+      "kind": "1.0.35 change from G"
+    },
+    {
+      "path": "current/android/web/lingxi-ime.css",
+      "source_id": "B",
+      "source_relative": "android/web/lingxi-ime.css",
+      "bytes": 3382,
+      "sha256": "997FEC048B27E80184A721B1698993828BD2AB24B76546B36F2D186BF6533840",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/web/lingxi-ime.js",
+      "source_id": "E",
+      "source_relative": "android/web/lingxi-ime.js",
+      "bytes": 25616,
+      "sha256": "B64590075DBFFB52E760817F22928604956AF32B648277885A31E0D7034D4509",
+      "kind": "1.0.32 update"
+    },
+    {
+      "path": "current/android/web/native-ime.js",
+      "source_id": "F",
+      "source_relative": "android/web/native-ime.js",
+      "bytes": 2210,
+      "sha256": "A2C9F1241B8B8F31794AF9DAC8C0A4CC5B1365B090FF52D343BC9719125EF0F4",
+      "kind": "1.0.33 change from B"
+    },
+    {
+      "path": "current/android/web/oobe-auth.css",
+      "source_id": "B",
+      "source_relative": "android/web/oobe-auth.css",
+      "bytes": 13971,
+      "sha256": "C94F16EB28FE76D7B1333F4C76F1D048A304AD38384252A321BD8BF7EFCE9F14",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/web/oobe-auth.js",
+      "source_id": "E",
+      "source_relative": "android/web/oobe-auth.js",
+      "bytes": 26864,
+      "sha256": "67C1FEA821EB0DC89E048C2A5B77D0D3DFAD57787AF6DA10FED8D5A46BDD9CFF",
+      "kind": "1.0.32 update"
+    },
+    {
+      "path": "current/android/web/phone-bootstrap.js",
+      "source_id": "F",
+      "source_relative": "android/web/phone-bootstrap.js",
+      "bytes": 10287,
+      "sha256": "6EDC8A9C9E21BDD2385602C80AD39B60F9BF7944271019212DE52B2E813DEE45",
+      "kind": "1.0.33 change from B"
+    },
+    {
+      "path": "current/android/web/phone-mic.js",
+      "source_id": "B",
+      "source_relative": "android/web/phone-mic.js",
+      "bytes": 4248,
+      "sha256": "865FDA063F5C578E22125F15DC88EA1E15CAC225C1C056118C6C2BFCEB6204E1",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/web/phone-voice.js",
+      "source_id": "E",
+      "source_relative": "android/web/phone-voice.js",
+      "bytes": 10579,
+      "sha256": "1889B9D808C0CA837F5D97516A78AAD27DB48851D3416DF47B4955F1399733D4",
+      "kind": "1.0.32 update"
+    },
+    {
+      "path": "current/android/web/phone.css",
+      "source_id": "B",
+      "source_relative": "android/web/phone.css",
+      "bytes": 13096,
+      "sha256": "6940616734C20FA5C2D58BE0A95429E0AFC48717CC4F9262E3FA17E064679E51",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/android/web/ui-shell.js",
+      "source_id": "G",
+      "source_relative": "android/web/ui-shell.js",
+      "bytes": 10032,
+      "sha256": "8AF59276918A2CB9CA1677D4E797AFB408619800DDD40DBA01E8613FF8762A95",
+      "kind": "1.0.34 change from F"
+    },
+    {
+      "path": "current/android/web/ui-v062.css",
+      "source_id": "B",
+      "source_relative": "android/web/ui-v062.css",
+      "bytes": 20674,
+      "sha256": "23B029103A4ECB4297847EBB8A10458D54F8F8AB1785AADC88246A58BE137370",
+      "kind": "Android B source"
+    },
+    {
+      "path": "current/deploy/Check-PreparedServer.ps1",
+      "source_id": "A",
+      "source_relative": "deploy/Check-PreparedServer.ps1",
+      "bytes": 1771,
+      "sha256": "0228D5A26C0CE52C3B84979D5B244989AED900A4DFA2D3389981DAAD0E7E60F1",
+      "kind": "PC A deploy source/example; real local config excluded"
+    },
+    {
+      "path": "current/deploy/Open-PreparedControl.ps1",
+      "source_id": "A",
+      "source_relative": "deploy/Open-PreparedControl.ps1",
+      "bytes": 866,
+      "sha256": "FCA96F698D8782CF63C7A57126833644DD37931C65CEFC94E195B3EB91B0C313",
+      "kind": "PC A deploy source/example; real local config excluded"
+    },
+    {
+      "path": "current/deploy/Setup-PreparedVoice.ps1",
+      "source_id": "A",
+      "source_relative": "deploy/Setup-PreparedVoice.ps1",
+      "bytes": 1343,
+      "sha256": "AC7D79179EF88144028E369426F1749EC9CEA2989472F2DBA631E44BEC219AC8",
+      "kind": "PC A deploy source/example; real local config excluded"
+    },
+    {
+      "path": "current/deploy/Start-PreparedServer.ps1",
+      "source_id": "A",
+      "source_relative": "deploy/Start-PreparedServer.ps1",
+      "bytes": 1810,
+      "sha256": "FF5DA143798B882FD2453AFAD78DBCB7D76F441B5E2F49F5C83FEEF9781E45ED",
+      "kind": "PC A deploy source/example; real local config excluded"
+    },
+    {
+      "path": "current/deploy/Stop-PreparedServer.ps1",
+      "source_id": "A",
+      "source_relative": "deploy/Stop-PreparedServer.ps1",
+      "bytes": 1224,
+      "sha256": "25B1C1AA9E0444F83DCC7A58DA94C545DAA2A9A1F61DFD6332ACA49795325FFD",
+      "kind": "PC A deploy source/example; real local config excluded"
+    },
+    {
+      "path": "current/deploy/server.example.json",
+      "source_id": "A",
+      "source_relative": "deploy/server.example.json",
+      "bytes": 200,
+      "sha256": "9A8C3E4D97EE136A85B7FB62223E136A1E11097308693CDCCA88C0669DD0919B",
+      "kind": "PC A deploy source/example; real local config excluded"
+    },
+    {
+      "path": "current/docs/1.0.29.md",
+      "source_id": "F",
+      "source_relative": "docs/1.0.29.md",
+      "bytes": 4417,
+      "sha256": "91C8CCF91094C01DB5CCC2E2BA93F01BFA43F33615AC4B3D7F3C4C44D18DCB40",
+      "kind": "Documentation or historical reference"
+    },
+    {
+      "path": "current/docs/1.0.30.md",
+      "source_id": "F",
+      "source_relative": "docs/1.0.30.md",
+      "bytes": 3063,
+      "sha256": "4FD231A5D6378F7C708D2EA05DFE30C2B31372C30C056DEDE41F84171AE97883",
+      "kind": "Documentation or historical reference"
+    },
+    {
+      "path": "current/docs/1.0.32.md",
+      "source_id": "F",
+      "source_relative": "docs/1.0.32.md",
+      "bytes": 3765,
+      "sha256": "26DDDEF68270C32CC08A8E195E220FC678AD8EE7119B8236569B9355B93A81DC",
+      "kind": "Documentation or historical reference"
+    },
+    {
+      "path": "current/docs/1.0.33.md",
+      "source_id": "F",
+      "source_relative": "docs/1.0.33.md",
+      "bytes": 9929,
+      "sha256": "678022086BFF2D5A358047D2A96899B28B0BC97810DA6A58E31F21F5F8E45B4E",
+      "kind": "Documentation or historical reference"
+    },
+    {
+      "path": "current/docs/1.0.34.md",
+      "source_id": "G",
+      "source_relative": "docs/1.0.34.md",
+      "bytes": 5095,
+      "sha256": "180E0512F628FC1E868D90C85123163B10D591068B696B90E3F01FA6CBEA92A8",
+      "kind": "1.0.34 change from new file"
+    },
+    {
+      "path": "current/docs/1.0.35.md",
+      "source_id": "H",
+      "source_relative": "docs/1.0.35.md",
+      "bytes": 5292,
+      "sha256": "33804F459CCC1DA77804DB4D58A09C9DC70332472F7E50134C11E2CD6DEABE4F",
+      "kind": "1.0.35 change from new file"
+    },
+    {
+      "path": "current/docs/1.0.36.md",
+      "source_id": "I",
+      "source_relative": "docs/1.0.36.md",
+      "bytes": 3125,
+      "sha256": "D53CB129E6B0523EA9ED7A0C2B8E254124F806C85A45484E0EA9FF6DAEB9E179",
+      "kind": "1.0.36 change from new file"
+    },
+    {
+      "path": "current/docs/ACCEPTANCE.md",
+      "source_id": "F",
+      "source_relative": "docs/ACCEPTANCE.md",
+      "bytes": 4431,
+      "sha256": "0D8C41E27B18AB49AB741B3E769B7AAFD7F677AF72D8141F88EF62505DC6993B",
+      "kind": "Documentation or historical reference"
+    },
+    {
+      "path": "current/docs/DEPENDENCIES.md",
+      "source_id": "F",
+      "source_relative": "docs/DEPENDENCIES.md",
+      "bytes": 10605,
+      "sha256": "ECB739B4919276702EA500CE4A6C94610A8A6FF378E70F4BE9B88665105657D2",
+      "kind": "Documentation or historical reference"
+    },
+    {
+      "path": "current/docs/VALIDATION.md",
+      "source_id": "F",
+      "source_relative": "docs/VALIDATION.md",
+      "bytes": 2896,
+      "sha256": "2E6052E9FB2991FB0F9D541B41C6CEBB2A00CD3CFD5835B43518473BAB7CFACB",
+      "kind": "Documentation or historical reference"
+    },
+    {
+      "path": "current/docs/images/01-companion-home.png",
+      "source_id": "F",
+      "source_relative": "docs/images/01-companion-home.png",
+      "bytes": 144820,
+      "sha256": "25ACC45830D908071392620083CB30FA76AF12C917B48EB0A47897C8989F9530",
+      "kind": "Documentation or historical reference"
+    },
+    {
+      "path": "current/docs/images/02-streaming-bubble-actions.png",
+      "source_id": "F",
+      "source_relative": "docs/images/02-streaming-bubble-actions.png",
+      "bytes": 154761,
+      "sha256": "9A6916724844B8BAFC540D1384AC79C3C53D2FCDFC6E0E82D1C688735B458171",
+      "kind": "Documentation or historical reference"
+    },
+    {
+      "path": "current/docs/images/03-role-selector.png",
+      "source_id": "F",
+      "source_relative": "docs/images/03-role-selector.png",
+      "bytes": 72271,
+      "sha256": "F82C74273D0D8615F691ED473FC60164F0AA70FB7A9BF638679D992FE9715954",
+      "kind": "Documentation or historical reference"
+    },
+    {
+      "path": "current/docs/images/04-voice-call-immersive.png",
+      "source_id": "F",
+      "source_relative": "docs/images/04-voice-call-immersive.png",
+      "bytes": 157181,
+      "sha256": "36329FD4879C1697A37E894D673DAD6AD719D7058B7820224FBDBBAE3B65CDE4",
+      "kind": "Documentation or historical reference"
+    },
+    {
+      "path": "current/docs/images/05-settings-overview.png",
+      "source_id": "F",
+      "source_relative": "docs/images/05-settings-overview.png",
+      "bytes": 36401,
+      "sha256": "13DFEE83215973556AED6E10506DEFBFE6964DCDB75F1074BF91EF34AB150C64",
+      "kind": "Documentation or historical reference"
+    },
+    {
+      "path": "current/docs/images/manifest.json",
+      "source_id": "F",
+      "source_relative": "docs/images/manifest.json",
+      "bytes": 1886,
+      "sha256": "02AAE57F21263AF182814C6EF4CC86EBF5733315D525E994E2C6718CD6834E92",
+      "kind": "Documentation or historical reference"
+    },
+    {
+      "path": "current/server/audio-window.cjs",
+      "source_id": "A",
+      "source_relative": "server/audio-window.cjs",
+      "bytes": 785,
+      "sha256": "156E25C7840ACF0C7FCD4B6F402BFF2CD362726FF2A6D8387CDA85D71A28A7F1",
+      "kind": "PC A source/test"
+    },
+    {
+      "path": "current/server/auth.cjs",
+      "source_id": "A",
+      "source_relative": "server/auth.cjs",
+      "bytes": 2108,
+      "sha256": "ACB3E8F1114B10876A0D0D50F8013949B73F416A640B422E332A966D1DDE2411",
+      "kind": "PC A source/test"
+    },
+    {
+      "path": "current/server/call-reply.cjs",
+      "source_id": "C",
+      "source_relative": "server/call-reply.cjs",
+      "bytes": 1901,
+      "sha256": "46201C9A189BBF104A630C06F0F04E1AE3AE2C104450F01B07E99762377ABBE5",
+      "kind": "1.0.29 source or test"
+    },
+    {
+      "path": "current/server/control.css",
+      "source_id": "A",
+      "source_relative": "server/control.css",
+      "bytes": 659,
+      "sha256": "7357D891D209EA103A22A7A674F1758F08784C65F51093EBB396174CEF5C24BD",
+      "kind": "PC A source/test"
+    },
+    {
+      "path": "current/server/control.html",
+      "source_id": "A",
+      "source_relative": "server/control.html",
+      "bytes": 1053,
+      "sha256": "66539DFF7E415FE522F95F2B8CE9206C74DB8939543508CBE7A3A8177CC68EE0",
+      "kind": "PC A source/test"
+    },
+    {
+      "path": "current/server/control.js",
+      "source_id": "A",
+      "source_relative": "server/control.js",
+      "bytes": 1479,
+      "sha256": "FBDD8F7B09031E39149A27FC7161920C5166264769CD96188C4E2A01A84FCCEB",
+      "kind": "PC A source/test"
+    },
+    {
+      "path": "current/server/conversation.cjs",
+      "source_id": "C",
+      "source_relative": "server/conversation.cjs",
+      "bytes": 10275,
+      "sha256": "5F881ED2E86DBF661AC1644CB53C50079E2E5B2854562F7AB4FA7C3E450B78C4",
+      "kind": "1.0.29 update"
+    },
+    {
+      "path": "current/server/deepseek.cjs",
+      "source_id": "A",
+      "source_relative": "server/deepseek.cjs",
+      "bytes": 2386,
+      "sha256": "A543188B06124DCCFE8145D7D06E4291E65C8C5306C7F658C5935428E1A939AB",
+      "kind": "PC A source/test"
+    },
+    {
+      "path": "current/server/dependency-provenance.json",
+      "source_id": "A",
+      "source_relative": "server/dependency-provenance.json",
+      "bytes": 182,
+      "sha256": "E07DA0B6D00AF5F7FB5D55871AF15BD902DA113401229D51A4A5DB380FEEDCA7",
+      "kind": "MIT ws dependency provenance"
+    },
+    {
+      "path": "current/server/diagnose-audio.cjs",
+      "source_id": "A",
+      "source_relative": "server/diagnose-audio.cjs",
+      "bytes": 1427,
+      "sha256": "F4381D0E8457868C92941EB435F1E5D5B11E417E66E2B293D5BEC55480762634",
+      "kind": "PC A source/test"
+    },
+    {
+      "path": "current/server/display-text.cjs",
+      "source_id": "A",
+      "source_relative": "server/display-text.cjs",
+      "bytes": 1330,
+      "sha256": "6EB34CFDFCB1C6201F2683F8405BB3E540B2682F62B7D638E8A86628C542A446",
+      "kind": "PC A source/test"
+    },
+    {
+      "path": "current/server/main.cjs",
+      "source_id": "A",
+      "source_relative": "server/main.cjs",
+      "bytes": 4048,
+      "sha256": "80FCE5CA374AF6204FB7BFE0BEF84C4F953C4D5AE5489CFFA9D26A2B13BBA884",
+      "kind": "PC A source/test"
+    },
+    {
+      "path": "current/server/protocol.cjs",
+      "source_id": "A",
+      "source_relative": "server/protocol.cjs",
+      "bytes": 907,
+      "sha256": "591D1C5469E23C4B55F7781EF389CEB8A83B2C8AD26ADE7716F561B1B20F7008",
+      "kind": "PC A source/test"
+    },
+    {
+      "path": "current/server/runtime-config.cjs",
+      "source_id": "A",
+      "source_relative": "server/runtime-config.cjs",
+      "bytes": 1242,
+      "sha256": "3DEC6A577088FF2EE36ADF94744FAD552950EF8F2C3278B3E1C0D128CEB04616",
+      "kind": "PC A source/test"
+    },
+    {
+      "path": "current/server/service.cjs",
+      "source_id": "C",
+      "source_relative": "server/service.cjs",
+      "bytes": 8536,
+      "sha256": "7CFA1F0EEBB5A1F0EBD32B7E964BC7D352C2D7C2ABAEA617A12E0C5583A5DAB0",
+      "kind": "1.0.29 update"
+    },
+    {
+      "path": "current/server/session.cjs",
+      "source_id": "A",
+      "source_relative": "server/session.cjs",
+      "bytes": 5224,
+      "sha256": "D10F9780FDDFD3B06EB14778C348FCB7768A6463B9810A1F0BC9ABEAFB8FF735",
+      "kind": "PC A source/test"
+    },
+    {
+      "path": "current/server/test-audio-window.cjs",
+      "source_id": "A",
+      "source_relative": "server/test-audio-window.cjs",
+      "bytes": 708,
+      "sha256": "ECF629CF1410264A18573083D3FC3905E2C47BB008E6BFC46C5A59D5D630446A",
+      "kind": "PC A source/test"
+    },
+    {
+      "path": "current/server/test-continuity.cjs",
+      "source_id": "C",
+      "source_relative": "server/test-continuity.cjs",
+      "bytes": 5272,
+      "sha256": "8DB3AB0BD3520B70376BA096B40EBF08D99C700772035194F4F62779C7BBF847",
+      "kind": "1.0.29 source or test"
+    },
+    {
+      "path": "current/server/test-conversation.cjs",
+      "source_id": "A",
+      "source_relative": "server/test-conversation.cjs",
+      "bytes": 15552,
+      "sha256": "B9D953C3925FD24D1082DBB40E7766848F8C92971EE90E1069BED8983AD54A40",
+      "kind": "PC A source/test"
+    },
+    {
+      "path": "current/server/test-display-text.cjs",
+      "source_id": "A",
+      "source_relative": "server/test-display-text.cjs",
+      "bytes": 1896,
+      "sha256": "19D734AC68465F60B7F38564DFA2591863F1D62BEC5256AF87D76E86BB75E3B3",
+      "kind": "PC A source/test"
+    },
+    {
+      "path": "current/server/test-lan.cjs",
+      "source_id": "A",
+      "source_relative": "server/test-lan.cjs",
+      "bytes": 5474,
+      "sha256": "720F6AB8089E0497E5644CFAFA2F644DB600E06483A6D9FB9BF88E5B13A3719D",
+      "kind": "PC A source/test"
+    },
+    {
+      "path": "current/server/test-runtime-config.cjs",
+      "source_id": "A",
+      "source_relative": "server/test-runtime-config.cjs",
+      "bytes": 1494,
+      "sha256": "CDD68AFDB4195AD8C298B5352892F6748483F5B25C4B2F15A670E39347B6605A",
+      "kind": "PC A source/test"
+    },
+    {
+      "path": "current/server/test-streaming.cjs",
+      "source_id": "A",
+      "source_relative": "server/test-streaming.cjs",
+      "bytes": 3179,
+      "sha256": "399F27486F345E3F401A4EB1AC18122093766365AF88CF8CCCFBF3667328D110",
+      "kind": "PC A source/test"
+    },
+    {
+      "path": "current/server/test-voice.cjs",
+      "source_id": "A",
+      "source_relative": "server/test-voice.cjs",
+      "bytes": 2080,
+      "sha256": "E7B4E6FA07FC5A5875416CBB64A50CAA5B53ACAFA3994A464AFF2D2A067C9B33",
+      "kind": "PC A source/test"
+    },
+    {
+      "path": "current/server/test.cjs",
+      "source_id": "A",
+      "source_relative": "server/test.cjs",
+      "bytes": 10994,
+      "sha256": "2FC4DF597AC8631C1A68DE9682A0229D72F4A314EFA984232532F234F3D3E084",
+      "kind": "PC A source/test"
+    },
+    {
+      "path": "current/server/vendor/ws/LICENSE",
+      "source_id": "A",
+      "source_relative": "server/vendor/ws/LICENSE",
+      "bytes": 1183,
+      "sha256": "2B29DCFE0D6471F7E8C92C5FB38C9F93EDEE10330937055440192F1832B1ECEF",
+      "kind": "Existing MIT ws vendor; retain LICENSE/provenance"
+    },
+    {
+      "path": "current/server/vendor/ws/README.md",
+      "source_id": "A",
+      "source_relative": "server/vendor/ws/README.md",
+      "bytes": 15389,
+      "sha256": "159E978944730F24A007B40D126FFCC6C9138D0257FEE634FED70CDA197B211C",
+      "kind": "Existing MIT ws vendor; retain LICENSE/provenance"
+    },
+    {
+      "path": "current/server/vendor/ws/browser.js",
+      "source_id": "A",
+      "source_relative": "server/vendor/ws/browser.js",
+      "bytes": 176,
+      "sha256": "010DA44ADDEA1D88B2B732540C3F1FD0CBCB28926B96623D4C64222E0EAD2D0E",
+      "kind": "Existing MIT ws vendor; retain LICENSE/provenance"
+    },
+    {
+      "path": "current/server/vendor/ws/index.js",
+      "source_id": "A",
+      "source_relative": "server/vendor/ws/index.js",
+      "bytes": 796,
+      "sha256": "924564D5BE26D59B9682C4263F68320E48DDE7240BD2D1AD17EC305537429DD2",
+      "kind": "Existing MIT ws vendor; retain LICENSE/provenance"
+    },
+    {
+      "path": "current/server/vendor/ws/lib/buffer-util.js",
+      "source_id": "A",
+      "source_relative": "server/vendor/ws/lib/buffer-util.js",
+      "bytes": 3501,
+      "sha256": "4E996B0C29F30BB094D836A2A563ACEEBAF3E8692A1E3D5BB4A01A233029732F",
+      "kind": "Existing MIT ws vendor; retain LICENSE/provenance"
+    },
+    {
+      "path": "current/server/vendor/ws/lib/constants.js",
+      "source_id": "A",
+      "source_relative": "server/vendor/ws/lib/constants.js",
+      "bytes": 503,
+      "sha256": "391E823142B8B370E55A2FD32B022DEAF03B8415C56000009674EBC86A0B4F86",
+      "kind": "Existing MIT ws vendor; retain LICENSE/provenance"
+    },
+    {
+      "path": "current/server/vendor/ws/lib/event-target.js",
+      "source_id": "A",
+      "source_relative": "server/vendor/ws/lib/event-target.js",
+      "bytes": 7321,
+      "sha256": "C45D3C6E12D170C860C0C3F1A050AA0F864D9806632B609A1E607D675ABA128C",
+      "kind": "Existing MIT ws vendor; retain LICENSE/provenance"
+    },
+    {
+      "path": "current/server/vendor/ws/lib/extension.js",
+      "source_id": "A",
+      "source_relative": "server/vendor/ws/lib/extension.js",
+      "bytes": 6183,
+      "sha256": "852564F0F6B460287043803EAE732666FB5610F676874354FC89F06AA4E986ED",
+      "kind": "Existing MIT ws vendor; retain LICENSE/provenance"
+    },
+    {
+      "path": "current/server/vendor/ws/lib/limiter.js",
+      "source_id": "A",
+      "source_relative": "server/vendor/ws/lib/limiter.js",
+      "bytes": 1034,
+      "sha256": "E0469D4B83F6BA764B15F80E1766B75C136FBFF68F048F4C050F0B1C7F065F69",
+      "kind": "Existing MIT ws vendor; retain LICENSE/provenance"
+    },
+    {
+      "path": "current/server/vendor/ws/lib/permessage-deflate.js",
+      "source_id": "A",
+      "source_relative": "server/vendor/ws/lib/permessage-deflate.js",
+      "bytes": 14669,
+      "sha256": "16A91536988A53C23047EE5882392068728A839A244178C3B09B8C54982F58B0",
+      "kind": "Existing MIT ws vendor; retain LICENSE/provenance"
+    },
+    {
+      "path": "current/server/vendor/ws/lib/receiver.js",
+      "source_id": "A",
+      "source_relative": "server/vendor/ws/lib/receiver.js",
+      "bytes": 17439,
+      "sha256": "A6ADA33C9A2D54EAF595824B821EA89CA2C6395F89AA06755C52142148274884",
+      "kind": "Existing MIT ws vendor; retain LICENSE/provenance"
+    },
+    {
+      "path": "current/server/vendor/ws/lib/sender.js",
+      "source_id": "A",
+      "source_relative": "server/vendor/ws/lib/sender.js",
+      "bytes": 16962,
+      "sha256": "B343E24310AEB924E713767FB7CD445BCCF4F3CC3504CEB2C56CE76B89C1CF45",
+      "kind": "Existing MIT ws vendor; retain LICENSE/provenance"
+    },
+    {
+      "path": "current/server/vendor/ws/lib/stream.js",
+      "source_id": "A",
+      "source_relative": "server/vendor/ws/lib/stream.js",
+      "bytes": 4204,
+      "sha256": "A56FCB6E2B152097EE820B6F5410B1F71E59819B45D08D9F8BDA588FE39070EC",
+      "kind": "Existing MIT ws vendor; retain LICENSE/provenance"
+    },
+    {
+      "path": "current/server/vendor/ws/lib/subprotocol.js",
+      "source_id": "A",
+      "source_relative": "server/vendor/ws/lib/subprotocol.js",
+      "bytes": 1498,
+      "sha256": "BE3F6323D6F549568577DCBA9004C1479D95C65A7ABB0FE0C582875B9FAC0B7C",
+      "kind": "Existing MIT ws vendor; retain LICENSE/provenance"
+    },
+    {
+      "path": "current/server/vendor/ws/lib/validation.js",
+      "source_id": "A",
+      "source_relative": "server/vendor/ws/lib/validation.js",
+      "bytes": 3903,
+      "sha256": "41CE8E83D0D434132E1704895FEDB91F6703A701B42D91C80954AB29B2845593",
+      "kind": "Existing MIT ws vendor; retain LICENSE/provenance"
+    },
+    {
+      "path": "current/server/vendor/ws/lib/websocket-server.js",
+      "source_id": "A",
+      "source_relative": "server/vendor/ws/lib/websocket-server.js",
+      "bytes": 17022,
+      "sha256": "6D8DD89A841748C80445FD5FCDB5BA8005369B53CC3525135E11304C8B9C55E5",
+      "kind": "Existing MIT ws vendor; retain LICENSE/provenance"
+    },
+    {
+      "path": "current/server/vendor/ws/lib/websocket.js",
+      "source_id": "A",
+      "source_relative": "server/vendor/ws/lib/websocket.js",
+      "bytes": 37973,
+      "sha256": "9B7BD84B9A95E5BFA66DE2DD0BA21AA69AC21013D04C39DB066ACCA66504618B",
+      "kind": "Existing MIT ws vendor; retain LICENSE/provenance"
+    },
+    {
+      "path": "current/server/vendor/ws/package.json",
+      "source_id": "A",
+      "source_relative": "server/vendor/ws/package.json",
+      "bytes": 1829,
+      "sha256": "AC6B2FE23179EBDEF3368ECF828F1DF1FA361B84F5FB54CCA982D716A16DF34B",
+      "kind": "Existing MIT ws vendor; retain LICENSE/provenance"
+    },
+    {
+      "path": "current/server/vendor/ws/wrapper.mjs",
+      "source_id": "A",
+      "source_relative": "server/vendor/ws/wrapper.mjs",
+      "bytes": 554,
+      "sha256": "FE154662301FD558F935F9C217FCCBE7A7DAC02FF39E648A000589403FF27C7F",
+      "kind": "Existing MIT ws vendor; retain LICENSE/provenance"
+    },
+    {
+      "path": "current/server/voice-benchmark.cjs",
+      "source_id": "A",
+      "source_relative": "server/voice-benchmark.cjs",
+      "bytes": 2458,
+      "sha256": "4B5B1A2FB7EA1F07ECAB5CA7A32A906B0D1A4B37F92A8D01A55D81CFBD0287B2",
+      "kind": "PC A source/test"
+    },
+    {
+      "path": "current/server/voice.cjs",
+      "source_id": "A",
+      "source_relative": "server/voice.cjs",
+      "bytes": 4933,
+      "sha256": "15A30D32C16ABAEF76FF82B89D72D6793FE4FFD4B4F15ABE188EB92927219FFE",
+      "kind": "PC A source/test"
+    },
+    {
+      "path": "current/tools/Sign-Next.ps1",
+      "source_id": "F",
+      "source_relative": "tools/Sign-Next.ps1",
+      "bytes": 8533,
+      "sha256": "AB450A37A3B0B3479D5716611336E0D018A9E9F0CF899EB718EA4A3EC4DDF337",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/Test-NextSigning.ps1",
+      "source_id": "F",
+      "source_relative": "tools/Test-NextSigning.ps1",
+      "bytes": 1370,
+      "sha256": "4ACE5A95FC8A34B0AF18AEEBAEED88AC862C5F6A8049B36A085A38A3C8213CA5",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/check_android_release.py",
+      "source_id": "I",
+      "source_relative": "tools/check_android_release.py",
+      "bytes": 6054,
+      "sha256": "BE426D51D1B5FB2B724DE1C899242E0F462ABE3114ADA0EB3315C245E11F75AE",
+      "kind": "1.0.36 change from H"
+    },
+    {
+      "path": "current/tools/check_button_themes.cjs",
+      "source_id": "H",
+      "source_relative": "tools/check_button_themes.cjs",
+      "bytes": 9203,
+      "sha256": "184144B549E41E2C0EAEC04328C546AFC95216EB3F82A4C54C32A31F61420D9F",
+      "kind": "1.0.35 change from new file"
+    },
+    {
+      "path": "current/tools/check_keyboard_lifecycle.py",
+      "source_id": "I",
+      "source_relative": "tools/check_keyboard_lifecycle.py",
+      "bytes": 4466,
+      "sha256": "FECD907C62E75BDA9800A4676931ACDA155B1A8BD05AB914B8DC3A55DF2D1B70",
+      "kind": "1.0.36 change from new file"
+    },
+    {
+      "path": "current/tools/check_mobile_ui.cjs",
+      "source_id": "I",
+      "source_relative": "tools/check_mobile_ui.cjs",
+      "bytes": 13267,
+      "sha256": "9C11302AE96DBEE7E3045C2A372E22F7A10F6F54DF19A08D8907353CC7C8042F",
+      "kind": "1.0.36 change from H"
+    },
+    {
+      "path": "current/tools/check_snapshot.py",
+      "source_id": "I",
+      "source_relative": "tools/check_snapshot.py",
+      "bytes": 3765,
+      "sha256": "EA6579E49746CE84A59724BA7A96BE0D6CE7A19F56E2A4BA4E69A50EB05D1CDD",
+      "kind": "1.0.36 change from H"
+    },
+    {
+      "path": "current/tools/export_vision_pack.py",
+      "source_id": "B",
+      "source_relative": "tools/export_vision_pack.py",
+      "bytes": 8179,
+      "sha256": "0E9855BBDA6CC2E00B60136D197903F053C57115E9FAB27A11CD49259DB9084B",
+      "kind": "Android B build/import tool; normalize_apk must come from B"
+    },
+    {
+      "path": "current/tools/import_oliya.py",
+      "source_id": "B",
+      "source_relative": "tools/import_oliya.py",
+      "bytes": 2190,
+      "sha256": "00375550C34837DF42BFCF13CC3E46989E4C1BADCE59483B396AA1754654DAE8",
+      "kind": "Android B build/import tool; normalize_apk must come from B"
+    },
+    {
+      "path": "current/tools/mobile-host/src/android/content/Context.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/android/content/Context.java",
+      "bytes": 1081,
+      "sha256": "211E5994066B1F4872A6C44D1C6E0A42B31E7940F44030FD6C2495E4ECE99CEF",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/android/content/SharedPreferences.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/android/content/SharedPreferences.java",
+      "bytes": 848,
+      "sha256": "678E8E1F9566B207CA8270596E2062D02C131CBE5E50ADC5793E6FFD0B69BD0E",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/android/media/AudioAttributes.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/android/media/AudioAttributes.java",
+      "bytes": 368,
+      "sha256": "670FBF244A7C8CF4A9B675A5FB3DA267D62DAC160BBAB8BA78809874481CDBE1",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/android/media/AudioFocusRequest.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/android/media/AudioFocusRequest.java",
+      "bytes": 453,
+      "sha256": "1406E561DD7E68A28C6CAAB3C072B5E2E21588B3D87B584282E3D027FF8CFD4D",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/android/media/AudioFormat.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/android/media/AudioFormat.java",
+      "bytes": 439,
+      "sha256": "4892591D9C16254A44FFFF6B984C60E51C909560BA5EA0FBC12F1105A1C52125",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/android/media/AudioManager.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/android/media/AudioManager.java",
+      "bytes": 337,
+      "sha256": "DAC414BF686647529F1280CA68B74ABDC7D2D126480042DB703C1CE5746AB831",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/android/media/AudioRecord.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/android/media/AudioRecord.java",
+      "bytes": 1463,
+      "sha256": "948486B3A01F6738AAFCE44191AF51FB8B297218C2BA8EEBDB5252F88993B55A",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/android/media/AudioTrack.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/android/media/AudioTrack.java",
+      "bytes": 1045,
+      "sha256": "D4EA58CB53FE64D7075D4AE81ECC144771094F494575E5336D3297DB288CBE17",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/android/media/MediaRecorder.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/android/media/MediaRecorder.java",
+      "bytes": 145,
+      "sha256": "72A21C5AD433CBE0A1272013FE879FBF135732D51E1C7D3E1904D0701A269F77",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/android/media/audiofx/AcousticEchoCanceler.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/android/media/audiofx/AcousticEchoCanceler.java",
+      "bytes": 277,
+      "sha256": "31BCB8C0CB1576E28A0C93431651A503FD98574F6A2806B2A1B58C96D68CD758",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/android/media/audiofx/NoiseSuppressor.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/android/media/audiofx/NoiseSuppressor.java",
+      "bytes": 267,
+      "sha256": "FFFD32AA9CE6BDE5A45E4B29BDF5EF9865CBE394269449A1436247B658D22E4E",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/android/net/ConnectivityManager.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/android/net/ConnectivityManager.java",
+      "bytes": 220,
+      "sha256": "B8A313D25693552E5A85DF929A66C2F38600BE8EA252B579C5BA2B3FF0F3958C",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/android/net/NetworkCapabilities.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/android/net/NetworkCapabilities.java",
+      "bytes": 219,
+      "sha256": "6793398245D2D647602A77F8434D644595FA928803E7678F0E481CE326FD2103",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/android/os/Handler.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/android/os/Handler.java",
+      "bytes": 1553,
+      "sha256": "4CF1A4C296F963B7CDC64B074C190441083AC200501AF08B7F8AA6029B3EA15F",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/android/os/Looper.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/android/os/Looper.java",
+      "bytes": 303,
+      "sha256": "EFE64F48126310A8859F56AF4F4D6940783AE09A203A5471224B38BF31E41533",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/android/os/SystemClock.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/android/os/SystemClock.java",
+      "bytes": 125,
+      "sha256": "35C8B8215C7073617C4A19FEB04444E41267F95CF101CDCC442AE829BDFBCB44",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/android/util/Log.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/android/util/Log.java",
+      "bytes": 104,
+      "sha256": "03838D221CA66A0C6D29560D4BC374AF8EED15D3C55EFC7D39C11EBE236655C1",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/android/view/Window.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/android/view/Window.java",
+      "bytes": 51,
+      "sha256": "188B67CE48247666A05722041896303B7492135CB679BB40C5F9AAA6DED0E2CA",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/cn/lingxi/companion/CaptureTest.java",
+      "source_id": "I",
+      "source_relative": "tools/mobile-host/src/cn/lingxi/companion/CaptureTest.java",
+      "bytes": 4543,
+      "sha256": "89A1D0F762959EC6A25EBC32588E37FDA11F05C00195F61922A0776A1AA3C0E0",
+      "kind": "1.0.36 change from F"
+    },
+    {
+      "path": "current/tools/mobile-host/src/cn/lingxi/companion/CatCallTest.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/cn/lingxi/companion/CatCallTest.java",
+      "bytes": 4677,
+      "sha256": "6B6CB778846C5A65D6D3525CC659ECA3AD2E76397BEE0CF6CD68C56A19627ADE",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/cn/lingxi/companion/DeviceFakes.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/cn/lingxi/companion/DeviceFakes.java",
+      "bytes": 1244,
+      "sha256": "A71E6FF8AB979C4CACD962A57BAF03E3BDAEC2E65FDBEB777DD04B72FA8413B0",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/cn/lingxi/companion/MobileSession.java",
+      "source_id": "I",
+      "source_relative": "tools/mobile-host/src/cn/lingxi/companion/MobileSession.java",
+      "bytes": 3334,
+      "sha256": "221DF0F45DC4649C75759E2A9B40FA26375A6DBD511662E4A0F836D3A736B89B",
+      "kind": "1.0.36 change from F"
+    },
+    {
+      "path": "current/tools/mobile-host/src/cn/lingxi/companion/RouteTest.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/cn/lingxi/companion/RouteTest.java",
+      "bytes": 9547,
+      "sha256": "666BB96897154C60775809F67F45246DAE46FC579E706860B058D2A54E3475F1",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/cn/lingxi/companion/VoiceFakes.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/cn/lingxi/companion/VoiceFakes.java",
+      "bytes": 970,
+      "sha256": "154ACE1175A4D76B6243BD88F4BD492DD6DB57679562C18704E6ED7CB0EB5A88",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/cn/lingxi/companion/Wire.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/cn/lingxi/companion/Wire.java",
+      "bytes": 2239,
+      "sha256": "C147FE150F6BF88370D01E6441C3B23EB70BBD50030AE88DC165674797AC8C8A",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/org/vosk/LibVosk.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/org/vosk/LibVosk.java",
+      "bytes": 98,
+      "sha256": "54C9FE2415B8BCC1DEBAF5A99CFC12DC470E2834104685054BC5E0EDE935C920",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/org/vosk/LogLevel.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/org/vosk/LogLevel.java",
+      "bytes": 52,
+      "sha256": "E8C6D614DA31C4FF938E5C2434A7DC2215CFFAD255559A0EEA6837FADA83990E",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/org/vosk/Model.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/org/vosk/Model.java",
+      "bytes": 100,
+      "sha256": "5ADA12B3474F7039C6F125D7C92E4A12B32C3B34BA4982355B23CCAF7E416C6B",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/mobile-host/src/org/vosk/Recognizer.java",
+      "source_id": "F",
+      "source_relative": "tools/mobile-host/src/org/vosk/Recognizer.java",
+      "bytes": 884,
+      "sha256": "2D6AA478E7DB8BC2D4ACBABBDFD47D507C26FF88BF1479E36B52BCAC4AB0F28D",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/normalize_apk.py",
+      "source_id": "B",
+      "source_relative": "tools/normalize_apk.py",
+      "bytes": 933,
+      "sha256": "E4FA63788CDF308536133F721D5DAA8BD33A7A9222234DD0CADC75B63E227CC8",
+      "kind": "Android B build/import tool; normalize_apk must come from B"
+    },
+    {
+      "path": "current/tools/package_android.py",
+      "source_id": "F",
+      "source_relative": "tools/package_android.py",
+      "bytes": 1505,
+      "sha256": "23D3E846C5DA5AE1C2FD9EFC66C439016FDE761C84B80ADDA2AA90B526AC4FF9",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/restore_android_assets.py",
+      "source_id": "F",
+      "source_relative": "tools/restore_android_assets.py",
+      "bytes": 3813,
+      "sha256": "19EDC2AB3A0B6719F3F21FBB75C7C1F147BC4709E7578B627DE8C927C44BB9B3",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/run_mobile_tests.py",
+      "source_id": "G",
+      "source_relative": "tools/run_mobile_tests.py",
+      "bytes": 2294,
+      "sha256": "0D47D9BB811382CBC8A480B7BDB7B378897376D89812BA8BF828FB839CA5419F",
+      "kind": "1.0.34 change from F"
+    },
+    {
+      "path": "current/tools/test-companion.cjs",
+      "source_id": "F",
+      "source_relative": "tools/test-companion.cjs",
+      "bytes": 4603,
+      "sha256": "81BC6AD08D32DB7B2FF6DF7CC42BBF97B2E198AD4DD685B9F17687623CDDB1A4",
+      "kind": "1.0.33 change from C"
+    },
+    {
+      "path": "current/tools/test-memory-call.cjs",
+      "source_id": "F",
+      "source_relative": "tools/test-memory-call.cjs",
+      "bytes": 7500,
+      "sha256": "8785CFFA11B2FC2E08FB2A5D3E2D185D774593A55DA3699EBE7F32D24A72CD56",
+      "kind": "1.0.33 code, tests or tooling"
+    },
+    {
+      "path": "current/tools/test-room-life.cjs",
+      "source_id": "D",
+      "source_relative": "tools/test-room-life.cjs",
+      "bytes": 4425,
+      "sha256": "BC3E9CCFDBADFE50113BBF2E98CD654B37F94306FE902A53DDFDC1DB58DB9ABC",
+      "kind": "1.0.30 local interaction tests"
+    },
+    {
+      "path": "current/tools/test-room.cjs",
+      "source_id": "D",
+      "source_relative": "tools/test-room.cjs",
+      "bytes": 2757,
+      "sha256": "C62EFE27A1422DA3B2DA56CE85661147B713986D2EDDAC4FCC7329981DD858B6",
+      "kind": "1.0.30 feature and tests"
+    },
+    {
+      "path": "current/tools/test-spoken.cjs",
+      "source_id": "E",
+      "source_relative": "tools/test-spoken.cjs",
+      "bytes": 2213,
+      "sha256": "99E9371B7B5084EFA7122E5EF35B2039DAFF694550C60E53777897513C8F0438",
+      "kind": "1.0.32 feature and tests"
+    },
+    {
+      "path": "current/voice/benchmark_persona_tts.py",
+      "source_id": "A",
+      "source_relative": "voice/benchmark_persona_tts.py",
+      "bytes": 1715,
+      "sha256": "92A7ADD3548E44FEE6687ABF1962DA57528CE2D1E5C75BF4BAA5774058618AF6",
+      "kind": "PC A voice source/test"
+    },
+    {
+      "path": "current/voice/check.cjs",
+      "source_id": "A",
+      "source_relative": "voice/check.cjs",
+      "bytes": 1130,
+      "sha256": "F8FE485738820767AE5F0B1C65355D67EC983AC149CA13443D2E24470BCEEC81",
+      "kind": "PC A voice source/test"
+    },
+    {
+      "path": "current/voice/check_online.cjs",
+      "source_id": "A",
+      "source_relative": "voice/check_online.cjs",
+      "bytes": 2070,
+      "sha256": "B5BFCD04315F9C3D5BC5208F1402ECDB2267997ACF3B2594EFCBE5DF973CA8B0",
+      "kind": "PC A voice source/test"
+    },
+    {
+      "path": "current/voice/check_persona_voices.cjs",
+      "source_id": "A",
+      "source_relative": "voice/check_persona_voices.cjs",
+      "bytes": 1726,
+      "sha256": "AB186FBECBB9B7F1A1A5DF745D5176F889244E22ABF04DF0D2253A470F1A8CFA",
+      "kind": "PC A voice source/test"
+    },
+    {
+      "path": "current/voice/install_sensevoice.py",
+      "source_id": "A",
+      "source_relative": "voice/install_sensevoice.py",
+      "bytes": 1845,
+      "sha256": "A99495AAD0D9B18BFD9AD63707A1A8B920CED567C17DDBF324DF9FAC571DE7AD",
+      "kind": "PC A voice source/test"
+    },
+    {
+      "path": "current/voice/online_stream.py",
+      "source_id": "A",
+      "source_relative": "voice/online_stream.py",
+      "bytes": 2912,
+      "sha256": "82E81E500C2570068CE1B0A05A081F2F5E7CBB5693C0372F779520C0737BCCA0",
+      "kind": "PC A voice source/test"
+    },
+    {
+      "path": "current/voice/online_tts.py",
+      "source_id": "A",
+      "source_relative": "voice/online_tts.py",
+      "bytes": 4478,
+      "sha256": "479652C4BC8DF158EFC3AF0F9CDA6F20EE1375AD41D9E3CAB48362566956853A",
+      "kind": "PC A voice source/test"
+    },
+    {
+      "path": "current/voice/persona_tts.py",
+      "source_id": "A",
+      "source_relative": "voice/persona_tts.py",
+      "bytes": 2130,
+      "sha256": "AC386611FDB158BDB9524AC78C18B7FC6972359413DC85A7959159F525BB0BD9",
+      "kind": "PC A voice source/test"
+    },
+    {
+      "path": "current/voice/prepare-call-test.cjs",
+      "source_id": "A",
+      "source_relative": "voice/prepare-call-test.cjs",
+      "bytes": 829,
+      "sha256": "121410323EEA5B7F5BD1135DDA633433E457213C679246ABE9234F2E2C631D08",
+      "kind": "PC A voice source/test"
+    },
+    {
+      "path": "current/voice/prepare.py",
+      "source_id": "A",
+      "source_relative": "voice/prepare.py",
+      "bytes": 1454,
+      "sha256": "508E85E957E8394073CD284FF61C7802A37D43A4F94CCC5A60938D799DC6EF22",
+      "kind": "PC A voice source/test"
+    },
+    {
+      "path": "current/voice/requirements.txt",
+      "source_id": "A",
+      "source_relative": "voice/requirements.txt",
+      "bytes": 267,
+      "sha256": "D94E76AC8C6327921A52AB34870D8197461827C570C9F60AD7A4452792200FF0",
+      "kind": "PC A voice source/test"
+    },
+    {
+      "path": "current/voice/sapi.ps1",
+      "source_id": "A",
+      "source_relative": "voice/sapi.ps1",
+      "bytes": 1890,
+      "sha256": "3DB77E97B2762E4BDDB97ED2D921C4DE3B105F27CABB303B699D07A2B9558D9C",
+      "kind": "PC A voice source/test"
+    },
+    {
+      "path": "current/voice/stream_decoder.py",
+      "source_id": "A",
+      "source_relative": "voice/stream_decoder.py",
+      "bytes": 1498,
+      "sha256": "B812CAA110928A986B3B5C4270B868F1D3D70A1BB674EF1D89FD82F176FA176A",
+      "kind": "PC A voice source/test"
+    },
+    {
+      "path": "current/voice/test_online_tts.py",
+      "source_id": "A",
+      "source_relative": "voice/test_online_tts.py",
+      "bytes": 3748,
+      "sha256": "B97B36431E6274CC7251B491E3F7CFED58590E115E0CADCC91E6444650FA758E",
+      "kind": "PC A voice source/test"
+    },
+    {
+      "path": "current/voice/test_worker_lifecycle.py",
+      "source_id": "A",
+      "source_relative": "voice/test_worker_lifecycle.py",
+      "bytes": 2324,
+      "sha256": "0D77E3A69F84796D5073C10C9FE3E8997F7AD656719300BF43B02A4F72FF86B5",
+      "kind": "PC A voice source/test"
+    },
+    {
+      "path": "current/voice/worker.py",
+      "source_id": "A",
+      "source_relative": "voice/worker.py",
+      "bytes": 8099,
+      "sha256": "68F4168BFF55AA9A2BA84A20C21A518C57FD1F377C6B0B372B0F01E6EAA49AC5",
+      "kind": "PC A voice source/test"
+    }
+  ],
+  "excluded": [
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/private/asr-fixture.pcm",
+      "bytes": 274176,
+      "sha256": "1EA91C61B536D85BB4E1B581A7E22B63581B69E5AA8F745C497A1F0B716EE71B",
+      "reason": "Fixture audio omitted because acquisition provenance not established for redistribution."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/private/kokoro-model.zip",
+      "bytes": 150934853,
+      "sha256": "2189FE71AD525FC08FD8B2AE83E7D2353635C0235BCF8B5DFC757BC52262341E",
+      "reason": "External model bytes omitted; see dependency metadata and recovery guide (including >100 MB Kokoro archive)."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/private/vosk-model-small-cn-0.22.zip",
+      "bytes": 43898754,
+      "sha256": "3AF8B0E7E0F835AE9D414CE5DF580237A3CFB08D586C9FBBB0F7FF29AD5B14BA",
+      "reason": "External model bytes omitted; see dependency metadata and recovery guide (including >100 MB Kokoro archive)."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/private/yolox_s.onnx",
+      "bytes": 35858002,
+      "sha256": "C5C2D13E59AE883E6AF3B45DAEA64AF4833A4951C92D116EC270D9DDBE998063",
+      "reason": "External model bytes omitted; see dependency metadata and recovery guide (including >100 MB Kokoro archive)."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/www/audio/cyannyan.mp3",
+      "bytes": 51408,
+      "sha256": "549C5055EE809F1C91C3FB48B808260FA51836A772C41E9E659BB66FFC7163DB",
+      "reason": "Audio provenance/redistribution not fully established for every preview; retained locally only."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/www/audio/deepseek-chan-preview.wav",
+      "bytes": 197804,
+      "sha256": "9FE3BD1C705024B0584A8344BF7D89851ABBC2E6A82F019530FC9DCC7D869FCE",
+      "reason": "Audio provenance/redistribution not fully established for every preview; retained locally only."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/www/audio/gentle.mp3",
+      "bytes": 66096,
+      "sha256": "B56872B6325C4FE5625370DB2222B8F73A0F250CC8439025E453855E93A27AB0",
+      "reason": "Audio provenance/redistribution not fully established for every preview; retained locally only."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/www/audio/girl.mp3",
+      "bytes": 62352,
+      "sha256": "50E085BDDC8777C200CCD92E76F44161409311772948C609971D541EE590B017",
+      "reason": "Audio provenance/redistribution not fully established for every preview; retained locally only."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/www/audio/haru.mp3",
+      "bytes": 65952,
+      "sha256": "DF2DA6572CD7EB552BFF7F99FFAFEB72BE67FC7B2E42D4954BA6576F9D1EEC87",
+      "reason": "Audio provenance/redistribution not fully established for every preview; retained locally only."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/www/audio/hiyori.mp3",
+      "bytes": 63648,
+      "sha256": "D922DBBD7D7600EA21975A4EFB590DA1B5D1CCB6088DE0F5F9E919EFE81EE2B8",
+      "reason": "Audio provenance/redistribution not fully established for every preview; retained locally only."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/www/audio/soft.mp3",
+      "bytes": 64080,
+      "sha256": "256BF7571181571C33B3FD010F19A168DF0F8A4F830FDDD178F74DB1DA018616",
+      "reason": "Audio provenance/redistribution not fully established for every preview; retained locally only."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/www/audio/tororo.wav",
+      "bytes": 60044,
+      "sha256": "5D1C4BAC02BD93A2531072DBBFBFF4813D53E6761C2C9D2A801B31A96F4CC5D2",
+      "reason": "Audio provenance/redistribution not fully established for every preview; retained locally only."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/www/hand/hand_landmarker.task",
+      "bytes": 7819105,
+      "sha256": "FBC2A30080C3C557093B5DDFC334698132EB341044CCEE322CCF8BCF3607CDE1",
+      "reason": "MediaPipe runtime/model omitted; source/version recorded in hand/SOURCES.txt, full redistribution notices not bundled."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/www/hand/vision_bundle.mjs",
+      "bytes": 881037,
+      "sha256": "A229FF5BD4B6CF330E87B3CE63B84610767C5521D365B9B4A2CADB011F885B0C",
+      "reason": "MediaPipe runtime/model omitted; source/version recorded in hand/SOURCES.txt, full redistribution notices not bundled."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/www/hand/wasm/vision_wasm_internal.js",
+      "bytes": 205745,
+      "sha256": "6A73602A14484297690E69D716E683341B62A5FDE8F5DEBDE78DE2651CB69BBE",
+      "reason": "MediaPipe runtime/model omitted; source/version recorded in hand/SOURCES.txt, full redistribution notices not bundled."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/www/hand/wasm/vision_wasm_internal.wasm",
+      "bytes": 8689767,
+      "sha256": "3431F70071F3980BF13E638551E9BB333335223E35542EE768DB06501F7A26F2",
+      "reason": "MediaPipe runtime/model omitted; source/version recorded in hand/SOURCES.txt, full redistribution notices not bundled."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/www/hand/wasm/vision_wasm_nosimd_internal.js",
+      "bytes": 205752,
+      "sha256": "ECE9AC1F41B93340B08682514CA291431FF7084C858CAF6455E65B0C6C3EB717",
+      "reason": "MediaPipe runtime/model omitted; source/version recorded in hand/SOURCES.txt, full redistribution notices not bundled."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/www/hand/wasm/vision_wasm_nosimd_internal.wasm",
+      "bytes": 8554370,
+      "sha256": "4D54739714DB6B3D0FBDD0608C2824C4CCCEAAF279AA4BA160F2EAB2663B30F2",
+      "reason": "MediaPipe runtime/model omitted; source/version recorded in hand/SOURCES.txt, full redistribution notices not bundled."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Oliya/dragon-working.2048/texture_00.png",
+      "bytes": 2197633,
+      "sha256": "D05DB97760B0E10E3DD2D825E614A6614FE7E483E2BED7136C633618E5A43D94",
+      "reason": "Model attribution exists but redistribution grant not established in bundled metadata; retrieve upstream after license review."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Oliya/dragon-working.cdi3.json",
+      "bytes": 2337,
+      "sha256": "CD0AC375EAAA0101E87EB86C88C824F867F521EC3F7BA524D8B07E197CEB2817",
+      "reason": "Model attribution exists but redistribution grant not established in bundled metadata; retrieve upstream after license review."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Oliya/dragon-working.moc3",
+      "bytes": 54656,
+      "sha256": "624CF8477C25A2C95121B8822AB9686A3A28FE84150D0A037C5DA079D36A34D6",
+      "reason": "Model attribution exists but redistribution grant not established in bundled metadata; retrieve upstream after license review."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/www/models/Oliya/dragon-working.model3.json",
+      "bytes": 336,
+      "sha256": "B18196B004FC7943E97FFD26B614E75B9529C909F1A9D7560C0C26C0E93468B3",
+      "reason": "Model attribution exists but redistribution grant not established in bundled metadata; retrieve upstream after license review."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/assets/www/vendor/live2dcubismcore.min.js",
+      "bytes": 228042,
+      "sha256": "8741F739779B5D5210872BD3D7D99F0F1E56E6C87409E7D26D6BB4B80AA1EF47",
+      "reason": "Proprietary Cubism Core; obtain official SDK under applicable license, not redistributed here."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/deps/android-asr/jna.jar",
+      "bytes": 220845,
+      "sha256": "3B5492E8705F68F42AAFBA29D5909326CA7E6E17FCE1063CBA72BE70131A4710",
+      "reason": "External prebuilt dependency; restore from pinned upstream or rebuild native pinyin, retain notices."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/deps/android-asr/vosk.jar",
+      "bytes": 17718,
+      "sha256": "2B04ACAA7D098A6485422A787058722B0118D87AFB8055240177FC0D65D980E1",
+      "reason": "External prebuilt dependency; restore from pinned upstream or rebuild native pinyin, retain notices."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/deps/android-online-tts/okhttp.jar",
+      "bytes": 789531,
+      "sha256": "B1050081B14BB7A3A7E55A4D3EF01B5DCFABC453B4573A4FC019767191D5F4E0",
+      "reason": "External prebuilt dependency; restore from pinned upstream or rebuild native pinyin, retain notices."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/deps/android-online-tts/okio-jvm.jar",
+      "bytes": 359580,
+      "sha256": "67543F0736FC422AE927ED0E504B98BC5E269FDA0D3500579337CB713DA28412",
+      "reason": "External prebuilt dependency; restore from pinned upstream or rebuild native pinyin, retain notices."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/deps/android-tts/kotlin-stdlib.jar",
+      "bytes": 1708006,
+      "sha256": "35AEFFBE2DB5AA446072CEE50FCEE48B7FA9E2FC51CA37C0CC7D7D0BC39D952E",
+      "reason": "External prebuilt dependency; restore from pinned upstream or rebuild native pinyin, retain notices."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/deps/android-tts/sherpa.jar",
+      "bytes": 204116,
+      "sha256": "E5BF56FA6A90FE3A4B013D8C39B136D39EE9791FEB1172AF2001B5CD29304843",
+      "reason": "External prebuilt dependency; restore from pinned upstream or rebuild native pinyin, retain notices."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/lib/arm64-v8a/libjnidispatch.so",
+      "bytes": 176520,
+      "sha256": "ABC26E994517BCAA3309ACDB0A27373864086C7569C89D3087B8626FADA9EF06",
+      "reason": "External prebuilt dependency; restore from pinned upstream or rebuild native pinyin, retain notices."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/lib/arm64-v8a/liblingxi_pinyin.so",
+      "bytes": 78384,
+      "sha256": "B4CEBE462731ABB36A88BAA26A1A6372AAF2D651E65868042C969DB7340AE8DC",
+      "reason": "External prebuilt dependency; restore from pinned upstream or rebuild native pinyin, retain notices."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/lib/arm64-v8a/libonnxruntime.so",
+      "bytes": 15988232,
+      "sha256": "C7C0E6B0F9C364A4DF4BFC9A3A3576B691899E96F4D9BEB60F3B3A7CE4BF572C",
+      "reason": "External prebuilt dependency; restore from pinned upstream or rebuild native pinyin, retain notices."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/lib/arm64-v8a/libsherpa-onnx-c-api.so",
+      "bytes": 4298560,
+      "sha256": "3CD02E5C2123404231E8A31F775554FF6F03122F55D1792E63672ADCDA66D73D",
+      "reason": "External prebuilt dependency; restore from pinned upstream or rebuild native pinyin, retain notices."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/lib/arm64-v8a/libsherpa-onnx-cxx-api.so",
+      "bytes": 390808,
+      "sha256": "5AAD14D954A8A85C09E606CE4609D49A27B5BA1B69B9C3F3AD9FBBA370A0433A",
+      "reason": "External prebuilt dependency; restore from pinned upstream or rebuild native pinyin, retain notices."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/lib/arm64-v8a/libsherpa-onnx-jni.so",
+      "bytes": 4600232,
+      "sha256": "50F67E90D4D95B03CC11C35FFD09CB097028406DA28682811D9ED2F18B343309",
+      "reason": "External prebuilt dependency; restore from pinned upstream or rebuild native pinyin, retain notices."
+    },
+    {
+      "source_id": "B",
+      "source_relative": "android/lib/arm64-v8a/libvosk.so",
+      "bytes": 10042800,
+      "sha256": "06965EBB4E5EB3A9E4A815755E178D9553392E3FE8D3D368AC46952AD3694173",
+      "reason": "External prebuilt dependency; restore from pinned upstream or rebuild native pinyin, retain notices."
+    },
+    {
+      "source_id": "A",
+      "source_relative": "deploy/README.md",
+      "bytes": 4799,
+      "sha256": "BECBBDB23D4F9978279CF0D98FB7726DF4A1727690E5370046AAA41AF701935E",
+      "reason": "Historical deployment prose replaced with relative-path snapshot instructions."
+    }
+  ]
+}

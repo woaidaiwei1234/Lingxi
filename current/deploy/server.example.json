@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "nodeExecutable": "",
+  "pythonExecutable": "",
+  "basePythonExecutable": "",
+  "modelRoot": "../voice/models",
+  "runtimeRoot": "../server/.runtime",
+  "localPort": 18092
+}

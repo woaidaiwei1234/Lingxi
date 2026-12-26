@@ -1,0 +1,58 @@
+.ui-v062 #open-call{background:#31594b;color:#fffefa;border:0;border-radius:10px;font-size:9px;padding:8px 11px;white-space:nowrap;margin-left:6px}.ui-v062 .lx-chat-title>div{margin-right:auto}
+.ui-v062 .lx-call-page{border:1px solid #e0e8da;border-radius:21px;background:radial-gradient(ellipse at 50% 40%,#e6efdf,#f7f9f0 70%);display:flex;flex-direction:column;overflow:auto;min-height:0;padding:14px 22px}
+.call-top{display:flex;align-items:center;justify-content:space-between;font-size:9px;color:#84977b}.call-top button{border:0;background:transparent;color:#638258;font-size:9px;padding:7px 0}.call-center{text-align:center;margin:auto 0;padding:10px 0}.call-test-tag{font-size:9px;color:#819574;background:#fffefa90;padding:5px 9px;border-radius:8px}.call-orbit{height:71px;width:71px;margin:15px auto 9px;display:grid;place-items:center;border:1px solid #cfddc4;outline:7px solid #e2ebd9;border-radius:50%;background:#f3f7eb;color:#6b895d;font-size:37px}.call-center h1{font-size:22px;margin:9px 0}.call-center #call-timer{font-size:11px;letter-spacing:2px;color:#80966e}.call-center p{font-size:11px;color:#69885a;margin:9px 0 3px}.call-center small{font-size:8px;color:#94a388}.call-actions{display:flex;justify-content:center;align-items:center;margin:8px 0}.call-actions button{display:flex;flex-direction:column;align-items:center;min-width:63px;padding:9px 12px;margin:0 7px;background:#fffefa;border:1px solid #dde6d3;border-radius:14px;font-size:9px;color:#6e865f}.call-actions button span{font-size:19px;margin-bottom:4px}.call-actions .call-primary{background:#31594b;color:#fffefa;border-color:#31594b}.call-actions .call-hangup{background:#ad6655;color:#fffefa;border-color:#ad6655}.call-note{text-align:center;font-size:8px;color:#99a38e;margin:5px 0 0}.lx-call-page[data-state=playing] .call-orbit{background:#d8e6cb;color:#47703b}.lx-call-page[data-state=muted] .call-orbit{color:#ad9477;background:#f1eddf}
+@media(max-height:480px) and (orientation:landscape){.call-center{display:grid;grid-template-columns:auto auto;align-items:center;justify-content:center;column-gap:20px;position:relative;min-height:135px;padding:18px 0 0}.call-test-tag{grid-column:1/3;justify-self:center}.call-orbit{grid-row:2/5;grid-column:1;margin:10px 0}.call-center h1{grid-column:2;margin:6px 0 0;text-align:left;font-size:20px}.call-center #call-timer,.call-center p,.call-center small{grid-column:2;text-align:left}.call-center #call-timer{grid-row:3}.call-center p{grid-row:4;margin:2px 0}.call-center small{grid-column:1/3;text-align:center}.call-actions button{padding:6px 12px}.call-actions button span{font-size:15px;margin-bottom:1px}}
+@media(max-width:540px) and (orientation:portrait){.ui-v062 .lx-call-page{padding:19px 17px}.call-top>span{display:none}.call-center{padding:28px 0}.call-orbit{width:112px;height:112px;margin:30px auto 25px;font-size:56px}.call-center h1{font-size:26px}.call-center p{font-size:13px;margin:20px 0 10px}.call-actions button{min-width:73px;padding:14px 12px;font-size:11px;margin:0 5px}.call-actions button span{font-size:24px;margin-bottom:7px}.call-note{font-size:9px;line-height:1.7;margin:15px 0}.ui-v062 #open-call{font-size:8px;padding:7px 8px}}
+
+.call-orbit{outline:none;box-shadow:0 0 0 7px #e2ebd9}
+
+.call-captions{max-width:620px;margin:7px auto 0;max-height:100px;overflow:auto;text-align:left;grid-column:1/3}.call-center .call-captions p{font-size:10px;line-height:1.5;margin:3px 0;white-space:pre-wrap;overflow-wrap:anywhere}.call-captions:empty{display:none}@media(max-height:480px) and (orientation:landscape){.call-captions{max-height:63px}}@media(orientation:portrait){.call-center .call-captions p{font-size:12px}.call-captions{max-height:160px}}
+/* Reparent the existing canvas; no second renderer or model is mounted. */
+.call-immersive #lingxi-app>header,.call-immersive .lx-nav{visibility:hidden;pointer-events:none}
+.call-immersive #call-page{position:fixed;top:0;right:0;bottom:0;left:0;width:100vw;height:100vh;z-index:200;padding:0;border:0;border-radius:0;display:block;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#e4efdf,#f7f9f1 74%)}
+.call-immersive .call-note,.call-immersive .call-center>h1,.call-immersive .call-orbit,.call-immersive .call-test-tag,.call-immersive #call-stats{display:none!important}
+.call-immersive .call-top{position:absolute;top:12px;left:14px;right:14px;z-index:20;display:flex;align-items:center;justify-content:space-between;pointer-events:none}
+.call-immersive .call-top>span{display:none}
+.call-immersive .call-top button{pointer-events:auto;display:inline-flex;align-items:center;height:34px;padding:0 12px;border:1px solid var(--call-line,#e1d9eb);border-radius:999px;background:rgba(255,255,255,.88);color:var(--call-ink,#30283f);font-size:12px;font-weight:600;box-shadow:0 4px 12px rgba(57,36,78,.08);transition:transform .12s ease,background-color .16s ease}
+.call-immersive .call-top button:active{transform:scale(.96)}
+.call-immersive .call-live-pill{pointer-events:auto;display:inline-flex;align-items:center;height:34px;padding:0 13px;border:1px solid var(--call-line,#e1d9eb);border-radius:999px;background:rgba(255,255,255,.88);color:var(--call-ink,#30283f);font-size:12px;font-weight:500;box-shadow:0 4px 12px rgba(57,36,78,.08);max-width:48vw;overflow:hidden;white-space:nowrap}
+.call-immersive .call-live-dot{width:7px;height:7px;border-radius:50%;background:var(--call-accent,#7856a5);margin-right:7px;flex-shrink:0}
+.call-immersive #call-page[data-state=listening] .call-live-dot,.call-immersive #call-page[data-state=playing] .call-live-dot{background:#276b4a;animation:call-pulse 1.6s ease-in-out infinite}
+.call-immersive #call-page[data-state=processing] .call-live-dot,.call-immersive #call-page[data-state=connecting] .call-live-dot{background:#b07a1a;animation:call-pulse 1s ease-in-out infinite}
+.call-immersive #call-page[data-state=muted] .call-live-dot{background:#8c8399}
+.call-immersive #call-page[data-state=error] .call-live-dot{background:#a8324a}
+.call-immersive #call-status{position:static;width:auto;height:auto;overflow:hidden;text-overflow:ellipsis;clip:auto;margin:0;font-size:12px;color:var(--call-ink,#30283f)}
+.call-immersive #call-timer{display:inline-block;margin-left:8px;padding-left:8px;border-left:1px solid var(--call-line,#e1d9eb);font-size:11.5px;font-weight:600;letter-spacing:.6px;font-variant-numeric:tabular-nums;color:var(--call-accent,#7856a5)}
+.call-immersive #call-timer[hidden]{display:none!important}
+@keyframes call-pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
+.call-model-slot{position:absolute;left:26%;width:48%;top:3%;height:80%}
+.call-model-slot #character{position:relative!important;top:auto!important;right:auto!important;bottom:auto!important;left:auto!important;width:100%!important;height:100%!important;min-height:0!important;margin:0!important;border:0!important;border-radius:0!important;background:transparent!important;overflow:visible!important}
+.call-model-slot #model-status,.call-model-slot .model-badge{display:none!important}.call-model-slot canvas{width:100%!important;height:100%!important}
+.call-immersive .call-center{display:block;position:absolute;left:75%;right:3%;top:18%;height:57%;padding:0;margin:0;min-height:0;pointer-events:none}
+.call-immersive .call-captions{position:relative;max-height:100%;height:100%;overflow:auto;margin:0;padding:8px 5px;pointer-events:auto;scroll-behavior:smooth;mask-image:linear-gradient(transparent,#000 5%,#000 95%,transparent)}
+.call-immersive .call-captions p{font-size:12px;line-height:1.65;margin:10px 0;padding:9px 11px;border-radius:13px;animation:call-text-in .2s ease-out;overflow-wrap:anywhere}
+.call-immersive .call-you{color:#71816e;background:#ffffff70}.call-immersive .call-ai{color:#345d49;background:#dfebd5b0}
+.call-immersive .call-captions p:empty{display:none}
+.call-immersive .call-actions{position:absolute;left:0;right:0;bottom:5%;margin:0;gap:0}.call-immersive .call-actions button{min-width:75px;min-height:50px;margin:0 5px;font-size:11px;border-radius:18px;padding:10px 16px}.call-immersive .call-actions button span{font-size:20px}
+@keyframes call-text-in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media(orientation:portrait){.call-model-slot{left:6%;width:88%;top:2%;height:61%}.call-immersive .call-center{left:8%;right:8%;top:64%;height:19%}.call-immersive .call-captions p{font-size:13px}.call-immersive .call-actions{bottom:5%}.call-immersive .call-actions button{min-height:60px}}
+@media(prefers-reduced-motion:reduce){.call-immersive .call-captions p{animation:none}.call-immersive .call-captions{scroll-behavior:auto}}
+/* Previous chat is shared only when the visible per-call choice permits it. */
+.call-immersive #call-context{
+  display:block;width:100%;padding:10px 12px;margin:7px 0 0;border:1px solid #ded6ed;
+  background:rgba(255,255,255,.85);border-radius:16px;text-align:left;
+  color:#443356;font-size:13px;line-height:1.5;cursor:pointer;pointer-events:auto;
+}
+.call-immersive #call-context[hidden]{display:none!important}
+#call-context .context-line{display:flex;align-items:center;justify-content:space-between;font-weight:600}
+#call-context .context-switch{width:30px;height:18px;border-radius:10px;position:relative;background:#aaa1b7}
+#call-context .context-switch::before{content:"";width:14px;height:14px;position:absolute;left:2px;top:2px;background:white;border-radius:50%}
+#call-context[aria-pressed=true] .context-switch{background:#7856a6}
+#call-context[aria-pressed=true] .context-switch::before{left:14px}
+#call-context #context-detail{display:block;text-align:left;margin-top:4px;font-size:11px;color:#60536e;line-height:1.5}
+.call-immersive #call-context[aria-pressed=true]{border-color:#ad91d0;background:#faf6ff}
+.call-immersive #call-context:focus-visible{outline:2px solid #7856a6;outline-offset:-3px}
+@media(max-height:360px){
+ .call-immersive #call-context{padding:7px 9px;margin:5px 0 0}
+ .call-immersive #mobile-call-hint{margin:2px 0;padding:6px 9px;font-size:11px;line-height:1.5}
+}

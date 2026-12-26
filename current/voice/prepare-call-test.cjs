@@ -1,0 +1,3 @@
+'use strict';
+const {Voice}=require('../server/voice.cjs'),fs=require('node:fs'),path=require('node:path');
+(async()=>{const voice=new Voice();try{await voice.started;const cases=[['call-question-test.pcm','你好，请告诉我，七加八等于多少？'],['call-followup-test.pcm','刚才的答案，再乘以二，是多少？']];for(const [name,text]of cases){const audio=await voice.synthesize(text,9);const pcm=Buffer.from(audio.pcm,'base64');fs.writeFileSync(path.join(__dirname,'../outputs',name),pcm);const recognition=await voice.transcribe(pcm);console.log(JSON.stringify({file:name,audioMs:audio.audio_ms,ttsMs:audio.elapsed_ms,recognized:recognition.text,asrMs:recognition.elapsed_ms}));}}finally{voice.close();}})().catch(()=>{console.error('Could not prepare generated question fixtures.');process.exitCode=1;});

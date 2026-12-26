@@ -1,0 +1,111 @@
+.lx-ha-connection h2,
+.lx-ha-card h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.lx-ha-toolbar,
+.lx-ha-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.lx-ha-toolbar small,
+.lx-ha-form p {
+  color: var(--ink-muted);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.lx-ha-toolbar > div {
+  min-width: 0;
+}
+
+.lx-ha-toolbar button {
+  flex: 0 0 auto;
+  margin-left: 12px;
+}
+
+.lx-ha-form {
+  margin-top: 12px;
+}
+
+.lx-ha-form label {
+  display: block;
+  margin: 8px 0;
+  font-size: 13px;
+  color: var(--ink);
+}
+
+.lx-ha-form input {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 4px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--ink);
+  background: var(--bg-base);
+}
+
+.lx-ha-actions button[type="submit"] {
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--ink);
+  background: var(--accent-soft);
+}
+
+.lx-ha-card h3 {
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+
+.lx-ha-card .lx-device-bottom {
+  font-size: 13px;
+}
+
+.lx-ha-legacy summary {
+  padding: 8px 0;
+  color: var(--ink-sub);
+  cursor: pointer;
+  font-size: 13px;
+}
+
+#iot-page .lx-inline-result:empty {
+  display: none;
+}
+
+#iot-page .lx-inline-result {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  margin: 0 0 10px;
+  padding: 10px 14px;
+  border: 1px dashed var(--line-strong);
+  border-radius: 14px;
+  font-size: 12px;
+  color: var(--ink-sub);
+  background: var(--bg-surface);
+}
+
+#iot-page button:disabled {
+  opacity: .55;
+  cursor: default;
+}
+#iot-page .lx-ha-connection {
+  display: block;
+  padding: 10px 14px;
+}
+
+#iot-page .lx-device-grid {
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+}
+
+#iot-page .lx-ha-legacy {
+  margin-top: 8px;
+}
+

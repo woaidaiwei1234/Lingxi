@@ -1,0 +1,838 @@
+/* Lingxi v1.0.17 Interaction Engine styles
+ * Strictly compatible with Android WebView 83:
+ * - NO CSS inset shorthand (use top/right/bottom/left + width/height)
+ * - NO flex gap (use sibling margin)
+ * - NO dynamic viewport units
+ * Matches v1.0.15 light lavender theme by default, with automatic dark glass on photo wallpapers. */
+
+/* Dynamic side-floating comic reaction bubbles spawned near the character (never covering center face) */
+.lx-clean .lx-pop-bubble {
+  position: absolute;
+  max-width: 146px;
+  padding: 7px 11px;
+  border-radius: 14px;
+  border: 1px solid var(--line-strong, #d7c8e7);
+  background: rgba(255, 255, 255, 0.94);
+  color: var(--ink, #30283f);
+  font-size: 11.5px;
+  font-weight: 500;
+  line-height: 1.38;
+  text-align: left;
+  box-shadow: 0 8px 20px rgba(57, 36, 78, 0.14);
+  pointer-events: none;
+  z-index: 23;
+  animation: lxBubblePopIn 0.28s cubic-bezier(0.34, 1.56, 0.64, 1) forwards, lxBubbleDrift 3.1s ease-out forwards;
+}
+
+body.lx-clean.lx-desk-mode .lx-pop-bubble {
+  max-width: 205px;
+  font-size: 12px;
+  padding: 8px 13px;
+}
+
+.lx-clean .lx-pop-bubble.side-left {
+  border-bottom-right-radius: 4px;
+}
+
+.lx-clean .lx-pop-bubble.side-right {
+  border-bottom-left-radius: 4px;
+}
+
+.lx-clean .lx-pop-bubble.side-left::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -5px;
+  width: 8px;
+  height: 8px;
+  margin-top: -4px;
+  background: rgba(255, 255, 255, 0.94);
+  border-top: 1px solid var(--line-strong, #d7c8e7);
+  border-right: 1px solid var(--line-strong, #d7c8e7);
+  transform: rotate(45deg);
+}
+
+.lx-clean .lx-pop-bubble.side-right::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: -5px;
+  width: 8px;
+  height: 8px;
+  margin-top: -4px;
+  background: rgba(255, 255, 255, 0.94);
+  border-left: 1px solid var(--line-strong, #d7c8e7);
+  border-bottom: 1px solid var(--line-strong, #d7c8e7);
+  transform: rotate(45deg);
+}
+
+.lx-clean .lx-pop-bubble.is-fading {
+  opacity: 0 !important;
+  transition: opacity 0.32s ease, transform 0.32s ease;
+}
+
+@keyframes lxBubblePopIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.62) translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes lxBubbleDrift {
+  0% {
+    margin-top: 0;
+  }
+  100% {
+    margin-top: -16px;
+  }
+}
+
+/* Floating touch particles */
+.lx-clean .lx-touch-particle {
+  position: absolute;
+  pointer-events: none;
+  font-size: 18px;
+  line-height: 1;
+  color: var(--accent, #7856a5);
+  text-shadow: 0 2px 8px rgba(120, 86, 165, 0.35);
+  z-index: 24;
+  animation: lxFloatPop 0.9s ease-out forwards;
+}
+
+@keyframes lxFloatPop {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.5);
+  }
+  20% {
+    opacity: 1;
+    transform: translate(-50%, -70%) scale(1.14);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -180%) scale(0.92);
+  }
+}
+
+/* Compact top-left pill bar in normal companion chat mode */
+.lx-clean .lx-stage-pill-bar {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  display: flex;
+  align-items: center;
+  z-index: 21;
+}
+
+.lx-clean .lx-stage-pill {
+  display: inline-flex;
+  align-items: center;
+  height: 30px;
+  padding: 0 11px;
+  border-radius: 999px;
+  border: 1px solid var(--line, #e1d9eb);
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--ink, #30283f);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  box-shadow: 0 3px 10px rgba(57, 36, 78, 0.08);
+  transition: transform 0.12s ease, background-color 0.16s ease, border-color 0.16s ease;
+}
+
+.lx-clean .lx-stage-pill svg {
+  width: 13px;
+  height: 13px;
+  margin-right: 5px;
+  flex-shrink: 0;
+  color: var(--accent, #7856a5);
+}
+
+.lx-clean .lx-stage-pill + .lx-stage-pill {
+  margin-left: 6px;
+}
+
+.lx-clean .lx-stage-pill:active {
+  background: var(--accent-fill, #e8dbf6);
+  border-color: var(--accent, #7856a5);
+  transform: scale(0.96);
+}
+
+.lx-clean .lx-stage-pill .lx-pill-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent, #7856a5);
+  margin-right: 6px;
+  flex-shrink: 0;
+}
+
+.lx-clean .lx-stage-pill.is-focusing {
+  border-color: var(--ok, #276b4a);
+  color: var(--ok, #276b4a);
+}
+
+.lx-clean .lx-stage-pill.is-focusing .lx-pill-dot {
+  background: var(--ok, #276b4a);
+}
+
+body.lx-clean.call-immersive .lx-stage-pill-bar,
+body.lx-clean.lx-ime-open .lx-stage-pill-bar,
+body.lx-clean.lx-desk-mode .lx-stage-pill-bar {
+  display: none !important;
+}
+
+/* =========================================================
+ * Ambient Desk Mode (Full-screen Desk Companion + Pomodoro)
+ * ========================================================= */
+body.lx-clean.lx-desk-mode main#companion-page {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+
+body.lx-clean.lx-desk-mode main#companion-page > .workspace {
+  display: none !important;
+}
+
+body.lx-clean.lx-desk-mode .stage-toolbar {
+  display: none !important;
+}
+
+.lx-clean .lx-desk-hud {
+  display: none;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 20;
+  box-sizing: border-box;
+}
+
+body.lx-clean.lx-desk-mode .lx-desk-hud {
+  display: block;
+  animation: lxDeskFadeIn 0.2s ease-out;
+}
+
+@keyframes lxDeskFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+body.lx-clean.call-immersive .lx-desk-hud {
+  display: none !important;
+}
+
+/* Top-left ambient clock card */
+.lx-clean .lx-desk-clock-card {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  pointer-events: auto;
+  padding: 10px 14px;
+  border-radius: 16px;
+  border: 1px solid var(--line, #e1d9eb);
+  background: rgba(255, 255, 255, 0.86);
+  box-shadow: 0 6px 18px rgba(57, 36, 78, 0.08);
+}
+
+.lx-clean .lx-desk-time {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: 1px;
+  color: var(--ink, #30283f);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.lx-clean .lx-desk-date {
+  margin-top: 4px;
+  font-size: 11px;
+  color: var(--ink-sub, #534a64);
+  white-space: nowrap;
+}
+
+.lx-clean .lx-desk-presence {
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--accent, #7856a5);
+  white-space: nowrap;
+}
+
+.lx-clean .lx-desk-presence-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--ok, #276b4a);
+  margin-right: 5px;
+  flex-shrink: 0;
+}
+
+.lx-clean .lx-desk-presence.is-drowsy .lx-desk-presence-dot {
+  background: var(--warn, #775114);
+}
+
+/* Bottom-left Pomodoro Focus card */
+.lx-clean .lx-focus-card {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  width: auto;
+  min-width: 224px;
+  max-width: 274px;
+  pointer-events: auto;
+  padding: 10px 12px;
+  border-radius: 16px;
+  border: 1px solid var(--line, #e1d9eb);
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 6px 18px rgba(57, 36, 78, 0.08);
+  box-sizing: border-box;
+}
+
+.lx-clean .lx-focus-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.lx-clean .lx-focus-title {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-sub, #534a64);
+}
+
+.lx-clean .lx-focus-timer {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ink, #30283f);
+  font-variant-numeric: tabular-nums;
+}
+
+.lx-clean .lx-focus-bar {
+  width: 100%;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--accent-soft, #eee5f8);
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.lx-clean .lx-focus-bar-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent, #7856a5), var(--ok, #276b4a));
+  transition: width 0.5s linear;
+}
+
+.lx-clean .lx-focus-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+
+.lx-clean .lx-focus-btn {
+  height: 27px;
+  padding: 0 7px;
+  border-radius: 8px;
+  border: 1px solid var(--line, #e1d9eb);
+  background: var(--bg-elevated, #f1edf7);
+  color: var(--ink, #30283f);
+  font-size: 11px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  flex-shrink: 0;
+  transition: transform 0.12s ease, background-color 0.16s ease, border-color 0.16s ease;
+}
+
+.lx-clean .lx-focus-btn:active {
+  transform: scale(0.95);
+}
+
+.lx-clean .lx-focus-btn + .lx-focus-btn {
+  margin-left: 4px;
+}
+
+.lx-clean .lx-focus-btn.is-primary {
+  background: var(--accent, #7856a5);
+  border-color: var(--accent, #7856a5);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.lx-clean .lx-focus-btn.is-active {
+  background: var(--accent-fill, #e8dbf6);
+  border-color: var(--accent, #7856a5);
+  color: var(--accent-strong, #64458e);
+  font-weight: 600;
+}
+
+/* Bottom-right desk quick actions */
+.lx-clean .lx-desk-actions {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  display: flex;
+  align-items: center;
+  pointer-events: auto;
+}
+
+.lx-clean .lx-desk-action {
+  display: inline-flex;
+  align-items: center;
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 12px;
+  border: 1px solid var(--line, #e1d9eb);
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--ink, #30283f);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+  box-shadow: 0 4px 12px rgba(57, 36, 78, 0.1);
+  transition: transform 0.12s ease, background-color 0.16s ease, border-color 0.16s ease;
+}
+
+.lx-clean .lx-desk-action:active {
+  transform: scale(0.96);
+}
+
+.lx-clean .lx-desk-action svg {
+  width: 14px;
+  height: 14px;
+  margin-right: 5px;
+  flex-shrink: 0;
+}
+
+.lx-clean .lx-desk-action + .lx-desk-action {
+  margin-left: 6px;
+}
+
+.lx-clean .lx-desk-action.is-accent {
+  background: var(--accent, #7856a5);
+  border-color: var(--accent, #7856a5);
+  color: #ffffff;
+}
+
+.lx-clean .lx-desk-action.is-on {
+  background: var(--accent-fill, #e8dbf6);
+  border-color: var(--accent, #7856a5);
+  color: var(--accent-strong, #64458e);
+}
+
+/* Subtle top-right hint in desk mode so bottom center stays clean */
+.lx-clean .lx-desk-tip {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  font-size: 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--line, #e1d9eb);
+  background: rgba(255, 255, 255, 0.78);
+  color: var(--ink-muted, #6c617c);
+  white-space: nowrap;
+}
+
+/* Auto dark glass styling when user applies a custom photo wallpaper */
+body.lx-clean.lx-photo-background .lx-stage-pill,
+body.lx-clean.lx-photo-background .lx-desk-clock-card,
+body.lx-clean.lx-photo-background .lx-focus-card,
+body.lx-clean.lx-photo-background .lx-desk-action,
+body.lx-clean.lx-photo-background .lx-desk-tip,
+body.lx-clean.lx-photo-background .lx-pop-bubble {
+  background: rgba(22, 21, 32, 0.8);
+  border-color: rgba(255, 255, 255, 0.18);
+  color: #f5f0eb;
+}
+
+body.lx-clean.lx-photo-background .lx-pop-bubble::after {
+  background: rgba(22, 21, 32, 0.8);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+body.lx-clean.lx-photo-background .lx-desk-time,
+body.lx-clean.lx-photo-background .lx-focus-timer {
+  color: #f5f0eb;
+}
+
+body.lx-clean.lx-photo-background .lx-desk-date,
+body.lx-clean.lx-photo-background .lx-focus-title {
+  color: #d2cbe0;
+}
+
+body.lx-clean.lx-photo-background .lx-focus-btn {
+  background: rgba(42, 40, 56, 0.85);
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #f0ebf8;
+}
+
+body.lx-clean.lx-photo-background .lx-focus-btn.is-primary,
+body.lx-clean.lx-photo-background .lx-desk-action.is-accent {
+  background: #b99df2;
+  border-color: #b99df2;
+  color: #16141f;
+}
+
+/* Vision hot-swappable model pack selector inside #lx-vision-dialog (WebView 83 safe) */
+.lx-clean .lx-vis-pack-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.lx-clean .lx-vis-pack-row select {
+  flex: 1;
+  min-width: 0;
+  height: 30px;
+  padding: 0 8px;
+  border-radius: 9px;
+  border: 1px solid var(--line, #e1d9eb);
+  background: var(--bg-elevated, #f1edf7);
+  color: var(--ink, #30283f);
+  font-size: 11px;
+}
+
+.lx-clean .lx-vis-pack-row button {
+  flex: none;
+  height: 30px;
+  min-height: 30px;
+  padding: 0 10px;
+  margin-left: 6px;
+  border-radius: 9px;
+  font-size: 11px;
+}
+
+/* =========================================================
+ * Round 3 Layout Polish (WebView 83 safe, 786x393 landscape)
+ * ========================================================= */
+
+/* P2-1: When system IME opens on landscape 786x393, reclaim stage/nav/header so #messages stays clearly readable */
+body.lx-clean.lx-ime-open #lingxi-app {
+  height: var(--lx-ime-h, 100%) !important;
+  max-height: var(--lx-ime-h, 100%) !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  grid-template-rows: minmax(0, 1fr) !important;
+  padding: 4px 8px !important;
+  box-sizing: border-box !important;
+}
+
+body.lx-clean.lx-ime-open .lx-nav,
+body.lx-clean.lx-ime-open header {
+  display: none !important;
+}
+
+body.lx-clean.lx-ime-open .lx-page {
+  grid-column: 1 / -1 !important;
+  grid-row: 1 / -1 !important;
+}
+
+body.lx-clean.lx-ime-open main#companion-page {
+  grid-template-columns: minmax(0, 1fr) !important;
+  height: 100% !important;
+  min-height: 0 !important;
+}
+
+body.lx-clean.lx-ime-open main#companion-page > .companion {
+  display: none !important;
+}
+
+body.lx-clean.lx-ime-open main#companion-page > .workspace {
+  grid-column: 1 / -1 !important;
+  width: 100% !important;
+  max-width: none !important;
+  padding: 4px 10px 4px !important;
+  border-radius: 12px !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  overflow: hidden !important;
+}
+
+body.lx-clean.lx-ime-open .lx-chat-title,
+body.lx-clean.lx-ime-open .lx-empty-starters,
+body.lx-clean.lx-ime-open .lx-session-hint,
+body.lx-clean.lx-ime-open .voice-player-box,
+body.lx-clean.lx-ime-open .mic-status {
+  display: none !important;
+}
+
+body.lx-clean.lx-ime-open #chat-panel {
+  height: 100% !important;
+  min-height: 0 !important;
+}
+
+body.lx-clean.lx-ime-open #messages {
+  flex: 1 1 auto !important;
+  min-height: 48px !important;
+  padding: 2px 2px 4px !important;
+}
+
+body.lx-clean.lx-ime-open #chat-form {
+  margin-top: 3px !important;
+  padding: 2px 6px !important;
+  min-height: 34px !important;
+}
+
+body.lx-clean.lx-ime-open #message {
+  min-height: 22px !important;
+  max-height: 42px !important;
+  padding: 3px 4px !important;
+  font-size: 12px !important;
+  line-height: 1.35 !important;
+}
+
+/* P2-2: Change Login Password dialog — compact 2-column grid + sticky footer so primary CTA is never clipped on 786x393 */
+.lx-clean dialog#lx-pwd-dialog {
+  width: min(500px, calc(100vw - 28px));
+  max-height: calc(100vh - 20px);
+  padding: 12px 16px 12px;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+.lx-clean dialog#lx-pwd-dialog .dialog-top {
+  margin-bottom: 8px;
+}
+
+.lx-clean .lx-pwd-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-gap: 8px 10px;
+}
+
+.lx-clean .lx-pwd-field {
+  min-width: 0;
+}
+
+.lx-clean .lx-pwd-field.lx-pwd-full {
+  grid-column: 1 / -1;
+}
+
+.lx-clean .lx-pwd-field label {
+  display: block;
+  margin: 0 0 4px !important;
+  font-size: 11px;
+  line-height: 1.3;
+  color: var(--ink-sub, #534a64);
+}
+
+.lx-clean .lx-pwd-field input {
+  width: 100%;
+  height: 34px;
+  padding: 6px 10px !important;
+  margin: 0 !important;
+  box-sizing: border-box;
+  font-size: 12px;
+}
+
+.lx-clean .lx-pwd-footer {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line, #e1d9eb);
+  background: var(--bg-surface, #ffffff);
+}
+
+.lx-clean .lx-pwd-footer .lx-form-err {
+  flex: 1;
+  margin: 0 10px 0 0;
+  font-size: 11px;
+  line-height: 1.3;
+}
+
+.lx-clean .lx-pwd-footer button[type="submit"] {
+  flex: none;
+  min-height: 34px;
+  padding: 6px 16px;
+  white-space: nowrap;
+}
+
+/* P3: Replace oversized native 60x60 checkboxes in Voice / Connection / Memory dialogs with sleek theme-aware switches */
+.lx-clean dialog .online-voice-label,
+.lx-clean dialog label[style*="align-items:center"],
+.lx-clean #memory-form .voice-label {
+  display: flex !important;
+  align-items: center !important;
+  font-size: 11.5px;
+  line-height: 1.4;
+  color: var(--ink, #30283f);
+  cursor: pointer;
+}
+
+.lx-clean dialog input[type="checkbox"],
+.lx-clean .online-voice-label input[type="checkbox"],
+.lx-clean .voice-label input[type="checkbox"] {
+  -webkit-appearance: none !important;
+  appearance: none !important;
+  position: relative !important;
+  flex: none !important;
+  width: 34px !important;
+  min-width: 34px !important;
+  max-width: 34px !important;
+  height: 20px !important;
+  min-height: 20px !important;
+  max-height: 20px !important;
+  margin: 0 8px 0 0 !important;
+  padding: 0 !important;
+  border-radius: 999px !important;
+  border: 1px solid var(--line-strong, #d0c3e0) !important;
+  background: var(--bg-elevated, #ece6f5) !important;
+  cursor: pointer;
+  vertical-align: middle;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.lx-clean dialog input[type="checkbox"]::after,
+.lx-clean .online-voice-label input[type="checkbox"]::after,
+.lx-clean .voice-label input[type="checkbox"]::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(48, 40, 63, 0.25);
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.lx-clean dialog input[type="checkbox"]:checked,
+.lx-clean .online-voice-label input[type="checkbox"]:checked,
+.lx-clean .voice-label input[type="checkbox"]:checked {
+  background: var(--accent, #7856a5) !important;
+  border-color: var(--accent, #7856a5) !important;
+}
+
+.lx-clean dialog input[type="checkbox"]:checked::after,
+.lx-clean .online-voice-label input[type="checkbox"]:checked::after,
+.lx-clean .voice-label input[type="checkbox"]:checked::after {
+  transform: translateX(14px);
+}
+
+/* P3: Keep #voice-player-box cleanly contained inside the companion chat card */
+.lx-clean main#companion-page > .workspace {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.lx-clean #chat-panel {
+  overflow: hidden;
+}
+
+.lx-clean .voice-player-box {
+  margin: 4px 0 0 !important;
+  padding: 0 !important;
+  flex: none !important;
+}
+
+.lx-clean .voice-player-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: nowrap;
+}
+
+.lx-clean .voice-player-actions button {
+  min-height: 22px;
+  padding: 2px 9px !important;
+  margin-right: 0 !important;
+  font-size: 10.5px;
+  line-height: 1.3;
+}
+
+.lx-clean .voice-player-actions button + button {
+  margin-left: 6px !important;
+}
+
+/* Subtle privacy-aware fresh-session hint when saved memory/facts are loaded */
+.lx-clean .lx-session-hint {
+  align-self: flex-start;
+  margin: 6px 0 0 2px;
+  font-size: 10.5px;
+  line-height: 1.4;
+  color: var(--ink-muted, #6c617c);
+}
+
+
+/* Shared activities live inside the character area, independent of chat. */
+.lx-clean .lx-duel[hidden],.lx-clean .lx-wisp[hidden],
+body.call-immersive .lx-duel,body.call-immersive .lx-wisp,
+body.lx-ime-open .lx-duel,body.lx-ime-open .lx-wisp,
+body.login-pending .lx-wisp,body.login-pending .lx-duel {display:none!important}
+.lx-clean .lx-duel {
+  position:absolute;left:50%;bottom:12px;transform:translateX(-50%);z-index:31;
+  box-sizing:border-box;width:calc(100% - 24px);max-width:350px;padding:5px 10px 10px;
+  border:1px solid #ded4ee;border-radius:20px;color:#363044;background:rgba(255,255,255,.97);
+  box-shadow:0 6px 26px rgba(41,24,68,.16);animation:lxDeal .19s ease-out;
+}
+@keyframes lxDeal{from{opacity:0;transform:translate(-50%,9px)}to{opacity:1;transform:translate(-50%,0)}}
+.lx-clean .lx-duel-top,.lx-clean .lx-hands {display:flex;align-items:center}
+.lx-clean .lx-duel-top {justify-content:space-between;height:35px;line-height:1.2}
+.lx-clean #lx-tally {font-size:13px;color:#513a77;white-space:nowrap;font-variant-numeric:tabular-nums}
+.lx-clean #lx-round {font-size:12px;color:#605569;text-align:center;flex:1;min-width:0}
+.lx-clean .lx-duel button {padding:0;box-sizing:border-box;background:#f3effa;
+  font-weight:600;color:#513a77;touch-action:manipulation;border:1px solid #e5dbf2;
+  box-shadow:none;min-width:0;font-size:13px;border-radius:13px;cursor:pointer}
+.lx-clean .lx-duel #lx-leave {background:transparent;border:0;min-height:32px;height:32px;width:32px;font-size:21px;font-weight:400;color:#695b79}
+.lx-clean .lx-hands button {height:44px;flex:1;display:flex;align-items:center;justify-content:center}
+.lx-clean .lx-hands button+button{margin-left:6px}
+.lx-clean .lx-hands button span{font-size:20px;margin-right:5px}
+.lx-clean .lx-hands button:active,.lx-clean .lx-hands button.chosen {background:#6d5199;color:white;opacity:1}
+.lx-clean .lx-playing .stage-toolbar,.lx-clean .lx-playing .lx-desk-actions,
+.lx-clean .lx-playing .lx-focus-card,.lx-clean .lx-playing .lx-desk-tip {visibility:hidden}
+.lx-clean .lx-playing #lx-play {background:#654889;color:white}
+.lx-clean #lx-play:disabled,.lx-clean #lx-play-desk:disabled{opacity:.55}
+.lx-clean button.lx-wisp {
+  position:absolute;z-index:24;right:9%;bottom:27%;display:flex;justify-content:center;align-items:center;
+  height:46px;width:46px;min-width:0;min-height:0;border-radius:50%;padding:0;touch-action:manipulation;
+  background:radial-gradient(circle at 35% 28%,white,#ffefba 54%,#fdce82);color:#995200;
+  box-shadow:0 4px 18px #ecb05e52,inset 0 0 8px white;font-size:26px;border:1px solid #fff7dc;
+  animation:lxWisp 9.5s ease-in-out both;
+}
+.lx-clean button.lx-wisp.is-bubble {
+  border-color:#fff;background:radial-gradient(circle at 30% 23%,white 0,white 7%,transparent 10%),
+  radial-gradient(circle at 49% 50%,#ffffff30 22%,#a2f2ff91 57%,#c1baffc9 68%,#ffc0e7 76%);
+  box-shadow:inset 2px 3px 5px #ffffffb0,0 4px 12px #4b4aa538;
+}
+@keyframes lxWisp{
+  0%{opacity:0;transform:scale(.25)}
+  12%{opacity:1;transform:translate(-12px,-16px) scale(1)}
+  50%{transform:translate(5px,-50px)}
+  87%{opacity:1;transform:translate(-14px,-85px)}
+  100%{opacity:0;transform:translate(-8px,-99px) scale(.65)}
+}
+.lx-clean .lx-napping:after{content:"z Z";position:absolute;top:21%;right:13%;font-weight:700;font-size:19px;
+  color:#76539c;pointer-events:none;text-shadow:0 1px 3px white;animation:lxNap 3s ease-in-out infinite;z-index:15}
+@keyframes lxNap{0%{opacity:0;transform:translateY(6px)}45%{opacity:1}100%{opacity:0;transform:translateY(-17px)}}
+@media(max-width:745px){
+  .lx-clean .lx-desk-action{padding:0 7px;font-size:11px}
+  .lx-clean .lx-stage-pill{padding:0 7px}
+  .lx-clean .lx-duel #lx-round{font-size:11px}
+  .lx-clean .lx-duel #lx-tally{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){.lx-clean button.lx-wisp,.lx-clean .lx-duel,.lx-clean .lx-napping:after{animation:none}}

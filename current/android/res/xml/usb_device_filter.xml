@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- CanMV K230 / K230D native USB CDC-ACM (VID 0x1209, PID 0xABD1) -->
+    <usb-device vendor-id="4617" product-id="43985" />
+    <!-- Any CanMV / pid.codes USB CDC device (VID 0x1209) -->
+    <usb-device vendor-id="4617" />
+    <!-- Standard USB CDC-ACM Communications / Data class (side Type-C OTG & CH342 CDC) -->
+    <usb-device class="2" />
+    <!-- WCH CH340 / CH341 / CH342 / CH9102 (K230D BOX back Type-C dual-UART, VID 0x1A86) -->
+    <usb-device vendor-id="6790" />
+    <!-- Silicon Labs CP210x (VID 0x10C4) & FTDI (VID 0x0403) external USB-TTL adapters -->
+    <usb-device vendor-id="4292" />
+    <usb-device vendor-id="1027" />
+</resources>

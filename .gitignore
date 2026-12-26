@@ -1,0 +1,65 @@
+﻿# Build / packages
+build/
+**/build/
+*.apk
+*.apk.idsig
+*.aab
+
+# Models & backups (too large / sensitive)
+*.gguf
+**/backup/
+**/kokoro-model.zip
+llama-bench
+llama-bench-v0.1.1
+
+# Node / IDE
+node_modules/
+.gradle/
+local.properties
+*.iml
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs & secrets
+*.log
+.env
+.env.*
+**/lingxi-credentials*
+**/*secret*
+**/*credentials*.json
+
+# OS
+desktop.ini
+
+# Current snapshot runtime and externally restored assets (never user state).
+current/server/.runtime/
+current/voice/.venv/
+current/voice/deps/
+current/voice/models/
+current/deploy/server.local.json
+current/cache/
+current/temp/
+current/build*/
+current/outputs*/
+current/android/deps/
+current/android/lib/
+current/android/assets/private/*.zip
+current/android/assets/private/*.onnx
+current/android/assets/private/*.pcm
+current/android/assets/www/hand/*.task
+current/android/assets/www/hand/wasm/
+current/android/assets/www/hand/vision_bundle.mjs
+current/android/assets/www/audio/
+current/android/assets/www/vendor/live2dcubismcore.min.js
+current/android/assets/www/models/Oliya/dragon-working*
+__pycache__/
+*.pyc
+*.keystore
+*.jks
+*.pfx
+*.p12
+*.dpapi
+**/signing/
+*.pem

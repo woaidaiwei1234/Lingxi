@@ -1,0 +1,120 @@
+[hidden]{display:none!important}
+html,body{height:100%;margin:0}
+body{overflow:hidden;background:#f2f6f5}
+header{height:46px;width:100%;max-width:none;margin:0;padding:7px 18px;gap:10px}
+.brand{font-size:27px;gap:7px}.brand span{font-size:18px}.brand small{display:none}
+.header-actions{gap:8px}.header-actions .status{font-size:10px}.header-actions .outline{font-size:11px;padding:6px 10px}
+.visitor-badge{font-size:10px;max-width:80px}.visitor-switch{font-size:10px;padding:6px 9px}
+#lingxi-app{height:100%;display:flex;flex-direction:column}
+main{display:grid;grid-template-columns:41% minmax(0,59%);gap:12px;min-height:0;height:calc(100% - 46px);margin:0;padding:3px 14px 10px;width:100%;max-width:none}
+.companion{position:relative;display:flex;flex-direction:column;min-height:0;padding:0 5px;overflow:hidden}
+.companion>.eyebrow,.companion h1,.companion>.intro,.prototype,.preview-controls{display:none}
+.model-picker{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 6px;max-width:none;margin:0;flex:none;position:relative;z-index:3}
+.model-picker>label,#avatar-model-note{display:none}
+.model-picker select{grid-row:1;grid-column:1;min-width:0;border-radius:10px;padding:6px 8px;font-size:11px;height:30px}
+.avatar-voice-preview{grid-row:1;grid-column:2;margin:0;padding:5px 9px;font-size:10px}
+.character-profile{grid-row:2;grid-column:1/3;margin:0;font-size:9px;min-height:16px}
+.character-profile summary{padding:1px 0;line-height:1.5}
+.character-profile[open]{position:absolute;left:0;right:0;top:32px;max-height:210px;overflow:auto;padding:10px 12px;border:1px solid #cddfd3;border-radius:12px;background:#fbfdf8;box-shadow:0 8px 20px #426c6022}
+.character-profile[open] p{font-size:11px;margin:5px 0}.character-profile[open] small{font-size:9px}
+.live-stage{flex:1;min-height:70px;height:auto;width:100%;margin:0;max-width:none;border-radius:16px}
+.model-badge{font-size:8px;padding:3px 7px;bottom:2px}
+.stage-glow{top:5%;right:8%;bottom:5%;left:8%}
+.expression-buttons{flex:none;margin:3px 0;gap:4px;justify-content:center}
+.expression-buttons button{font-size:9px;padding:4px 8px}
+.voice-entry{flex:none;margin:2px 0;gap:7px;min-height:22px}.voice-entry button{padding:4px 9px;font-size:9px}.voice-entry span{font-size:8px}
+.avatar-credit{font-size:7px;line-height:1.3;margin:3px 0;flex:none}
+.character-caption{font-size:9px;margin:2px 0 0;min-height:13px;flex:none}
+.workspace{display:flex;flex-direction:column;min-height:0;height:100%;border-radius:18px}
+.tabs{padding:0 13px;gap:20px;flex:none;height:35px;align-items:stretch}
+.tabs button{font-size:11px;padding:8px 2px 9px}
+.workspace section{padding:9px 12px;min-height:0;overflow:auto;flex:1}
+#chat-panel{display:flex;flex-direction:column;overflow:hidden;min-height:0}
+.chat-heading{font-size:9px;flex:none;min-height:19px}.text-button{font-size:10px}
+.messages{flex:1;min-height:35px;height:auto;padding:7px 0;gap:8px;overscroll-behavior:contain}
+.bubble{font-size:12px;line-height:1.6;padding:8px 11px;border-radius:13px}.bubble small{font-size:8px;margin-bottom:2px}
+.suggestions{flex:none;gap:4px;margin:4px 0 6px;flex-wrap:nowrap;overflow:auto;white-space:nowrap}
+.suggestions button{font-size:9px;padding:4px 7px;flex:none}
+#chat-form{flex:none;padding:6px 8px;border-radius:12px}
+#message{font-size:12px;resize:none;min-height:26px;height:28px;max-height:76px;padding:2px}
+.compose-actions{gap:5px}.compose-actions>div{gap:5px}.compose-actions .primary{font-size:11px;padding:6px 14px}
+.voice-label{font-size:9px}#mic{font-size:10px;padding:5px 3px}#mic-cancel{font-size:9px}
+.mic-status{font-size:9px;line-height:1.5;margin:4px 0 0;flex:none}
+.mic-status[data-state=recording]{color:#a54f49}#chat-note,.mic-help,#online-voice-notice{display:none}
+.voice-player-box{margin:2px 0 0;flex:none}.voice-player-actions{margin-top:0;gap:4px}.voice-player-actions button{font-size:8px;padding:3px 7px}
+.meow-translation{font-size:10px;margin-top:5px;padding-top:4px}
+.footnote{font-size:9px;line-height:1.6}.panel-title h2{font-size:17px}.panel-title p{font-size:11px}
+.phone-nav{position:absolute;top:7px;left:50%;transform:translateX(-50%);z-index:4;display:flex;gap:0}.phone-nav button+button{margin-left:3px}
+.phone-nav button{border:0;background:transparent;color:#7e9485;font-size:10px;padding:7px 10px;border-radius:12px}
+.phone-nav button[aria-selected=true]{background:#e4eee5;color:#426c60}
+#phone-character,#phone-chat{display:none}
+.login-pending .phone-nav{display:none}
+dialog{max-height:90vh;overflow:auto;padding:18px;max-width:560px}dialog h2{font-size:20px;margin:10px 0}dialog p{font-size:11px;line-height:1.6}dialog label{font-size:11px;margin:10px 0 5px}dialog input,dialog select{padding:8px!important;font-size:12px}
+.voice-cards{margin:10px 0;grid-template-columns:repeat(3,1fr)}.voice-cards article{padding:8px}.voice-cards strong{font-size:12px}.voice-cards span{font-size:9px;min-height:26px}.voice-cards button{font-size:10px;padding:6px 0}
+#toast{z-index:30;font-size:11px;bottom:16px;padding:10px 16px}
+.welcome-screen{position:fixed;top:0;right:0;bottom:0;left:0;min-height:0;overflow:auto}
+.welcome-top{padding:12px 25px;flex:none}.welcome-brand{font-size:27px;gap:8px}.welcome-brand>span{font-size:18px}.welcome-brand small{font-size:8px;letter-spacing:2px}.welcome-edition{display:none}
+.welcome-layout{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:24px;width:calc(100% - 80px);padding:0 0 12px;min-height:0;flex:1}
+.welcome-scene{height:250px;transform:none;min-width:0}.welcome-cat{top:18px;left:50%;scale:1;animation:none;transform:translateX(-50%) scale(.7);transform-origin:50% 0}
+.welcome-shadow{top:206px;width:140px;height:15px}.welcome-note{top:0;font-size:10px;padding:8px 12px;left:48%;z-index:7}.welcome-orbit{top:45%}.orbit-one{width:205px;height:205px}.orbit-two{width:245px;height:245px}
+.star-one{top:50px;font-size:21px;left:4%}.star-two{top:135px;font-size:25px;right:0}.star-three{top:166px;font-size:13px;left:10%}.welcome-scene-caption{bottom:8px;font-size:9px;letter-spacing:0}
+.welcome-card{max-width:400px}.welcome-kicker{display:none}.welcome-card h1{font-size:24px;line-height:1.4;margin:3px 0 12px;letter-spacing:.5px}.welcome-card h1 br{display:none}.welcome-description{display:none}
+.welcome-card form>label:first-child{font-size:11px;margin-bottom:5px}.welcome-input-wrap #welcome-name{padding:10px 12px;font-size:12px}.welcome-input-wrap>span{font-size:19px;margin-left:12px}
+.welcome-error{font-size:10px;min-height:14px;margin:3px 0}.welcome-remember{font-size:10px;margin-bottom:11px;gap:5px}.welcome-remember input{width:13px;height:13px}.welcome-enter{padding:10px 14px;font-size:12px}
+.welcome-divider{font-size:9px;margin:12px 0 8px}.welcome-privacy{font-size:8px;line-height:1.7}.welcome-footer{display:none}
+@media(max-height:300px){header{height:38px;padding-top:4px;padding-bottom:4px}main{height:calc(100% - 38px);padding-bottom:5px}.character-caption,.avatar-credit,.voice-entry,.character-profile,.suggestions{display:none}.live-stage{min-height:40px}.messages{min-height:20px}.tabs{height:28px}.tabs button{padding:5px 2px}.workspace section{padding:5px 10px}.welcome-top{display:none}.welcome-scene{height:190px;transform:scale(.8)}.welcome-card h1{font-size:19px;margin-bottom:6px}.welcome-privacy,.welcome-divider{display:none}}
+@media(orientation:portrait){body{overflow:auto}#lingxi-app{min-height:100vh;height:auto}main{display:block;height:auto}.companion{height:470px}.workspace{height:500px;margin-top:12px}.phone-nav{left:auto;right:125px;transform:none}.visitor-badge{display:none}.welcome-layout{grid-template-columns:1fr;width:calc(100% - 48px);gap:0}.welcome-scene{height:220px}.welcome-card{margin:auto}.welcome-card h1{font-size:23px}.welcome-screen{overflow:auto}}
+
+/* Appliance stage: the character uses the full left panel, controls float over it. */
+header{height:36px;padding:4px 14px}.brand{font-size:22px}.brand span{font-size:16px}
+main{height:calc(100% - 36px);grid-template-columns:minmax(0,55%) minmax(0,45%);gap:9px;padding:1px 10px 7px}
+.companion{border:1px solid #dbe8df;border-radius:20px;background:radial-gradient(ellipse at 50% 50%,#dfefe7,#f5f9f5);padding:0}
+.live-stage{position:absolute;top:0;right:0;bottom:0;left:0;height:100%;width:100%;min-height:0;margin:0;border-radius:20px}
+.model-picker{position:absolute;left:9px;right:9px;top:8px;z-index:4}
+.model-picker select,.avatar-voice-preview{background:#f9fdf9e8;box-shadow:0 2px 8px #426c6008}
+.character-profile summary{background:#f9fdf9cf;border-radius:10px;width:fit-content;padding:1px 7px}
+.model-badge,.character-caption{display:none}
+.expression-buttons{position:absolute;bottom:43px;left:10px;right:10px;z-index:5;padding:7px 4px;background:#f9fdf9e8;border:1px solid #d8e6dc;border-radius:14px;display:none}
+.stage-expressions-open .expression-buttons{display:flex}
+.expression-buttons button{font-size:10px;padding:5px 9px}
+.voice-entry{position:absolute;bottom:14px;left:9px;z-index:4;margin:0;background:#f7fcf6e8;border-radius:14px;gap:4px}
+.voice-entry button{font-size:10px;padding:6px 9px}.voice-entry span{max-width:85px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:6px}
+.stage-toolbar{position:absolute;right:9px;bottom:14px;z-index:4;display:flex;gap:0}
+.stage-toolbar button{border:1px solid #d1e1d6;background:#f8fcf7ed;color:#426c60;border-radius:13px;padding:6px 9px;font-size:10px;min-width:28px}
+.avatar-credit{position:absolute;bottom:1px;left:7px;right:7px;z-index:3;font-size:6px;line-height:1.1;margin:0;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.voice-feedback{position:absolute;left:12px;right:12px;bottom:80px;z-index:4;background:#f7fcf6ed;border:1px solid #deeadf;border-radius:12px;padding:7px 10px;max-height:65px;overflow:auto;font-size:10px;line-height:1.5}
+.phone-nav{top:4px}.workspace{border-radius:18px}.tabs{height:32px}.tabs button{padding:6px 2px 8px}.workspace section{padding:7px 10px}
+.suggestions{display:none}.messages{padding:5px 0;gap:7px}.bubble{font-size:12px}.mic-status{font-size:8px;max-height:28px;overflow:auto}
+.header-actions .outline{padding:5px 8px;font-size:10px}.header-actions .status{font-size:9px}
+.messages,.workspace section,dialog,.character-profile[open]{touch-action:pan-y;-webkit-overflow-scrolling:touch}
+@media(max-height:280px){header{height:30px}main{height:calc(100% - 30px)}.voice-entry span{display:none}.model-picker{top:5px}.character-profile{display:none}.voice-entry,.stage-toolbar{bottom:10px}.avatar-credit{display:none}.tabs{height:27px}}
+/* LINGXI-UI-2026-11-02: spread the workspace tabs and remove Android's yellow touch focus ring. */
+.tabs{justify-content:space-between;gap:16px}
+.tabs button{padding-left:9px;padding-right:9px}
+:focus{outline:none}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #85b79c;outline-offset:3px}
+a,button,input,textarea,select,summary{-webkit-tap-highlight-color:transparent}
+/* LINGXI-UI-2026-11-02: battery + one menu under the brand; hide the duplicated top actions. */
+.lingxi-menu-wrap{position:relative;z-index:30;flex-shrink:0}
+.lingxi-brand-button{border:0;background:none;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left}
+.lingxi-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:90;min-width:190px;padding:8px;display:flex;flex-direction:column;gap:0;background:#fbfdf8;border:1px solid #dbe8df;border-radius:16px;box-shadow:0 14px 36px #283e392b}
+.lingxi-menu[hidden]{display:none}
+.lingxi-menu button{border:0;background:none;text-align:left;padding:11px 13px;border-radius:10px;color:#365e50;font-size:13px}
+.lingxi-menu button+button{margin-top:2px}
+.lingxi-menu button:active,.lingxi-menu button:hover{background:#eaf2eb}
+#visitor-switch,#settings,#phone-settings{display:none!important}
+.battery{font-size:11px;line-height:1;color:#557464;background:#f4faf5;border:1px solid #dbe8df;border-radius:10px;padding:6px 8px;white-space:nowrap}
+.battery.low{color:#a54f49;background:#fbf1ef;border-color:#e9c4bf}
+
+/* LINGXI-AI-2026-11-03 */
+.provider-toggle{display:flex;flex-wrap:wrap;gap:0;margin:8px 0 6px}
+.provider-option{border:1px solid #dbe8df;background:#f7fbf8;color:#365e50;border-radius:999px;padding:8px 12px;margin:0 8px 6px 0;font-size:12px}
+.provider-option.active,.provider-option[aria-pressed="true"]{background:#365e50;color:#f7fbf8;border-color:#365e50}
+#deepseek-fields[hidden],#local-footnote[hidden]{display:none!important}
+
+/* LINGXI-MEMORY-2026-11-03 */
+.facts-list{margin-top:8px;max-height:140px;overflow:auto}
+.facts-list .fact-row{border:1px solid #e3e7dc;border-radius:12px;padding:8px 10px;margin:6px 0;display:flex;justify-content:space-between;gap:0;font-size:12px;align-items:flex-start}
+.facts-list .fact-row>div{flex:1;min-width:0;margin-right:10px}
+.facts-list .fact-row small{display:block;color:#8a9580;margin-top:4px;font-size:10px}
+#fact-input{min-width:0}

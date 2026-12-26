@@ -1,0 +1,133 @@
+/* Full-bleed scenes for the 2:1 phone. WebView 83 needs physical offsets and explicit margins. */
+body.lx-landscape[data-lx-page="companion"] #lingxi-app{display:block;padding:0;background:#f8fbff}
+body.lx-landscape[data-lx-page="companion"] #lingxi-app>.lx-nav{display:none!important}
+body.lx-landscape main#companion-page{position:relative;grid-template-columns:41% 59%;padding:0;gap:0;border-radius:0;background:#ebf5fa}
+body.lx-landscape.lx-clean:not(.lx-photo-background) main#companion-page .companion{margin:0;padding:0;border:0;border-radius:0;box-shadow:none;background:#acdfe8 var(--scene-B) center center/cover}
+body.lx-landscape main#companion-page .workspace{margin:0;border:0;border-radius:20px 0 0 20px;padding:10px 16px 12px;background:var(--bg-surface,#fbfcff)}
+body.lx-landscape #character{border-radius:0;box-shadow:none}
+body.lx-landscape #companion-page .lx-stage-pill-bar{display:none!important}
+body.lx-landscape #companion-page .stage-toolbar{display:none!important}
+body.lx-landscape #companion-page .lx-tools-menu{max-width:calc(41vw - 10px)}
+body.lx-landscape #companion-page .lx-chat-title{padding-bottom:6px;min-height:44px}
+body.lx-landscape #companion-page .lx-chat-title h2{font-size:18px;font-weight:600;color:#1a3852}
+body.lx-landscape #messages .bubble{max-width:90%;font-size:15px;line-height:1.55;border-radius:16px;border:0;padding:10px 13px;overflow-wrap:anywhere}
+body.lx-landscape #messages .bubble.assistant{background:#e6eff5;color:#173850;border-bottom-left-radius:4px}
+body.lx-landscape #messages .bubble.user{background:#21687c;color:white;border-bottom-right-radius:4px}
+body.lx-landscape #companion-page #chat-form{background:#fff;border:1px solid #bccfdc;border-radius:24px;padding:6px}
+body.lx-landscape #companion-page #message{font-size:15px;line-height:1.45;color:#1b3650;padding-left:7px}
+body.lx-landscape #companion-page #open-call,body.lx-landscape #companion-page #send{background:#215e73!important;border:0!important;color:#fff!important;border-radius:22px!important;width:40px!important;min-width:40px!important;height:40px!important}
+body.lx-landscape #companion-page #new-chat{width:40px!important;height:40px!important;border-radius:22px!important}
+#scene-tools{display:flex;align-items:center;justify-content:space-between;position:absolute;left:10px;right:10px;top:10px;z-index:28;pointer-events:none}
+body.lx-landscape .scene-tool{display:inline-flex;pointer-events:auto;align-items:center;justify-content:center;color:#173c56;background:rgba(248,253,255,.9);height:42px;width:42px;min-width:42px;min-height:42px;border:1px solid #fff5;border-radius:50%;padding:0;margin:0;box-shadow:0 1px 3px #0123}
+#scene-tools svg,#call-frame svg,.lx-desk-actions svg{width:21px;height:21px}
+#scene-clock{margin-right:auto}#scene-frame,#scene-menu{margin-left:7px}
+body.lx-landscape.lx-desk-mode #scene-tools{justify-content:flex-end;top:3.8vh;right:3vw}
+body.lx-landscape.lx-desk-mode #scene-clock{display:none}
+body.lx-landscape.lx-desk-mode .scene-tool{color:#ecfbff;background:rgba(15,40,68,.57);border-color:rgba(219,246,255,.32)}
+body.lx-landscape.lx-clean.lx-desk-mode:not(.lx-photo-background) main#companion-page .companion{background:#102644 var(--scene-C) center center/cover;color:white}
+body.lx-landscape.lx-photo-background #companion-page .companion{background:linear-gradient(#10223b16,#10223b50),var(--lx-photo) center/cover}
+body.lx-landscape.lx-photo-background.lx-desk-mode #companion-page .companion{background:linear-gradient(90deg,#0a1c36bf,#0a1c3614),var(--lx-photo) center/cover}
+body.lx-landscape.lx-desk-mode .lx-desk-hud .lx-desk-clock-card{position:absolute;left:7%;top:19%;display:flex;flex-direction:column;align-items:flex-start;padding:0;margin:0;border:0;box-shadow:none;background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;color:white;pointer-events:none;max-width:none;width:auto}
+body.lx-landscape .lx-desk-hud #lx-desk-time{font:300 min(15.5vw,31vh)/1.17 "sans-serif-light","Roboto","Segoe UI Light","Segoe UI",sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.048em;color:white;text-shadow:0 3px 12px #112b4630;margin:0 0 0 -.05em}
+body.lx-landscape .lx-desk-hud #lx-desk-date{order:-1;color:#eef8ff;font-size:clamp(14px,2.1vw,24px);font-weight:500;letter-spacing:.035em;margin:0}
+#scene-greeting{color:#f6fdff;font-weight:400;font-size:clamp(15px,2.35vw,25px);line-height:1.6;letter-spacing:.025em}
+body.lx-landscape .lx-desk-hud .lx-desk-presence,body.lx-landscape .lx-desk-hud .lx-desk-tip,body.lx-landscape .lx-desk-hud .lx-desk-actions button:not(#lx-desk-call):not(#lx-desk-chat){display:none!important}
+body.lx-landscape .lx-desk-hud .lx-desk-actions{left:7%;right:auto;bottom:9.5%;padding:0;display:flex;flex-wrap:nowrap;align-items:center}
+body.lx-landscape .lx-desk-actions #lx-desk-call,body.lx-landscape .lx-desk-actions #lx-desk-chat{display:inline-flex;align-items:center;justify-content:center;font:600 clamp(14px,2vw,20px)/1.3 sans-serif;border-radius:38px;padding:0 2.85vw;height:clamp(46px,12vh,65px);background:#d2f7f0;color:#16364a;box-shadow:none;border:0;margin:0}
+body.lx-landscape .lx-desk-actions #lx-desk-chat{background:#102c4770;border:1px solid #ffffff52;color:white;margin-left:12px}
+body.lx-landscape .lx-desk-actions svg{margin-right:8px}
+body.lx-landscape .lx-desk-hud button:active,#scene-tools button:active{transform:scale(.96)}
+body.lx-landscape #scene-options{width:360px;max-width:92vw;max-height:92vh;overflow:auto;padding:12px;border:0;border-radius:20px;background:#f5f9fc;color:#1a3e55}
+#scene-options .scene-menu-title{display:flex;align-items:center;justify-content:space-between;margin:0 0 6px;font-size:17px}
+#scene-options .scene-menu-title button{height:36px;width:40px;background:transparent;color:#28556b;border:0}
+#scene-options .scene-options-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+#scene-options .scene-options-grid button{min-height:40px;border-radius:13px;background:white;border:1px solid #d5e3ec;padding:0 4px;font-size:14px;color:#183a51}
+body.lx-landscape #scene-options .lx-focus-card{display:block;position:relative;left:auto;right:auto;bottom:auto;top:auto;background:#e6eff5;border-radius:13px;padding:10px;margin:12px 0 0;width:100%;max-width:none;border:0;box-shadow:none}
+#scene-options .lx-focus-row{justify-content:space-around}
+body.lx-landscape #scene-options .lx-focus-btn{min-height:36px}
+body.lx-landscape #scene-options::backdrop{background:#081d3885}
+@media(max-height:270px){
+ body.lx-landscape #scene-tools{display:none}
+ body.lx-landscape main#companion-page .workspace{padding:2px 10px 5px}
+ body.lx-landscape #companion-page .lx-chat-title{min-height:25px}
+ body.lx-landscape #messages .bubble{padding:5px 10px;font-size:13px}
+}
+@media(max-width:650px){
+ body.lx-landscape main#companion-page .workspace{padding:6px 10px 8px}
+ body.lx-landscape #messages .bubble{font-size:14px}
+ body.lx-landscape .scene-tool{width:39px;min-width:39px;height:39px;min-height:39px}
+}
+/* Before connecting, show the privacy controls alongside the model. During
+   a call the live model takes center stage and the captions stay below. */
+body.lx-landscape.call-immersive #call-page{background:#344f7d var(--scene-A) center/cover;overflow:hidden}
+body.lx-landscape.call-immersive #call-page .call-top{left:2.7%;right:2.7%;top:3.8%;display:flex;align-items:center;justify-content:flex-start}
+body.lx-landscape.call-immersive #call-page .call-top button,
+body.lx-landscape.call-immersive #call-page .call-live-pill{display:inline-flex;align-items:center;justify-content:center;margin:0 8px 0 0;height:42px;border-radius:24px;background:#122a49b5;color:#f4fdff;border:1px solid #ffffff47;box-shadow:none;font-size:14px}
+body.lx-landscape.call-immersive #call-page #call-frame{margin:0;width:43px;padding:0;pointer-events:auto}
+body.lx-landscape.call-immersive #call-page .call-live-pill{margin-right:auto;max-width:54vw;text-align:center}
+body.lx-landscape.call-immersive #call-page .call-live-dot{background:#93f2dd}
+body.lx-landscape.call-immersive #call-page #call-timer,body.lx-landscape.call-immersive #call-page #call-status{color:white;font-size:13px}
+body.lx-landscape.call-immersive #call-page #call-status{font-weight:500;line-height:1.32}
+body.lx-landscape #companion-page #new-chat{margin-right:8px!important}
+body.lx-landscape main#companion-page .companion{border:0;border-radius:0;box-shadow:none}
+body.lx-landscape.call-immersive #call-page .call-model-slot{top:0;left:0;width:57%;height:100%}
+body.lx-landscape.call-immersive #call-page .call-center{display:block;position:absolute;left:57%;right:5%;top:21%;bottom:25%;height:auto;margin:0;overflow:auto;min-height:0;max-height:none}
+body.lx-landscape.call-immersive #call-page .call-captions{display:block;background:none;margin:0;padding:0;overflow-x:hidden;overflow-y:auto;max-height:100%;height:auto;scroll-behavior:auto}
+body.lx-landscape.call-immersive #call-page #mobile-call-hint{background:#f8fbffef;border-radius:15px;color:#203551;font-size:14px;line-height:1.45;margin:0;padding:12px 14px}
+body.lx-landscape.call-immersive #call-page #call-context{font-size:15px;background:#fffffff5;color:#182f48;border:1px solid white;margin:9px 0 0;padding:12px 14px}
+body.lx-landscape.call-immersive #call-page #context-detail{font-size:13px;color:#41566b}
+body.lx-landscape.call-immersive #call-page #call-context[aria-pressed="true"] .context-switch{background:#196c77}
+body.lx-landscape.call-immersive #call-page .call-actions{left:57%;right:5%;bottom:8%;display:flex;justify-content:center;align-items:center;pointer-events:none;margin:0;padding:0;gap:0}
+body.lx-landscape.call-immersive #call-page .call-actions button.lx-icon-action{pointer-events:auto;margin:0;border-radius:40px!important;height:clamp(48px,14vh,68px)!important;width:clamp(48px,14vh,68px)!important;color:#fff!important;background:#152e50be!important;border:1px solid #fff7!important}
+body.lx-landscape.call-immersive #call-page .call-actions #call-start{background:#cffaf2!important;color:#143b50!important;width:100%!important;font-size:16px!important;font-weight:600;text-indent:0}
+body.lx-landscape.call-immersive #call-page .call-actions #call-start:before{margin-right:11px}
+body.lx-landscape.call-immersive #call-page .call-actions #call-start span{display:none!important}
+body.lx-landscape.call-immersive #call-page[data-active="false"] .call-actions button:disabled{display:none!important}
+body.lx-landscape.call-immersive #call-page[data-active="false"] .call-history-turn,
+body.lx-landscape.call-immersive #call-page[data-active="false"] #call-transcript,
+body.lx-landscape.call-immersive #call-page[data-active="false"] #call-reply{display:none!important}
+body.lx-landscape.call-immersive #call-page[data-active="true"] #call-config{display:none}
+body.lx-landscape.call-immersive #call-page[data-active="true"] .call-model-slot{width:100%}
+body.lx-landscape.call-immersive #call-page[data-active="true"] .call-actions{bottom:6%;left:3.7%;right:3.7%;justify-content:space-between}
+body.lx-landscape.call-immersive #call-page[data-active="true"] #call-mute[aria-pressed="true"]{background:#fffbf8!important;color:#983746!important}
+body.lx-landscape.call-immersive #call-page[data-active="true"] #call-mute[aria-pressed="true"]:after{content:"";display:block!important;position:absolute;width:25px;height:2px;transform:rotate(45deg);background:currentColor}
+body.lx-landscape.call-immersive #call-page .call-actions #call-hangup{background:#d94761!important}
+body.lx-landscape.call-immersive #call-page .call-actions #call-interrupt{position:absolute;right:0;bottom:calc(100% + 12px);width:45px!important;min-width:45px!important;height:45px!important;min-height:45px!important}
+body.lx-landscape.call-immersive #call-page #call-interrupt:disabled{visibility:hidden}
+body.lx-landscape.call-immersive #call-page[data-active="true"] .call-center{left:15%;right:15%;bottom:5%;height:16%;top:auto;display:flex;align-items:center;justify-content:center;z-index:3;overflow:hidden}
+body.lx-landscape.call-immersive #call-page[data-active="true"] .call-captions{width:100%;padding:0;overflow-y:auto}
+body.lx-landscape.call-immersive #call-page[data-active="true"] .call-captions p{overflow-wrap:anywhere;margin:0;padding:4px 12px;line-height:1.45;font-size:clamp(15px,2.45vw,23px);font-weight:600;text-shadow:0 1px 6px #0b2346;color:white;text-align:center;background:#10264496;border-radius:15px}
+body.lx-landscape.call-immersive #call-page[data-active="true"] .call-history-turn{display:none}
+body.lx-landscape.call-immersive #call-page .call-captions p[hidden]{display:none!important}
+body.lx-landscape.call-immersive #call-page[data-active="true"] #mobile-call-hint:empty{display:none}
+body.lx-landscape.call-immersive #call-page #call-error-card{margin:0;background:#fffcf7;padding:7px 10px}
+body.lx-landscape.call-immersive #call-page #call-error-card p{margin:0;padding:2px 0;font-size:13px;line-height:1.35;max-height:13vh;overflow-y:auto;color:#793140}
+body.lx-landscape.call-immersive #call-page .call-error-btns{margin:5px 0 0}
+@media(max-height:360px){
+ body.lx-landscape.call-immersive #call-page .call-center{top:19%;bottom:24%}
+ body.lx-landscape.call-immersive #call-page #mobile-call-hint{font-size:13px;padding:9px 11px}
+ body.lx-landscape.call-immersive #call-page #call-context{padding:7px 11px;margin-top:6px;font-size:14px}
+ body.lx-landscape.call-immersive #call-page #context-detail{font-size:12px;margin-top:2px}
+ body.lx-landscape.call-immersive #call-page .call-actions{bottom:5%}
+}
+/* The capture surface absorbs gestures only while the editor is open. */
+body.lx-landscape #scene-editor[open]{position:fixed;top:0;bottom:0;right:0;left:0;width:100%;height:100%;max-width:none;max-height:none;overflow:hidden;display:block;padding:0;margin:0;background:transparent;border:0;border-radius:0;box-shadow:none;transform:none;animation:none}
+body.lx-landscape #scene-editor::backdrop{background:rgba(13,34,50,.09);backdrop-filter:none;-webkit-backdrop-filter:none}
+body.lx-landscape #scene-editor .frame-surface{position:absolute;top:0;right:0;bottom:0;left:0;cursor:grab;touch-action:none;user-select:none}
+body.lx-landscape #scene-editor .frame-surface:active{cursor:grabbing}
+body.lx-landscape #scene-editor .frame-controls{position:absolute;top:50%;transform:translateY(-50%);right:3.4%;width:clamp(184px,30vw,260px);border-radius:20px;padding:13px;background:#f5fafdf7;border:1px solid white;color:#183d53;box-shadow:0 8px 44px #10283e36}
+body.lx-landscape #scene-editor.left-panel .frame-controls{right:auto;left:4%}
+#scene-editor .frame-controls>div{display:flex;align-items:center;justify-content:space-between;font-size:16px}
+#scene-editor .frame-controls small{display:block;margin:3px 0;color:#516b81;font-size:13px}
+#scene-editor #frame-slider{display:block;width:100%;height:40px;margin:0;padding:0;border:0;accent-color:#186979;touch-action:none}
+#scene-editor .frame-controls button{display:flex;align-items:center;justify-content:center;flex:1;border-radius:13px;height:42px;background:#fff;border:1px solid #d4e2ec;font-size:14px;color:#123b52;padding:0 4px;margin:0}
+#scene-editor .frame-controls button+button{margin-left:7px}
+#scene-editor #frame-reset{width:100%;margin:7px 0}
+#scene-editor #frame-save{background:#166477;color:#fff}
+body.lx-landscape.lx-framing #scene-tools,body.lx-landscape.lx-framing .stage-toolbar,body.lx-landscape.lx-framing .lx-pop-bubble,body.lx-landscape.lx-framing .call-top{visibility:hidden}
+@media(max-height:285px){
+ body.lx-landscape #scene-editor .frame-controls{padding:8px}
+ #scene-editor .frame-controls small{display:none}
+ #scene-editor .frame-controls button{height:34px}
+ #scene-editor #frame-slider{height:32px}
+}

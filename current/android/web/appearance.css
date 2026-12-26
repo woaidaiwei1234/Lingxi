@@ -1,0 +1,147 @@
+body.lx-clean.lx-photo-background #companion-page .companion {
+  background-color: var(--bg-base);
+  background-image: linear-gradient(rgba(10, 12, 20, .14), rgba(10, 12, 20, .26)), var(--lx-photo);
+  background-size: cover;
+  background-position: center;
+}
+
+body.lx-clean.lx-photo-background.lx-photo-light #companion-page .companion {
+  background-image: linear-gradient(rgba(255, 255, 255, .14), rgba(20, 18, 30, .12)), var(--lx-photo);
+}
+
+/* On bright photo wallpapers keep crisp light frosted surfaces instead of heavy dark glass */
+body.lx-clean.lx-photo-background.lx-photo-light .lx-stage-pill,
+body.lx-clean.lx-photo-background.lx-photo-light .lx-desk-clock-card,
+body.lx-clean.lx-photo-background.lx-photo-light .lx-focus-card,
+body.lx-clean.lx-photo-background.lx-photo-light .lx-desk-action,
+body.lx-clean.lx-photo-background.lx-photo-light .lx-desk-tip,
+body.lx-clean.lx-photo-background.lx-photo-light .lx-pop-bubble {
+  background: rgba(255, 255, 255, 0.92);
+  border-color: var(--line-strong);
+  color: var(--ink);
+}
+
+body.lx-clean.lx-photo-background.lx-photo-light .lx-pop-bubble::after {
+  background: rgba(255, 255, 255, 0.92);
+  border-color: var(--line-strong);
+}
+
+body.lx-clean.lx-photo-background.lx-photo-light .lx-desk-time,
+body.lx-clean.lx-photo-background.lx-photo-light .lx-focus-timer {
+  color: var(--ink);
+}
+
+body.lx-clean.lx-photo-background.lx-photo-light .lx-desk-date,
+body.lx-clean.lx-photo-background.lx-photo-light .lx-focus-title {
+  color: var(--ink-sub);
+}
+
+/* Subtle time-of-day ambient stage aura (preserves light theme & custom accent color) */
+body.lx-clean:not(.lx-photo-background)[data-time-mood="morning"] #companion-page .companion {
+  background: radial-gradient(ellipse at 48% 30%, #fffaf2, var(--bg-stage-top) 45%, var(--bg-stage-bot));
+}
+
+body.lx-clean:not(.lx-photo-background)[data-time-mood="evening"] #companion-page .companion {
+  background: radial-gradient(ellipse at 52% 34%, #fdf4ee, var(--bg-stage-top) 48%, var(--bg-stage-bot));
+}
+
+body.lx-clean:not(.lx-photo-background)[data-time-mood="night"] #companion-page .companion {
+  background: radial-gradient(ellipse at 48% 36%, var(--bg-stage-top), var(--bg-stage-bot) 82%);
+}
+
+body.lx-clean.lx-photo-background #companion-page #character {
+  background: transparent;
+}
+
+#lx-appearance-dialog h2 {
+  margin: 12px 0 7px;
+  font-size: 15px;
+}
+
+.lx-appearance-colors {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.lx-appearance-colors button {
+  display: flex;
+  min-height: 46px;
+  justify-content: center;
+  align-items: center;
+  padding: 6px 4px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: var(--ink);
+  background: var(--bg-elevated);
+  font-size: 12px;
+  font-weight: 500;
+  transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.12s ease;
+}
+
+.lx-appearance-colors button:active {
+  transform: scale(0.96);
+}
+
+.lx-appearance-colors button::before {
+  content: "";
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  margin-right: 5px;
+  background: var(--swatch);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1);
+}
+
+.lx-appearance-colors button[aria-pressed="true"] {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent-strong);
+  font-weight: 600;
+}
+
+.lx-appearance-custom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 10px 0;
+  padding: 6px 10px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--bg-elevated);
+}
+
+.lx-clean #lx-appearance-dialog input[type="color"] {
+  width: 56px !important;
+  height: 32px !important;
+  min-height: 32px !important;
+  margin: 0 !important;
+  padding: 3px !important;
+  border: 1px solid var(--line-strong) !important;
+  border-radius: 9px !important;
+  background: var(--bg-surface) !important;
+  cursor: pointer;
+}
+
+.lx-clean #lx-appearance-dialog input[type="color"]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.lx-clean #lx-appearance-dialog input[type="color"]::-webkit-color-swatch {
+  border: 0;
+  border-radius: 6px;
+}
+
+.lx-appearance-photo-actions {
+  display: flex;
+  align-items: center;
+}
+
+.lx-appearance-photo-actions > button + button {
+  margin-left: 8px;
+}
+
+#lx-appearance-result {
+  min-height: 18px;
+  margin: 7px 0 0;
+}

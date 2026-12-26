@@ -1,0 +1,1 @@
+<resources><string name="kiosk_guard_description">灵犀专用终端守护。仅检查前台窗口属于哪个应用，不读取屏幕文字。专用模式开启时返回灵犀；在设备设置输入管理员密码可退出。</string></resources>
